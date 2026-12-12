@@ -1,0 +1,11 @@
+{
+  "concordance_conditioning": 0.9593666219839142,
+  "concordance_coverage": 0.8997151474530831,
+  "perm_null_mean": 0.5008845090482574,
+  "perm_null_sd": 0.045845353504428435,
+  "perm_p": 0.0,
+  "bootstrap_ci": [
+    0.936561076387837,
+    0.9783281276576591
+  ]
+}

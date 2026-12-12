@@ -1,0 +1,1750 @@
+{
+  "manifest_sha256": "0e3662f21252140839c1c0971aefaaa9aacf3df70bc16a28c019c1ea12957cda",
+  "solver_input": "all degree<=2 features constructed from training X, and training y",
+  "training_xy_reconstruction": "manifest counts and seed, original production builders; source/RNG implementation assumed unchanged since execution",
+  "current_source_sha256": {
+    "src/composition_task.py": "bc8ce539815f57a920069f869495ba560afa53810c2ef9c2c43ba7da29e2fc10",
+    "src/composition_task2.py": "2701cffa259fb5c218e7ee62331f4917726a8a3a466873d4adfc2ec9e232190f",
+    "rebuttal/analysis/label_audit_gf2.py": "7abe25e2de4843df24a1a48f1cf1cf7cfc12f83192c72ecb25013cc23d23064a"
+  },
+  "python": "python",
+  "numpy_version": "2.3.5",
+  "complete_unique_training_grid_checked": true,
+  "hypothesis_class": "all GF(2) polynomials of degree <=2 in 20 input bits, free intercept",
+  "known_support_or_number_of_edges_given_to_solver": false,
+  "validation_or_test_labels": 0,
+  "neural_training": false,
+  "n_training_sets": 64,
+  "all_full_rank_211": true,
+  "all_unique_correct": true,
+  "rows": [
+    {
+      "task": "chain",
+      "cid": 0,
+      "arm": "high_coverage",
+      "seed": 0,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "0680aa68845c2117004607b85b6e2148b64ff9d48911373c994a953860a31f0c",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 0,
+      "arm": "high_coverage",
+      "seed": 1,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "2a36d07627a7d96f6a0fe96afaa58e4cee2f300544dade12b3d84ce0b4714a90",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 0,
+      "arm": "high_coverage",
+      "seed": 2,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "491e7d22b049727243f1b2dc10cf372319fd3b2f24af7959e04e67dc9dbbaf16",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 0,
+      "arm": "high_coverage",
+      "seed": 3,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "2e889b283635aed54e3cd1bc76992236b0f23b2c32e3a36e273dc31086631a7d",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 0,
+      "arm": "high_coverage",
+      "seed": 4,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "e6ac49c972c50b4676f83e8a09d82c604a7f24069cbcafc15161d58d64bb10be",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 0,
+      "arm": "high_coverage",
+      "seed": 5,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "160c42588aa609a354098b525e6228c8d5a3497aa75d0b35b487618f3fb83f47",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 0,
+      "arm": "high_coverage",
+      "seed": 6,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "7d663a5e1e5aac50fab94c7afe8c9ce4c755242b8439b98a551d541cfced53d8",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 0,
+      "arm": "high_coverage",
+      "seed": 7,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "a8575efea54c4961aa784840adbb71971384789ab9975f481541022410612f5e",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 1,
+      "arm": "low_coverage",
+      "seed": 0,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "71660d5abb6659dfeef7b4035d2e6995d6a0740f66ccf51194f7057d30559dfb",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 1,
+      "arm": "low_coverage",
+      "seed": 1,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "c3551f6662dccc6d44662b6a7fc81fdf364e6d3fd32503a4ab1ebe790e9f9c4b",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 1,
+      "arm": "low_coverage",
+      "seed": 2,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "872028e8ae2ec3476deb9b01e7a7c826c60f1604c5b42900a9f758c07243b09e",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 1,
+      "arm": "low_coverage",
+      "seed": 3,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "bbb4894e2d281157cb5683a06f4457ad1e05169211a2e204f11ebbdd975b14f8",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 1,
+      "arm": "low_coverage",
+      "seed": 4,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "64311c243851089fb44ccda8d131f9fe965e7ecec6c25b86e0a2814af24aa701",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 1,
+      "arm": "low_coverage",
+      "seed": 5,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "578f7c4a0aa765c7530c9c83e1d3422c57c8726ec335c06c1571d2d3e5fe4338",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 1,
+      "arm": "low_coverage",
+      "seed": 6,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "63cd442f19c4fde9e5e661ff48c97116677e4f9e7ef046991a1cf8b4c1145245",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 1,
+      "arm": "low_coverage",
+      "seed": 7,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "45fd61cc656eca8356cb8041e22e97dadc4e59d3de943b8d492cee031a8d6d9e",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 2,
+      "arm": "high_coverage",
+      "seed": 0,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "87ef45d79c6a87558960bdc102779ab814ea030bab4aae23a7fcb529bdb6ed9f",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 2,
+      "arm": "high_coverage",
+      "seed": 1,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "07febe74932dbd5bcf81ecdbe4e8f51354a7d47ca9aeefbc8cae7a8d6903a4d2",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 2,
+      "arm": "high_coverage",
+      "seed": 2,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "3614a1d12a202cdaf1ffed631463355b4e7d879639336db42595f1ebafc426db",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 2,
+      "arm": "high_coverage",
+      "seed": 3,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "d41265ee1edced619288fffc1eb237bf98fe9433553568c43139c82470369136",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 2,
+      "arm": "high_coverage",
+      "seed": 4,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "8b37fca413a2e91fc9b16da5679c531a8c3c25b1218f1905fc047de3c73018b1",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 2,
+      "arm": "high_coverage",
+      "seed": 5,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "a6affe56160d1cc9ed05cecd0c776b5c3e7b13979b8bfc28d77ba2ef91ce08e8",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 2,
+      "arm": "high_coverage",
+      "seed": 6,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "f293a221ee3440ec89ea505baaf933d61ac585f42c689dc7be9eb3c4158bdcc4",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 2,
+      "arm": "high_coverage",
+      "seed": 7,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "e93d8d50c4057cbf530027909509d7305e415a1e9a40ea35b18e7411971092cc",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 3,
+      "arm": "low_coverage",
+      "seed": 0,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "026c11c0ec2cdd6a724e7c86bafab57042e556065ca74cc22a0813cba2918691",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 3,
+      "arm": "low_coverage",
+      "seed": 1,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "e74975b662ab77d83088ff07d7b84d3685044ffb3617a39b4a0f18839d189e1a",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 3,
+      "arm": "low_coverage",
+      "seed": 2,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "450b99b16ac1019bc54371aef4f59fa860e465a5c86eb2e3013b062b6e63326f",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 3,
+      "arm": "low_coverage",
+      "seed": 3,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "83b89a2895417618a4adb9f5b57073c465447d2ce3cd2cdfd6598a0ddd1767f0",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 3,
+      "arm": "low_coverage",
+      "seed": 4,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "579b9531515f8d4394bc3ffd101b6ff4631ac8350001269a5677e494bd832fac",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 3,
+      "arm": "low_coverage",
+      "seed": 5,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "a43defece081c0c30b6e71f064363a363dee3778017c373f525048fa269cd6aa",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 3,
+      "arm": "low_coverage",
+      "seed": 6,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "c5b5ac2885d62c7389a08705ef1d8cd1afbdf5e687a87e15d29a81baed219ea0",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "chain",
+      "cid": 3,
+      "arm": "low_coverage",
+      "seed": 7,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "27948fa4d1b3ae0e542a925c1b63cea854a20fbd02d13cbf915fda9a6fead9a0",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 4,
+      "arm": "high_coverage",
+      "seed": 0,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "abace724a9d1ed2952088b0f411960eccf0995e4316efdfb27180b2c4c11af89",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 4,
+      "arm": "high_coverage",
+      "seed": 1,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "f3fcc976de2e2f0ce6d21dd1735a3ac7b5ade6923dd0027378204d024676e538",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 4,
+      "arm": "high_coverage",
+      "seed": 2,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "6eededb37b149b2006bc98014817e0254309bab7f6b68d19baf24a695ea92305",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 4,
+      "arm": "high_coverage",
+      "seed": 3,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "cb3dd08300c76d358e5ec36d2d8c1031f9caf67313434af92d3892eea815fd86",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 4,
+      "arm": "high_coverage",
+      "seed": 4,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "c18c9a74a6b406e40a3955312c979626ffc9c9148e8dee256cab35c0e8fe0dd3",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 4,
+      "arm": "high_coverage",
+      "seed": 5,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "3f06da746125c5954153e7ba1c8e7eff1b56fc83de255d33286720eccdbc397b",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 4,
+      "arm": "high_coverage",
+      "seed": 6,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "407aae3cee84a27337e25f9bad69f67bb85d3d2b3a750fd51621a072e0ab979c",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 4,
+      "arm": "high_coverage",
+      "seed": 7,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "95880252c1194d90958dc38f7edd9cb617d6933bb56c73fa7a702a40dd3be3e4",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 5,
+      "arm": "low_coverage",
+      "seed": 0,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "5a3aa273cdc170c2c2d8c191e8d1b1e60abdd4d7c0c120763014ccbdc3f38b4d",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 5,
+      "arm": "low_coverage",
+      "seed": 1,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "b1683f7bae5592c33bfc28946bb841c86c3a0c16697aeb93f9f23edd7304ca0b",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 5,
+      "arm": "low_coverage",
+      "seed": 2,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "0997a82a017cb3bf62899a304a6f9c4e11e12eb9773b601aec92062c7165b30d",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 5,
+      "arm": "low_coverage",
+      "seed": 3,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "f8743641ca63972814a5c8950e32d6e240b98ec05a36f8a9549f6b0db32a065a",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 5,
+      "arm": "low_coverage",
+      "seed": 4,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "fff7322c7245c54eed2f0d67933ebb9d13094590cd6115d7d185c3402598a35f",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 5,
+      "arm": "low_coverage",
+      "seed": 5,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "98adca4b2be5eb423d3216b8208930b97bd80411e347de2d0923484f7d975f58",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 5,
+      "arm": "low_coverage",
+      "seed": 6,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "a1fbf778b12f0fee250c9b99612a77b310952f010ba283dbeb8d8dbf0a279ff5",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 5,
+      "arm": "low_coverage",
+      "seed": 7,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "efc8dbcdd21965eb0789496c197c3169348285537704e7f27c51523b50e1b749",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 6,
+      "arm": "high_coverage",
+      "seed": 0,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "5d3386cc7d0324a6c22a68fba573b8d8d4862450ad673e428ff6110c5b7caabe",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 6,
+      "arm": "high_coverage",
+      "seed": 1,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "8e5c698888407d3f2ef9a3c151a7bce46534be133938fd75fabf85f2abcd7d2f",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 6,
+      "arm": "high_coverage",
+      "seed": 2,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "a05bf76e52659df8f7a4779403ad918cc4e7e2d238d4235f3e998bc0c3f39eb0",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 6,
+      "arm": "high_coverage",
+      "seed": 3,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "f3770338a7cfb5d037f1fe14bfa1104acc8b5e7751c136b5439ec4a39dc0573d",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 6,
+      "arm": "high_coverage",
+      "seed": 4,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "1fa6691b78c353cea43e8285387f899106dd5191907452b9de11eba3df163abc",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 6,
+      "arm": "high_coverage",
+      "seed": 5,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "7250e0727ec41115c65fc06c471f3d76d8c31bfde177a8ce5e8130d3744e685d",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 6,
+      "arm": "high_coverage",
+      "seed": 6,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "02dc8722e0f9cf196190052a376ed55ae42fda4beb3d7f53158471ae6bf2a430",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 6,
+      "arm": "high_coverage",
+      "seed": 7,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "f75c590d0d066ba444765df4a6dea5e39443d54c70ef71783af6b248845d9a5b",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 7,
+      "arm": "low_coverage",
+      "seed": 0,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "add1bd4931ab1a67419d8fdf4e5202aa09370ef9f2414cce8923fc3ef1250576",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 7,
+      "arm": "low_coverage",
+      "seed": 1,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "975465383b0e69077118e6430b0200d34b9a2fc5efe4468203e71eae3c196d1a",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 7,
+      "arm": "low_coverage",
+      "seed": 2,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "e4157a3948d1595034b72dda1219d0d16c4c89e88645bab156606b17e7f37997",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 7,
+      "arm": "low_coverage",
+      "seed": 3,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "3983cd9cbe2523c583303ed82bbca053abbc1ab9a49fb9d08e7a768038e0045d",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 7,
+      "arm": "low_coverage",
+      "seed": 4,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "c02418e9fd3a7fb1a60daefcbdb65841a9607ef1a997fe526f6b695007bcada6",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 7,
+      "arm": "low_coverage",
+      "seed": 5,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "cc99780e4130460e145126de263ea0e8bd736538b98c3d73411b16563617b908",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 7,
+      "arm": "low_coverage",
+      "seed": 6,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "c63f628adf21915942abf42bb9e79b807b66e3fecab2b35c5bd2fa19b9fd0c91",
+      "matches_truth_after_solving": true
+    },
+    {
+      "task": "star",
+      "cid": 7,
+      "arm": "low_coverage",
+      "seed": 7,
+      "n_training_labels": 768,
+      "rank": 211,
+      "n_unknown_coefficients": 211,
+      "consistent": true,
+      "unique": true,
+      "recovered_monomials": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reconstructed_xy_sha256": "b0b653371187098de6b36f1062d8ac4267410cd76e844c3952ad53917af8deca",
+      "matches_truth_after_solving": true
+    }
+  ]
+}

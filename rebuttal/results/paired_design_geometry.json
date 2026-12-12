@@ -1,0 +1,378 @@
+{
+  "created_utc": "2026-10-25T07:07:24.476189+00:00",
+  "stage": "geometry_only_no_new_training_outcomes_read",
+  "pool_seed": 20261025,
+  "pool_size_requested": 180000,
+  "unique_count_vectors": 169000,
+  "normalization": "W=all_7_nonempty_Walsh/sqrt(7);G=W.T@diag(counts/N)@W",
+  "invariants": {
+    "train_size": 512,
+    "support": [
+      0,
+      3,
+      7
+    ],
+    "all_patterns_present": true,
+    "coverage_gap_max": 0.0075,
+    "label_balance_gap_max": 0.01
+  },
+  "selection_uses": "only counts and analytic spectrum; excludes prior exact count vectors",
+  "minimum_count_matched_pairs": [
+    {
+      "pair": 0,
+      "low": {
+        "counts": [
+          77,
+          8,
+          135,
+          68,
+          59,
+          58,
+          99,
+          8
+        ],
+        "conditioning": 0.017857152857142854,
+        "coverage": 0.7933367586629195,
+        "label_balance": 0.08984375,
+        "min_count": 8.0,
+        "second_count": 8.0,
+        "two_tail_mass": 0.03125
+      },
+      "high": {
+        "counts": [
+          164,
+          42,
+          8,
+          51,
+          70,
+          27,
+          60,
+          90
+        ],
+        "conditioning": 0.029466343526384723,
+        "coverage": 0.793856480783563,
+        "label_balance": 0.08984375,
+        "min_count": 8.0,
+        "second_count": 27.0,
+        "two_tail_mass": 0.068359375
+      },
+      "conditioning_ratio": 1.6501143134135292,
+      "matching_distance": 0.06929628275246102
+    },
+    {
+      "pair": 1,
+      "low": {
+        "counts": [
+          8,
+          60,
+          114,
+          9,
+          89,
+          92,
+          87,
+          53
+        ],
+        "conditioning": 0.018948546208553685,
+        "coverage": 0.8112456873589132,
+        "label_balance": 0.1171875,
+        "min_count": 8.0,
+        "second_count": 9.0,
+        "two_tail_mass": 0.033203125
+      },
+      "high": {
+        "counts": [
+          8,
+          45,
+          161,
+          86,
+          58,
+          35,
+          68,
+          51
+        ],
+        "conditioning": 0.031103828777021492,
+        "coverage": 0.8111548891997887,
+        "label_balance": 0.115234375,
+        "min_count": 8.0,
+        "second_count": 35.0,
+        "two_tail_mass": 0.083984375
+      },
+      "conditioning_ratio": 1.6414889266270314,
+      "matching_distance": 0.19568734780492006
+    },
+    {
+      "pair": 2,
+      "low": {
+        "counts": [
+          86,
+          94,
+          8,
+          93,
+          108,
+          47,
+          69,
+          7
+        ],
+        "conditioning": 0.01671667719506271,
+        "coverage": 0.8045204503157646,
+        "label_balance": 0.076171875,
+        "min_count": 7.0,
+        "second_count": 8.0,
+        "two_tail_mass": 0.029296875
+      },
+      "high": {
+        "counts": [
+          133,
+          29,
+          64,
+          56,
+          118,
+          73,
+          32,
+          7
+        ],
+        "conditioning": 0.027538272356827098,
+        "coverage": 0.8051291334846616,
+        "label_balance": 0.07421875,
+        "min_count": 7.0,
+        "second_count": 29.0,
+        "two_tail_mass": 0.0703125
+      },
+      "conditioning_ratio": 1.6473532410472436,
+      "matching_distance": 0.21150308269936816
+    },
+    {
+      "pair": 3,
+      "low": {
+        "counts": [
+          103,
+          8,
+          57,
+          88,
+          8,
+          31,
+          131,
+          86
+        ],
+        "conditioning": 0.017857152857142906,
+        "coverage": 0.7698208535218696,
+        "label_balance": 0.189453125,
+        "min_count": 8.0,
+        "second_count": 8.0,
+        "two_tail_mass": 0.03125
+      },
+      "high": {
+        "counts": [
+          71,
+          8,
+          30,
+          186,
+          53,
+          46,
+          49,
+          69
+        ],
+        "conditioning": 0.029899095009341854,
+        "coverage": 0.770693270506294,
+        "label_balance": 0.1875,
+        "min_count": 8.0,
+        "second_count": 30.0,
+        "two_tail_mass": 0.07421875
+      },
+      "conditioning_ratio": 1.6743483828880448,
+      "matching_distance": 0.227327609180177
+    },
+    {
+      "pair": 4,
+      "low": {
+        "counts": [
+          94,
+          86,
+          7,
+          6,
+          108,
+          52,
+          72,
+          87
+        ],
+        "conditioning": 0.014485646863208749,
+        "coverage": 0.8023367174233403,
+        "label_balance": 0.0625,
+        "min_count": 6.0,
+        "second_count": 7.0,
+        "two_tail_mass": 0.025390625
+      },
+      "high": {
+        "counts": [
+          45,
+          6,
+          56,
+          57,
+          170,
+          75,
+          48,
+          55
+        ],
+        "conditioning": 0.0281987115045181,
+        "coverage": 0.8040026905331421,
+        "label_balance": 0.060546875,
+        "min_count": 6.0,
+        "second_count": 45.0,
+        "two_tail_mass": 0.099609375
+      },
+      "conditioning_ratio": 1.9466656733251149,
+      "matching_distance": 0.295784714938164
+    },
+    {
+      "pair": 5,
+      "low": {
+        "counts": [
+          84,
+          8,
+          131,
+          66,
+          114,
+          61,
+          40,
+          8
+        ],
+        "conditioning": 0.01785715285714287,
+        "coverage": 0.7764850091974623,
+        "label_balance": 0.009765625,
+        "min_count": 8.0,
+        "second_count": 8.0,
+        "two_tail_mass": 0.03125
+      },
+      "high": {
+        "counts": [
+          38,
+          56,
+          42,
+          33,
+          69,
+          172,
+          8,
+          94
+        ],
+        "conditioning": 0.02982256396538387,
+        "coverage": 0.7789615120977755,
+        "label_balance": 0.009765625,
+        "min_count": 8.0,
+        "second_count": 33.0,
+        "two_tail_mass": 0.080078125
+      },
+      "conditioning_ratio": 1.670062646826413,
+      "matching_distance": 0.33020038670842666
+    },
+    {
+      "pair": 6,
+      "low": {
+        "counts": [
+          114,
+          7,
+          93,
+          68,
+          108,
+          8,
+          75,
+          39
+        ],
+        "conditioning": 0.016714839205161435,
+        "coverage": 0.7885131842119999,
+        "label_balance": 0.017578125,
+        "min_count": 7.0,
+        "second_count": 8.0,
+        "two_tail_mass": 0.029296875
+      },
+      "high": {
+        "counts": [
+          52,
+          130,
+          63,
+          27,
+          7,
+          48,
+          139,
+          46
+        ],
+        "conditioning": 0.027542221097224286,
+        "coverage": 0.7905253052573493,
+        "label_balance": 0.01953125,
+        "min_count": 7.0,
+        "second_count": 27.0,
+        "two_tail_mass": 0.06640625
+      },
+      "conditioning_ratio": 1.6477706281924283,
+      "matching_distance": 0.3318473092801562
+    },
+    {
+      "pair": 7,
+      "low": {
+        "counts": [
+          68,
+          8,
+          106,
+          8,
+          66,
+          63,
+          58,
+          135
+        ],
+        "conditioning": 0.01785715285714288,
+        "coverage": 0.7904064459744018,
+        "label_balance": 0.115234375,
+        "min_count": 8.0,
+        "second_count": 8.0,
+        "two_tail_mass": 0.03125
+      },
+      "high": {
+        "counts": [
+          46,
+          39,
+          173,
+          8,
+          71,
+          68,
+          75,
+          32
+        ],
+        "conditioning": 0.03010620704664673,
+        "coverage": 0.7878345377833957,
+        "label_balance": 0.115234375,
+        "min_count": 8.0,
+        "second_count": 32.0,
+        "two_tail_mass": 0.078125
+      },
+      "conditioning_ratio": 1.6859466504820906,
+      "matching_distance": 0.3429210921341479
+    }
+  ],
+  "two_smallest_counts_exactly_matched_pairs": [],
+  "training_plan": {
+    "init_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "steps": 15000,
+    "eval_every": 100,
+    "width": 256,
+    "depth": 2,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "test_size": 1024,
+    "onset_threshold": 0.95,
+    "onset_window": 3,
+    "primary_units": "disjoint composition pairs",
+    "primary_outcomes": [
+      "paired_event_rate_difference",
+      "paired_RMST_difference"
+    ]
+  },
+  "protocol_sha256_before_this_field": "9798f5ffbf36a8516a7d39586e51fb2187f2d48c7fbabff96a94a2f1c24a4ede"
+}

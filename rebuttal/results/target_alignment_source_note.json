@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-10-25T13:42:34.743400+00:00",
+  "type": "generator_docstring_provenance_clarification",
+  "frozen_manifest_sha256": "83dabfe86381472fb7713ec46df0761e8392a9ebd5ab48e08715ba280202c4ec",
+  "frozen_generator_sha256": "292a41aa150292958d17f4ad5e0875a106b492777995fccfa72d111ad6dde1f1",
+  "current_generator_sha256": "de76f77eee95a733e4b5b32a8c49061db22daa2d37647f873c0c8beac09b9ee6",
+  "frozen_generator_archive": "rebuttal\\review_audit\\design_target_alignment_frozen_source.txt",
+  "original_bytes_reconstructed_and_hash_verified": true,
+  "executable_ast_identical_after_stripping_docstrings": true,
+  "change": "One make_pool docstring corrected from a cube-face description to general +/- degree-two cell bijections, concurrently with freeze; no executable change.",
+  "scientific_design_unchanged": true,
+  "pilot_sha256_still_matches": true,
+  "runtime_source_sha256_unchanged": true,
+  "selection_or_training_config_changed": false,
+  "operational_note": "Preflight found only this generator-docstring SHA difference; the next external Python command started because PowerShell did not propagate the previous external exit code. All runtime sources and 32 arm count vectors were independently reverified; enforce explicit LASTEXITCODE guards on combined future launches."
+}

@@ -1,0 +1,545 @@
+{
+  "ladder_conditioning": [
+    0.0022321528571425686,
+    0.0022321528571430894,
+    0.0032982769834907664,
+    0.009866098161218874,
+    0.023574428863073107,
+    0.043143728374418704,
+    0.06369135062155584,
+    0.12100111889760723
+  ],
+  "settings": {
+    "base": {
+      "config": {
+        "width": 256,
+        "depth": 2,
+        "lr": 0.001,
+        "weight_decay": 0.01
+      },
+      "rows": [
+        {
+          "conditioning": 0.0022321528571425686,
+          "coverage": 0.2073755445569059,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0022321528571430894,
+          "coverage": 0.4787544460236459,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0032982769834907664,
+          "coverage": 0.5098440386097995,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.009866098161218874,
+          "coverage": 0.5006884145675659,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.023574428863073107,
+          "coverage": 0.6553177502870543,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.043143728374418704,
+          "coverage": 0.7168037233576868,
+          "mean_onset": 250.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.06369135062155584,
+          "coverage": 0.8231670080263748,
+          "mean_onset": 475.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.12100111889760723,
+          "coverage": 0.9937554384584482,
+          "mean_onset": 225.0,
+          "event_rate": 1.0
+        }
+      ],
+      "spearman_cond_onset": -0.8455943246644705
+    },
+    "width_64": {
+      "config": {
+        "width": 64,
+        "depth": 2,
+        "lr": 0.001,
+        "weight_decay": 0.01
+      },
+      "rows": [
+        {
+          "conditioning": 0.0022321528571425686,
+          "coverage": 0.2073755445569059,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0022321528571430894,
+          "coverage": 0.4787544460236459,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0032982769834907664,
+          "coverage": 0.5098440386097995,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.009866098161218874,
+          "coverage": 0.5006884145675659,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.023574428863073107,
+          "coverage": 0.6553177502870543,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.043143728374418704,
+          "coverage": 0.7168037233576868,
+          "mean_onset": 525.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.06369135062155584,
+          "coverage": 0.8231670080263748,
+          "mean_onset": 3300.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.12100111889760723,
+          "coverage": 0.9937554384584482,
+          "mean_onset": 325.0,
+          "event_rate": 1.0
+        }
+      ],
+      "spearman_cond_onset": -0.8455943246644705
+    },
+    "width_512": {
+      "config": {
+        "width": 512,
+        "depth": 2,
+        "lr": 0.001,
+        "weight_decay": 0.01
+      },
+      "rows": [
+        {
+          "conditioning": 0.0022321528571425686,
+          "coverage": 0.2073755445569059,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0022321528571430894,
+          "coverage": 0.4787544460236459,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0032982769834907664,
+          "coverage": 0.5098440386097995,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.009866098161218874,
+          "coverage": 0.5006884145675659,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.023574428863073107,
+          "coverage": 0.6553177502870543,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.043143728374418704,
+          "coverage": 0.7168037233576868,
+          "mean_onset": 175.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.06369135062155584,
+          "coverage": 0.8231670080263748,
+          "mean_onset": 375.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.12100111889760723,
+          "coverage": 0.9937554384584482,
+          "mean_onset": 200.0,
+          "event_rate": 1.0
+        }
+      ],
+      "spearman_cond_onset": -0.7910398521054723
+    },
+    "depth_1": {
+      "config": {
+        "width": 256,
+        "depth": 1,
+        "lr": 0.001,
+        "weight_decay": 0.01
+      },
+      "rows": [
+        {
+          "conditioning": 0.0022321528571425686,
+          "coverage": 0.2073755445569059,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0022321528571430894,
+          "coverage": 0.4787544460236459,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0032982769834907664,
+          "coverage": 0.5098440386097995,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.009866098161218874,
+          "coverage": 0.5006884145675659,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.023574428863073107,
+          "coverage": 0.6553177502870543,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.043143728374418704,
+          "coverage": 0.7168037233576868,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.06369135062155584,
+          "coverage": 0.8231670080263748,
+          "mean_onset": 10125.0,
+          "event_rate": 0.75
+        },
+        {
+          "conditioning": 0.12100111889760723,
+          "coverage": 0.9937554384584482,
+          "mean_onset": 1975.0,
+          "event_rate": 1.0
+        }
+      ],
+      "spearman_cond_onset": -0.7637626158259734
+    },
+    "depth_3": {
+      "config": {
+        "width": 256,
+        "depth": 3,
+        "lr": 0.001,
+        "weight_decay": 0.01
+      },
+      "rows": [
+        {
+          "conditioning": 0.0022321528571425686,
+          "coverage": 0.2073755445569059,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0022321528571430894,
+          "coverage": 0.4787544460236459,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0032982769834907664,
+          "coverage": 0.5098440386097995,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.009866098161218874,
+          "coverage": 0.5006884145675659,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.023574428863073107,
+          "coverage": 0.6553177502870543,
+          "mean_onset": 14550.0,
+          "event_rate": 0.25
+        },
+        {
+          "conditioning": 0.043143728374418704,
+          "coverage": 0.7168037233576868,
+          "mean_onset": 100.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.06369135062155584,
+          "coverage": 0.8231670080263748,
+          "mean_onset": 1250.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.12100111889760723,
+          "coverage": 0.9937554384584482,
+          "mean_onset": 1150.0,
+          "event_rate": 1.0
+        }
+      ],
+      "spearman_cond_onset": -0.8624886920341297
+    },
+    "lr_3e-4": {
+      "config": {
+        "width": 256,
+        "depth": 2,
+        "lr": 0.0003,
+        "weight_decay": 0.01
+      },
+      "rows": [
+        {
+          "conditioning": 0.0022321528571425686,
+          "coverage": 0.2073755445569059,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0022321528571430894,
+          "coverage": 0.4787544460236459,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0032982769834907664,
+          "coverage": 0.5098440386097995,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.009866098161218874,
+          "coverage": 0.5006884145675659,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.023574428863073107,
+          "coverage": 0.6553177502870543,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.043143728374418704,
+          "coverage": 0.7168037233576868,
+          "mean_onset": 650.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.06369135062155584,
+          "coverage": 0.8231670080263748,
+          "mean_onset": 925.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.12100111889760723,
+          "coverage": 0.9937554384584482,
+          "mean_onset": 400.0,
+          "event_rate": 1.0
+        }
+      ],
+      "spearman_cond_onset": -0.8455943246644705
+    },
+    "lr_3e-3": {
+      "config": {
+        "width": 256,
+        "depth": 2,
+        "lr": 0.003,
+        "weight_decay": 0.01
+      },
+      "rows": [
+        {
+          "conditioning": 0.0022321528571425686,
+          "coverage": 0.2073755445569059,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0022321528571430894,
+          "coverage": 0.4787544460236459,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0032982769834907664,
+          "coverage": 0.5098440386097995,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.009866098161218874,
+          "coverage": 0.5006884145675659,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.023574428863073107,
+          "coverage": 0.6553177502870543,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.043143728374418704,
+          "coverage": 0.7168037233576868,
+          "mean_onset": 100.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.06369135062155584,
+          "coverage": 0.8231670080263748,
+          "mean_onset": 200.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.12100111889760723,
+          "coverage": 0.9937554384584482,
+          "mean_onset": 100.0,
+          "event_rate": 1.0
+        }
+      ],
+      "spearman_cond_onset": -0.8247860988423227
+    },
+    "wd_1e-3": {
+      "config": {
+        "width": 256,
+        "depth": 2,
+        "lr": 0.001,
+        "weight_decay": 0.001
+      },
+      "rows": [
+        {
+          "conditioning": 0.0022321528571425686,
+          "coverage": 0.2073755445569059,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0022321528571430894,
+          "coverage": 0.4787544460236459,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0032982769834907664,
+          "coverage": 0.5098440386097995,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.009866098161218874,
+          "coverage": 0.5006884145675659,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.023574428863073107,
+          "coverage": 0.6553177502870543,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.043143728374418704,
+          "coverage": 0.7168037233576868,
+          "mean_onset": 275.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.06369135062155584,
+          "coverage": 0.8231670080263748,
+          "mean_onset": 500.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.12100111889760723,
+          "coverage": 0.9937554384584482,
+          "mean_onset": 225.0,
+          "event_rate": 1.0
+        }
+      ],
+      "spearman_cond_onset": -0.8455943246644705
+    },
+    "wd_1e-1": {
+      "config": {
+        "width": 256,
+        "depth": 2,
+        "lr": 0.001,
+        "weight_decay": 0.1
+      },
+      "rows": [
+        {
+          "conditioning": 0.0022321528571425686,
+          "coverage": 0.2073755445569059,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0022321528571430894,
+          "coverage": 0.4787544460236459,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0032982769834907664,
+          "coverage": 0.5098440386097995,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.009866098161218874,
+          "coverage": 0.5006884145675659,
+          "mean_onset": 15000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.023574428863073107,
+          "coverage": 0.6553177502870543,
+          "mean_onset": 11375.0,
+          "event_rate": 0.75
+        },
+        {
+          "conditioning": 0.043143728374418704,
+          "coverage": 0.7168037233576868,
+          "mean_onset": 250.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.06369135062155584,
+          "coverage": 0.8231670080263748,
+          "mean_onset": 350.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.12100111889760723,
+          "coverage": 0.9937554384584482,
+          "mean_onset": 225.0,
+          "event_rate": 1.0
+        }
+      ],
+      "spearman_cond_onset": -0.9132233209773138
+    }
+  }
+}

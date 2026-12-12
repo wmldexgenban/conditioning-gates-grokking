@@ -1,0 +1,139 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\title{Technical Addendum to\\
+Conditioning Gates Grokking in Structured Algorithmic Tasks}
+\author{Hongxiang Sun \and Cuiyao Mai}
+\date{}
+\begin{document}
+\maketitle
+
+\section{Definitions and Analysis Protocol}
+
+\paragraph{Tasks, candidate features, and grokking events.}
+On sparse parity, the seven-dimensional candidate design comprises the nonconstant Walsh characters on support bits $(0,3,7)$, each scaled by $1/\sqrt{7}$. On overlapping chain and star conjunctions, the candidate design comprises the seven nonempty signed products of the three elementary pairwise conjunctions, likewise scaled by $1/\sqrt{7}$. Input coverage $C$ is normalized perplexity $\exp(H(p_D))/8$ across the eight support patterns on parity and $\exp(H(p_D))/16$ across the 16 four-bit signal patterns on conjunctions. Whereas earlier composition sweeps added a $10^{-8}$ floor to reported $\lambda_{\min}$ values, our matched-target and matched-Gram controls compare unshifted eigenvalues directly. Parity experiments use weight decay $.01$ and a 15k-step budget, chain uses $.01$ and 12k steps, and star uses $.10$ and 20k steps. A run records a grokking event when test accuracy reaches at least $.95$ across three consecutive evaluations; onset is defined as the first evaluation of that window, and runs not reaching this criterion within budget are right-censored at the horizon.
+
+\paragraph{Statistical units and resampling.}
+Composition-level restricted mean survival time (RMST) integrates the Kaplan--Meier no-event curve up to the step budget, retaining both observed events and right-censored runs without ad-hoc imputation. Secondary run-weighted sensitivity analyses that substitute the budget horizon for censored runs are reported separately from composition-level partial correlations and uncensored onset rankings. Because the headline and denser parity banks share 11 count vectors (88 runs), the unseen-transfer timing evaluation excludes all shared vectors before analyzing the remaining 64 unseen compositions (51 event-positive compositions, 339 observed onsets). On the 16-rung fixed-coverage ladder, the hierarchical bootstrap resamples rungs and shared initialization seed IDs while keeping the two data draws paired within each initialization ($\rho=.876$, $95\%$ CI $[.687,.943]$). For the matched-coverage graph across deduplicated count-vector nodes, significance is assessed by permuting the entire outcome profile of each node while preserving the graph topology and shared-node dependencies.
+
+\paragraph{Training-only support and rule recovery.}
+Our initial parity support audit used an internal $358/154$ fit/validation split of the 512 training examples. More directly, solving an exact affine linear system over $\mathbb{F}_2$ across all 16 input bits plus an intercept achieves full rank $17$ and recovers the target support uniquely in all $1{,}018$ distinct training sets across 134 parity compositions. Likewise, across all 64 matched-Gram conjunction training sets, a degree-two system over an intercept, 20 single bits, and all 190 pairwise products achieves full rank $211$ and recovers the target uniquely from training labels alone. Test labels are used strictly to evaluate downstream neural generalization, never to select candidate features.
+
+\clearpage
+\section{Held-Out Conjunction Compositions}
+
+ Topology-specific cutoffs were calibrated on the $N=512$ development banks and frozen prior to $N=768$ held-out training: a high-coverage screen at $C=.72$, paired with development-gap midpoint cutoffs $E=.0045875331$ (chain) and $E=.0152350863$ (star). Within the high-coverage domain ($C\ge .72$), the frozen rule predicts 1 when $E$ meets or exceeds the task cutoff and 0 otherwise; dashes mark low-coverage controls ($C<.72$) outside the cutoff domain. A composition is scored positive when at least one of its eight seeds groks, with per-composition Wilson $95\%$ confidence intervals reported below. The frozen cutoffs classify $6/12$ chain and $8/12$ star primary compositions correctly.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{4.8pt}
+\begin{tabular}{@{}rrrcrl@{\qquad}rrrcrl@{}}
+\toprule
+\multicolumn{6}{c}{Chain} & \multicolumn{6}{c}{Star} \\
+\cmidrule(r){1-6}\cmidrule(l){7-12}
+ID & $C$ & $E$ & Pred. & Events & 95\% CI & ID & $C$ & $E$ & Pred. & Events & 95\% CI\\
+\midrule
+0 & 0.762 & 0.00322 & 0 & 0/8 & [0.000, 0.324] & 16 & 0.762 & 0.01064 & 0 & 0/8 & [0.000, 0.324] \\
+1 & 0.763 & 0.00405 & 0 & 0/8 & [0.000, 0.324] & 17 & 0.763 & 0.01339 & 0 & 0/8 & [0.000, 0.324] \\
+2 & 0.762 & 0.00450 & 0 & 8/8 & [0.676, 1.000] & 18 & 0.762 & 0.01504 & 0 & 4/8 & [0.215, 0.785] \\
+3 & 0.762 & 0.00468 & 1 & 0/8 & [0.000, 0.324] & 19 & 0.762 & 0.01557 & 1 & 4/8 & [0.215, 0.785] \\
+4 & 0.762 & 0.00512 & 1 & 5/8 & [0.306, 0.863] & 20 & 0.762 & 0.01707 & 1 & 6/8 & [0.409, 0.929] \\
+5 & 0.762 & 0.00668 & 1 & 8/8 & [0.676, 1.000] & 21 & 0.763 & 0.02216 & 1 & 8/8 & [0.676, 1.000] \\
+6 & 0.845 & 0.00323 & 0 & 8/8 & [0.676, 1.000] & 22 & 0.845 & 0.01068 & 0 & 1/8 & [0.022, 0.471] \\
+7 & 0.845 & 0.00405 & 0 & 2/8 & [0.071, 0.591] & 23 & 0.845 & 0.01339 & 0 & 3/8 & [0.137, 0.694] \\
+8 & 0.845 & 0.00449 & 0 & 1/8 & [0.022, 0.471] & 24 & 0.845 & 0.01490 & 0 & 1/8 & [0.022, 0.471] \\
+9 & 0.845 & 0.00468 & 1 & 0/8 & [0.000, 0.324] & 25 & 0.845 & 0.01559 & 1 & 3/8 & [0.137, 0.694] \\
+10 & 0.845 & 0.00514 & 1 & 1/8 & [0.022, 0.471] & 26 & 0.845 & 0.01708 & 1 & 4/8 & [0.215, 0.785] \\
+11 & 0.845 & 0.00666 & 1 & 6/8 & [0.409, 0.929] & 27 & 0.845 & 0.02201 & 1 & 8/8 & [0.676, 1.000] \\
+12 & 0.638 & 0.00323 & --- & 0/8 & [0.000, 0.324] & 28 & 0.634 & 0.01061 & --- & 0/8 & [0.000, 0.324] \\
+13 & 0.636 & 0.00406 & --- & 0/8 & [0.000, 0.324] & 29 & 0.636 & 0.01337 & --- & 0/8 & [0.000, 0.324] \\
+14 & 0.635 & 0.00465 & --- & 0/8 & [0.000, 0.324] & 30 & 0.637 & 0.01563 & --- & 0/8 & [0.000, 0.324] \\
+15 & 0.634 & 0.00511 & --- & 0/8 & [0.000, 0.324] & 31 & 0.637 & 0.01699 & --- & 0/8 & [0.000, 0.324] \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Comparison against frozen count baselines.}
+Six rare-pattern count summaries---using the smallest count, second-smallest count, or sum of the two smallest counts across either the 16 input cells or the realizable signed-conjunction patterns---were frozen alongside $E$ and evaluated across the 12 high-coverage compositions per topology via Spearman rank correlation with the seed grokking rate:
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Score & Chain & Star \\
+\midrule
+Minimum Gram eigenvalue ($E$) & .269 & .908 \\
+Minimum input count & .169 & .300 \\
+Second-smallest input count & .486 & .553 \\
+Sum of two smallest input counts & .432 & .433 \\
+Minimum realizable conjunction-pattern count & $-.072$ & .724 \\
+Second-smallest realizable conjunction-pattern count & .380 & .590 \\
+Sum of two smallest realizable conjunction-pattern counts & .350 & .631 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\clearpage
+\section{Matched Parity and Conjunction Controls}
+
+\paragraph{Minimum-count matching on sparse parity.}
+Across eight parity pairs matched on exact minimum support-cell count, coverage ($|\Delta C|\le .00257$), and class balance ($\le .00196$) with eight seeds per arm, higher-$E$ arms yield a mean event-rate difference of $+.125$ ($95\%$ CI $[-.172,.422]$) and a mean 15k RMST difference of $-1{,}409$ steps ($[-3{,}984,855]$). Because the second-smallest count can still differ across arms in this design, our primary mechanistic test holds the entire count multiset fixed.
+
+\paragraph{Full-multiset, full-spectrum matching on sparse parity.}
+Across 16 prespecified matched pairs ($N=512$, eight shared initialization seeds per arm), both arms share the exact sorted pattern-count multiset, coverage $C$, all seven Gram eigenvalues, class counts, and all 16 single-bit marginals, contrasting lower versus higher target-weighted inverse rate $\tau_S$. Uncertainty is estimated via a crossed bootstrap resampling the 16 pairs and a shared vector of eight seed IDs; exact two-sided paired sign-flip tests operate on pair-level contrasts (Holm-adjusted $p=.03125$ on both event rate and RMST):
+
+\begin{center}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+Pair & Lower $\tau_S$ & Higher $\tau_S$ & Lower events & Higher events & RMST difference \\
+\midrule
+1 & 11.01 & 14.94 & 0/8 & 0/8 & \(0.0\) \\
+2 & 10.52 & 14.35 & 0/8 & 0/8 & \(0.0\) \\
+3 & 11.38 & 13.66 & 0/8 & 0/8 & \(0.0\) \\
+4 & 12.38 & 15.24 & 1/8 & 0/8 & \(-325.0\) \\
+5 & 11.10 & 12.87 & 0/8 & 0/8 & \(0.0\) \\
+6 & 10.88 & 12.92 & 0/8 & 0/8 & \(0.0\) \\
+7 & 12.49 & 15.27 & 0/8 & 0/8 & \(0.0\) \\
+8 & 9.54 & 13.03 & 0/8 & 0/8 & \(0.0\) \\
+9 & 10.81 & 13.23 & 0/8 & 0/8 & \(0.0\) \\
+10 & 9.09 & 12.26 & 8/8 & 1/8 & -10{,}912.5 \\
+11 & 13.36 & 14.82 & 2/8 & 0/8 & \(-712.5\) \\
+12 & 8.88 & 11.62 & 5/8 & 2/8 & -3{,}350.0 \\
+13 & 9.16 & 10.71 & 0/8 & 0/8 & \(0.0\) \\
+14 & 9.12 & 10.53 & 8/8 & 2/8 & -7{,}100.0 \\
+15 & 8.56 & 10.13 & 8/8 & 7/8 & -8{,}125.0 \\
+16 & 7.78 & 8.60 & 8/8 & 7/8 & -3{,}525.0 \\
+\midrule
+Total & & & 40/128 & 19/128 & \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Identical $7\times 7$ circuit Gram, opposite coverage on conjunctions.}
+Four preimage-reallocated conjunction pairs ($N=768$; two chain, two star) hold rank $7$, class counts, and every entry of the $7\times 7$ candidate circuit Gram identical to within $1.4\times 10^{-17}$. Every high-coverage arm ($C\approx 1$) achieves $8/8$ grokking events, whereas every matched low-coverage arm ($C\simeq .342$ chain, $.332$ star) records $0/8$ events. On chain, high-coverage RMST is $200$ steps in both pairs versus $12{,}000$ steps (budget horizon) at low coverage; on star, high-coverage RMST is $5{,}725$ and $5{,}225$ steps versus $20{,}000$ steps at low coverage.
+
+\clearpage
+\section{Target Subspaces and Score Calibration}
+
+\paragraph{Why permuting pattern counts preserves the full Walsh spectrum.}
+Let $X\in\{\pm1\}^{8\times 7}$ collect the seven nonconstant Walsh characters on the eight support configurations and set $Q=X/\sqrt{8}$, whose columns form an orthonormal basis of $\mathbf{1}^\perp$. For support-cell probability vector $p\in\mathbb{R}^8$, the trace-normalized Gram matrix is $G=(8/7)Q^\top\operatorname{diag}(p)Q$. Because any permutation matrix $U$ on the eight cells fixes $\mathbf{1}$, it preserves $\mathbf{1}^\perp$ and therefore satisfies $UQ=QO$ for an orthogonal matrix $O\in O(7)$. Conjugating $\operatorname{diag}(p)$ by $U$ replaces $G$ with $O^\top G O$, leaving all seven eigenvalues invariant while rotating $G$'s eigenspaces relative to the target coordinate $e_S$.
+
+\paragraph{Closed-form target-weighted inverse rate and risk.}
+For L2 penalty $\lambda>0$, set $a_i=((8/7)p_i+\lambda)^{-1}$ and $y_i=\chi_S(i)\in\{\pm1\}$. Compressing $(A+\lambda I)^{-1}$ onto $\mathbf{1}^\perp$ via the rank-one Sherman--Morrison update along $\mathbf{1}$ (with $A=\operatorname{diag}((8/7)p)$ and $Qe_S=y/\sqrt{8}$) yields the explicit cell-count formula
+\[
+\tau_S = e_S^\top(G+\lambda I)^{-1}e_S
+  = \frac{1}{8}\left[\sum_i a_i - \frac{\bigl(\sum_i y_i a_i\bigr)^2}{\sum_i a_i}\right].
+\]
+Under zero-initialized fixed-feature gradient flow, uniform population squared risk satisfies $R_S(t)=\sum_\mu q_\mu[1-h_\mu(t)]^2$, converging as $t\to\infty$ to $R_S(\infty)=\sum_\mu q_\mu[\lambda/(\mu+\lambda)]^2$. Including an equally penalized constant (DC) feature at scale $1/\sqrt{7}$ instead places uniform target weight $1/8$ on every support-cell direction, rendering both $R_S(t)$ and $\tau_S$ symmetric in the eight cell counts; restricting the candidate family to zero-mean features is therefore what breaks permutation symmetry.
+
+\paragraph{Upper weight-decay asymptote and calibrated memorization proxy.}
+For $E>0$, recovery threshold $\rho_\star\in(0,1)$, and critical decay $\lambda_\star=E(1-\rho_\star)/\rho_\star$, letting $\delta=\lambda_\star-\lambda\downarrow 0$ gives the exact fixed-feature recovery time
+\[
+ T = \frac{1}{E+\lambda}\log\frac{E}{\rho_\star\delta},
+ \qquad
+ \frac{1}{T}\sim\frac{E+\lambda_\star}{\log[E/(\rho_\star\delta)]},
+\]
+so inverse onset vanishes inverse-logarithmically at the upper regularization edge. Whereas the idealized flow defines a constant ratio $\mathrm{Cap}_\star=\rho_\star/(1-\rho_\star)$, our modular-addition boundary predictor substitutes the composition-dependent interpolation norm proxy $\mathrm{Cap}(D)$ calibrated on $p\in\{23,29,31\}$ and evaluates $\widehat\lambda_{\mathrm{hi}}(D)=E(D)/\mathrm{Cap}(D)$---equivalent to an effective threshold $\rho_{\mathrm{eff}}(D)=\mathrm{Cap}(D)/(1+\mathrm{Cap}(D))$. Earlier exploratory scripts weighted $E(D)$ by coverage and negated the margin sign; we keep frozen legacy outputs distinct from the pure spectral boundary ratio reported in the main text.
+
+\end{document}

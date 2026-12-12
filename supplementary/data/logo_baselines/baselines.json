@@ -1,0 +1,198 @@
+{
+  "substrate": "main_dev/fig03_logo (p=29, conditioning_ablation, matches paper +0.73)",
+  "n_groups": 10,
+  "p": 29,
+  "lam": 1.0,
+  "verification": {
+    "max_delta_power_err": 0.0
+  },
+  "predictors_vs_gold_delta_duration": {
+    "g": {
+      "spearman": 0.7333333333333332,
+      "p": 0.01580059625057158,
+      "boot_median": 0.7391304347826088,
+      "ci95": [
+        0.1446540880503145,
+        0.9627329192546584
+      ]
+    },
+    "excite_only": {
+      "spearman": 0.7333333333333332,
+      "p": 0.01580059625057158,
+      "boot_median": 0.7391304347826088,
+      "ci95": [
+        0.1446540880503145,
+        0.9627329192546584
+      ]
+    },
+    "coverage": {
+      "spearman": 0.7333333333333332,
+      "p": 0.01580059625057158,
+      "boot_median": 0.7391304347826088,
+      "ci95": [
+        0.1446540880503145,
+        0.9627329192546584
+      ]
+    },
+    "richness": {
+      "spearman": -0.5030303030303029,
+      "p": 0.13833369839449197,
+      "boot_median": -0.5185185185185185,
+      "ci95": [
+        -0.9215813598166538,
+        0.21568627450980388
+      ]
+    },
+    "leverage": {
+      "spearman": 0.6727272727272726,
+      "p": 0.0330412225454377,
+      "boot_median": 0.6809815950920245,
+      "ci95": [
+        0.01886792452830189,
+        0.9622641509433963
+      ]
+    },
+    "power": {
+      "spearman": -0.7416447632896789,
+      "p": 0.014075178336931745,
+      "boot_median": -0.7530864197530863,
+      "ci95": [
+        -0.9843357049772563,
+        -0.15381944444444484
+      ]
+    },
+    "group_size": {
+      "spearman": null,
+      "note": "constant on this substrate"
+    }
+  },
+  "capacity_ablation": {
+    "full_g_spearman": 0.7333333333333332,
+    "excite_only_spearman": 0.7333333333333332,
+    "capacity_marginal_gain": 0.0,
+    "reading": "excitation alone carries the ranking; the calibrated Capacity term adds little here -- Cap's role is the lambda-flip prediction, not ranking."
+  },
+  "substrate_limitation": "This is a 1-D dose sweep; monotone predictors are collinear, so coverage/entropy tie g here. The coverage-vs-conditioning adjudication is the DECOUPLED parity partial correlation, not this rank.",
+  "rows": [
+    {
+      "group": "dose_0.000",
+      "delta_duration": 725.0,
+      "event_rate": 1.0,
+      "g": 0.007675377657879592,
+      "excite_only": 0.0077919090473414915,
+      "coverage": 0.0040261183099770115,
+      "richness": 0.3361565628336578,
+      "leverage": 1.2078077160174832,
+      "power": -0.007803606649760653,
+      "group_size": 30.0
+    },
+    {
+      "group": "dose_0.100",
+      "delta_duration": 675.0,
+      "event_rate": 1.0,
+      "g": 0.010209950736531824,
+      "excite_only": 0.010317327260456064,
+      "coverage": 0.004135128080668848,
+      "richness": 0.29053965862552644,
+      "leverage": 1.7404189644191361,
+      "power": -0.007803606649760653,
+      "group_size": 30.0
+    },
+    {
+      "group": "dose_0.200",
+      "delta_duration": 1225.0,
+      "event_rate": 1.0,
+      "g": 0.015332370570175823,
+      "excite_only": 0.01544415229478592,
+      "coverage": 0.006240278805279664,
+      "richness": 0.35788275212973986,
+      "leverage": 1.5771272232310771,
+      "power": -0.010854231238846879,
+      "group_size": 30.0
+    },
+    {
+      "group": "dose_0.300",
+      "delta_duration": 425.0,
+      "event_rate": 1.0,
+      "g": 0.020506339105818457,
+      "excite_only": 0.020615589742293466,
+      "coverage": 0.01192207398036238,
+      "richness": 0.4752705690508492,
+      "leverage": 1.9445148535248775,
+      "power": -0.019624776932469334,
+      "group_size": 30.0
+    },
+    {
+      "group": "dose_0.400",
+      "delta_duration": 750.0,
+      "event_rate": 1.0,
+      "g": 0.028145364313222954,
+      "excite_only": 0.028254203632756714,
+      "coverage": 0.021411927318855883,
+      "richness": 0.1890335536613179,
+      "leverage": 2.230381674872991,
+      "power": -0.02915797877336357,
+      "group_size": 30.0
+    },
+    {
+      "group": "dose_0.500",
+      "delta_duration": 1425.0,
+      "event_rate": 1.0,
+      "g": 0.030675841985041412,
+      "excite_only": 0.030779819352420516,
+      "coverage": 0.027102065064897207,
+      "richness": 0.20050299896548296,
+      "leverage": 2.744455539232129,
+      "power": -0.03411524373062802,
+      "group_size": 30.0
+    },
+    {
+      "group": "dose_0.600",
+      "delta_duration": 975.0,
+      "event_rate": 1.0,
+      "g": 0.030688023159003205,
+      "excite_only": 0.03079623924095931,
+      "coverage": 0.02916789162307276,
+      "richness": 0.23336560491585345,
+      "leverage": 2.9245741212194893,
+      "power": -0.0379285244669858,
+      "group_size": 30.0
+    },
+    {
+      "group": "dose_0.700",
+      "delta_duration": 850.0,
+      "event_rate": 1.0,
+      "g": 0.030717746274156514,
+      "excite_only": 0.03081979770536234,
+      "coverage": 0.031424902763892426,
+      "richness": 0.18356894583457262,
+      "leverage": 3.1269066868101483,
+      "power": -0.041360477129707585,
+      "group_size": 30.0
+    },
+    {
+      "group": "dose_0.800",
+      "delta_duration": 2100.0,
+      "event_rate": 1.0,
+      "g": 0.030824890920084065,
+      "excite_only": 0.030927102717772676,
+      "coverage": 0.03851879433596561,
+      "richness": 0.21544019780627366,
+      "leverage": 3.6036721522147754,
+      "power": -0.051275007044237375,
+      "group_size": 30.0
+    },
+    {
+      "group": "dose_0.900",
+      "delta_duration": 3375.0,
+      "event_rate": 0.75,
+      "g": 0.03188731621271761,
+      "excite_only": 0.03198567351206605,
+      "coverage": 0.05139680105853661,
+      "richness": 0.1866508629290493,
+      "leverage": 3.8063140161272146,
+      "power": -0.06385883347421761,
+      "group_size": 30.0
+    }
+  ]
+}

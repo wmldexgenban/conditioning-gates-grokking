@@ -1,0 +1,27 @@
+{
+  "single": {
+    "conditioning": {
+      "conditioning": 1.681162075684781
+    },
+    "coverage": {
+      "coverage": 0.8398998780787572
+    }
+  },
+  "joint": {
+    "conditioning": 1.7302544512361437,
+    "coverage": -0.04849244667570294
+  },
+  "joint_ci": {
+    "conditioning": [
+      0.7522308820144773,
+      3.044030364058436
+    ],
+    "coverage": [
+      -0.6689718384613171,
+      0.7313170802396037
+    ]
+  },
+  "n": 344,
+  "events": 250,
+  "time_bin_step": 500
+}

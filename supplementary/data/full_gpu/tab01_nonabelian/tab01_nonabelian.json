@@ -1,0 +1,68 @@
+{
+  "rows": [
+    {
+      "group": "S3",
+      "order": 6,
+      "is_abelian": false,
+      "g_mean": -22.302802796063407,
+      "lambda_star_mean": 0.005942794361066772,
+      "onset_mean": 8000.0,
+      "censored_rate": 1.0,
+      "per_seed": [
+        {
+          "seed": 0,
+          "g": -22.302802796063407,
+          "lambda_star": 0.005942794361066772,
+          "onset": 8000,
+          "censored": true
+        },
+        {
+          "seed": 1,
+          "g": -22.302802796063407,
+          "lambda_star": 0.005942794361066772,
+          "onset": 8000,
+          "censored": true
+        },
+        {
+          "seed": 2,
+          "g": -22.302802796063407,
+          "lambda_star": 0.005942794361066774,
+          "onset": 8000,
+          "censored": true
+        }
+      ]
+    },
+    {
+      "group": "D_4",
+      "order": 8,
+      "is_abelian": false,
+      "g_mean": -21.335368330314555,
+      "lambda_star_mean": 0.004123443157517426,
+      "onset_mean": 8000.0,
+      "censored_rate": 1.0,
+      "per_seed": [
+        {
+          "seed": 0,
+          "g": -21.344796242281486,
+          "lambda_star": 0.003683374049617433,
+          "onset": 8000,
+          "censored": true
+        },
+        {
+          "seed": 1,
+          "g": -21.316564904390884,
+          "lambda_star": 0.005001135577718301,
+          "onset": 8000,
+          "censored": true
+        },
+        {
+          "seed": 2,
+          "g": -21.344743844271303,
+          "lambda_star": 0.003685819845216544,
+          "onset": 8000,
+          "censored": true
+        }
+      ]
+    }
+  ]
+}

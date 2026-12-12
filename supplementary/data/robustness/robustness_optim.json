@@ -1,0 +1,179 @@
+{
+  "ladder_conditioning": [
+    0.0022321528571425686,
+    0.0022321528571430894,
+    0.0032982769834907664,
+    0.009866098161218874,
+    0.023574428863073107,
+    0.043143728374418704,
+    0.06369135062155584,
+    0.12100111889760723
+  ],
+  "settings": {
+    "adamw": {
+      "optimizer": "adamw",
+      "lr": 0.001,
+      "rows": [
+        {
+          "conditioning": 0.0022321528571425686,
+          "coverage": 0.2073755445569059,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0022321528571430894,
+          "coverage": 0.4787544460236459,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0032982769834907664,
+          "coverage": 0.5098440386097995,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.009866098161218874,
+          "coverage": 0.5006884145675659,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.023574428863073107,
+          "coverage": 0.6553177502870543,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.043143728374418704,
+          "coverage": 0.7168037233576868,
+          "mean_onset": 250.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.06369135062155584,
+          "coverage": 0.8231670080263748,
+          "mean_onset": 475.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.12100111889760723,
+          "coverage": 0.9937554384584482,
+          "mean_onset": 225.0,
+          "event_rate": 1.0
+        }
+      ],
+      "spearman_cond_onset": -0.8455943246644705
+    },
+    "sgd": {
+      "optimizer": "sgd",
+      "lr": 0.05,
+      "rows": [
+        {
+          "conditioning": 0.0022321528571425686,
+          "coverage": 0.2073755445569059,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0022321528571430894,
+          "coverage": 0.4787544460236459,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0032982769834907664,
+          "coverage": 0.5098440386097995,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.009866098161218874,
+          "coverage": 0.5006884145675659,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.023574428863073107,
+          "coverage": 0.6553177502870543,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.043143728374418704,
+          "coverage": 0.7168037233576868,
+          "mean_onset": 9950.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.06369135062155584,
+          "coverage": 0.8231670080263748,
+          "mean_onset": 13250.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.12100111889760723,
+          "coverage": 0.9937554384584482,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        }
+      ],
+      "spearman_cond_onset": -0.48319675695112596
+    },
+    "sgd_momentum": {
+      "optimizer": "sgd_momentum",
+      "lr": 0.02,
+      "rows": [
+        {
+          "conditioning": 0.0022321528571425686,
+          "coverage": 0.2073755445569059,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0022321528571430894,
+          "coverage": 0.4787544460236459,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.0032982769834907664,
+          "coverage": 0.5098440386097995,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.009866098161218874,
+          "coverage": 0.5006884145675659,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.023574428863073107,
+          "coverage": 0.6553177502870543,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        },
+        {
+          "conditioning": 0.043143728374418704,
+          "coverage": 0.7168037233576868,
+          "mean_onset": 2700.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.06369135062155584,
+          "coverage": 0.8231670080263748,
+          "mean_onset": 3250.0,
+          "event_rate": 1.0
+        },
+        {
+          "conditioning": 0.12100111889760723,
+          "coverage": 0.9937554384584482,
+          "mean_onset": 20000.0,
+          "event_rate": 0.0
+        }
+      ],
+      "spearman_cond_onset": -0.48319675695112596
+    }
+  }
+}

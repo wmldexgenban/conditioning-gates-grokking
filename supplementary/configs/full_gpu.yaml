@@ -1,0 +1,46 @@
+output_root: results/full_gpu
+task:
+  family: cyclic
+  modulus: 17
+  train_fraction: 0.5
+  scheme: output
+training:
+  d_model: 128
+  n_head: 4
+  n_layer: 2
+  d_mlp: 256
+  dropout: 0.0
+  lr: 0.001
+  weight_decay: 1.0
+  batch_size: 0
+  steps: 8000
+  eval_every: 100
+  seed: 0
+  device: cuda
+analysis:
+  lambda: 1.0
+  calibration_bundle: results/full_gpu/fig00_calibration/calibration_bundle.json
+  calibration_steps: 8000
+  onset_threshold: 0.95
+  onset_window: 3
+  subset_seeds: [0, 1, 2]
+  init_seeds: [0, 1, 2]
+  candidate_seeds: [0, 1, 2, 3, 4, 5]
+  richness_candidate_seed_count: 64
+  replicate_seeds: [0, 1, 2]
+  strategies: [uniform, front_loaded, tail_loaded, alternating]
+  group_scheme: output
+  lambdas: [0.1, 0.3, 1.0, 3.0]
+  compositions: [uniform, front_loaded, tail_loaded, alternating]
+  calibration_dev_moduli: [17, 19, 23]
+  calibration_subset_seeds: [0, 1, 2, 3]
+  calibration_init_seeds: [0, 1, 2, 3]
+  calibration_lambdas: [0.1, 1.0, 3.0]
+  calibration_compositions: [uniform, front_loaded, tail_loaded, alternating]
+  cyclic_moduli: [29, 31]
+  composite_moduli: [15]
+  multiplicative_primes: [29]
+  competition_modulus: 16
+  competition_lambda: 0.1
+  competition_curriculum_switch_step: 1000
+  competition_compositions: [shortcut_strong, shortcut_favoring, balanced, true_favoring, true_strong]

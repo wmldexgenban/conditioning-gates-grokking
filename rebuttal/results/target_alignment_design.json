@@ -1,0 +1,3222 @@
+{
+  "status": "frozen_before_training",
+  "created_utc": "2026-10-25T13:39:42.906771+00:00",
+  "n_pairs": 16,
+  "experiment": "E5 target spectral alignment under exact count-multiset and first-moment matching",
+  "selection_timing": "After the first-phase results and review, before every new E5 training outcome; geometry-only selection",
+  "pilot_path": "rebuttal\\results\\target_alignment_feasibility_pilot.json",
+  "pilot_sha256": "c4c0e51abef6c8ebb3e376b2916f5f4ca0b5ac2a831b7bfb562ea71ecf619455",
+  "init_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "test_seed": 999,
+  "training_engine": "batched",
+  "training_config": {
+    "n_bits": 16,
+    "support": [
+      0,
+      3,
+      7
+    ],
+    "train_size": 512,
+    "test_size": 1024,
+    "width": 256,
+    "depth": 2,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "steps": 15000,
+    "batch_size": 0,
+    "eval_every": 100
+  },
+  "event_definition": {
+    "threshold": 0.95,
+    "consecutive_evaluations": 3
+  },
+  "selection_protocol": {
+    "pair_unit": "one disjoint count multiset per pair; two assignments are never reused",
+    "candidate_construction": "four low/high count pairs with common gap; bijections between +/- cells of a degree-two Walsh character; swap all four pairs between arms",
+    "hard_constraints": [
+      "same count multiset in both arms",
+      "exact positive and negative label counts",
+      "exact support-bit marginal sums for all three support bits",
+      "coverage in [0.55,0.90]",
+      "raw lambda_min in [0.015,0.060]",
+      "target tau slow/fast ratio >=1.10",
+      "exclude any complementary 4/4 partition as a pair"
+    ],
+    "pair_choice": "prefer same positive/negative value partition if available; otherwise maximum tau relative gap; tie-break lexically. Minimum-eigenspace mass gap is descriptive only.",
+    "bank_choice": "take the first 48 exact-constraint/tau-gap candidates in RNG-shuffled pool order; sort by raw lambda_min; select zero-based ranks [0,3,6,9,13,16,19,22,25,28,31,34,38,41,44,47], equivalent to 1-based ranks [1,4,7,10,14,17,20,23,26,29,32,35,39,42,45,48]",
+    "secondary_only": "absolute target mass gap in the minimum eigenspace >=0.05; never a feasibility requirement",
+    "known_important_limit": "Degree-two pattern structure changes with q/tau; label-specific nuisance correlations are not fixed. Do not claim that only q changed.",
+    "tau_crosscheck": "closed-form 8-pattern resolvent diagonal is checked against sum_j q_j/(mu_j+0.01) by eigenspace projection for each selected pair",
+    "modal_response_diagnostic": "record r_infinity=1-0.01*tau and r(t)=sum_j q_j*mu_j/(mu_j+0.01)*(1-exp(-(mu_j+0.01)t)) on logspace(-2,4,301); report fast-minus-slow min/max/nonnegative, without treating it as an MLP onset law"
+  },
+  "pool_summary": {
+    "seed": 2026102701,
+    "requested_draws": 180000,
+    "unique_multisets_generated": 110489,
+    "multisets_in_spectral_coverage_bands_before_exclusion": 41077,
+    "eligible_before_alignment_search": 41077,
+    "eligible_multisets_scanned_for_alignment": 65,
+    "tau_separated_multisets_found": 48,
+    "stop_after_eligible_target": 48
+  },
+  "exclusions_verified": {
+    "paths_and_fields": [
+      {
+        "path": "results/decisive_parity/parity_decisive.json",
+        "count_vector_fields_used": [
+          "compositions[].counts",
+          "doses[].counts",
+          "E2 pair arms[].counts"
+        ],
+        "vectors_found": 28,
+        "sha256": "a68ca2dcc57dead51b23426120e344399d8b0931295673a51e0b7418f2a01c42"
+      },
+      {
+        "path": "results/decisive_parity_v2/parity_decisive_v2.json",
+        "count_vector_fields_used": [
+          "compositions[].counts",
+          "doses[].counts",
+          "E2 pair arms[].counts"
+        ],
+        "vectors_found": 43,
+        "sha256": "640c72b62537095840aaee5e2c91fab704f0fec529937847ada9dee8016e7495"
+      },
+      {
+        "path": "results/decisive_parity_v2/parity_decisive_dense.json",
+        "count_vector_fields_used": [
+          "compositions[].counts",
+          "doses[].counts",
+          "E2 pair arms[].counts"
+        ],
+        "vectors_found": 75,
+        "sha256": "bd8d353800bb3154e6bbdc4fd6d3c6a7e5245789bc57c653bd329e23ec6e77ae"
+      },
+      {
+        "path": "results/parity_dose_response/dose_response_merged.json",
+        "count_vector_fields_used": [
+          "compositions[].counts",
+          "doses[].counts",
+          "E2 pair arms[].counts"
+        ],
+        "vectors_found": 16,
+        "sha256": "8a400d670d846df153f09f333b2277bd4c98018507e18b8667eb118a298759b1"
+      },
+      {
+        "path": "rebuttal/results/paired_design_geometry.json",
+        "count_vector_fields_used": [
+          "compositions[].counts",
+          "doses[].counts",
+          "E2 pair arms[].counts"
+        ],
+        "vectors_found": 16,
+        "sha256": "637f0b0d8032a5aa179f81445c2cd4010d079621cbf39f84903b77166d97de32"
+      }
+    ],
+    "unique_exact_count_vectors": 166,
+    "unique_sorted_count_multisets_excluded": 166,
+    "exclusion_rule": "Exclude every prior vector and every permutation-equivalent count multiset."
+  },
+  "groups": [
+    {
+      "cid": 0,
+      "pair_id": 1,
+      "arm": "fast_geometry",
+      "counts": [
+        23,
+        115,
+        156,
+        64,
+        42,
+        76,
+        1,
+        35
+      ],
+      "coverage": 0.7417788428251384,
+      "lambda_min_raw": 0.015113386149398621,
+      "target_tau": 11.011993662523178,
+      "target_min_mass": 0.08705460594256514,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.015113386149398621,
+          "eigenvalue_min": 0.015113386149398621,
+          "eigenvalue_max": 0.015113386149398621,
+          "multiplicity": 1,
+          "target_mass": 0.08705460594256514
+        },
+        {
+          "eigenvalue": 0.06110219474519083,
+          "eigenvalue_min": 0.06110219474519083,
+          "eigenvalue_max": 0.06110219474519083,
+          "multiplicity": 1,
+          "target_mass": 0.3107804516130652
+        },
+        {
+          "eigenvalue": 0.085986136014676,
+          "eigenvalue_min": 0.085986136014676,
+          "eigenvalue_max": 0.085986136014676,
+          "multiplicity": 1,
+          "target_mass": 0.001852685854777578
+        },
+        {
+          "eigenvalue": 0.12198197343147842,
+          "eigenvalue_min": 0.12198197343147842,
+          "eigenvalue_max": 0.12198197343147842,
+          "multiplicity": 1,
+          "target_mass": 0.2215561830439224
+        },
+        {
+          "eigenvalue": 0.15868210295658514,
+          "eigenvalue_min": 0.15868210295658514,
+          "eigenvalue_max": 0.15868210295658514,
+          "multiplicity": 1,
+          "target_mass": 0.0058670575182740575
+        },
+        {
+          "eigenvalue": 0.23277641660984816,
+          "eigenvalue_min": 0.23277641660984816,
+          "eigenvalue_max": 0.23277641660984816,
+          "multiplicity": 1,
+          "target_mass": 0.28950793849127837
+        },
+        {
+          "eigenvalue": 0.32435779009282295,
+          "eigenvalue_min": 0.32435779009282295,
+          "eigenvalue_max": 0.32435779009282295,
+          "multiplicity": 1,
+          "target_mass": 0.08338107753611732
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.015113386149398621,
+        0.06110219474519083,
+        0.085986136014676,
+        0.12198197343147842,
+        0.15868210295658514,
+        0.23277641660984816,
+        0.32435779009282295
+      ],
+      "label_counts_y0_y1": [
+        164,
+        348
+      ]
+    },
+    {
+      "cid": 1,
+      "pair_id": 1,
+      "arm": "slow_geometry",
+      "counts": [
+        64,
+        156,
+        115,
+        23,
+        1,
+        35,
+        42,
+        76
+      ],
+      "coverage": 0.7417788428251384,
+      "lambda_min_raw": 0.0151133861493986,
+      "target_tau": 14.939123545766817,
+      "target_min_mass": 0.2795071588884313,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.0151133861493986,
+          "eigenvalue_min": 0.0151133861493986,
+          "eigenvalue_max": 0.0151133861493986,
+          "multiplicity": 1,
+          "target_mass": 0.2795071588884313
+        },
+        {
+          "eigenvalue": 0.06110219474519079,
+          "eigenvalue_min": 0.06110219474519079,
+          "eigenvalue_max": 0.06110219474519079,
+          "multiplicity": 1,
+          "target_mass": 2.18864185697798e-05
+        },
+        {
+          "eigenvalue": 0.08598613601467604,
+          "eigenvalue_min": 0.08598613601467604,
+          "eigenvalue_max": 0.08598613601467604,
+          "multiplicity": 1,
+          "target_mass": 0.0013694637667313596
+        },
+        {
+          "eigenvalue": 0.1219819734314784,
+          "eigenvalue_min": 0.1219819734314784,
+          "eigenvalue_max": 0.1219819734314784,
+          "multiplicity": 1,
+          "target_mass": 0.06169631341608563
+        },
+        {
+          "eigenvalue": 0.15868210295658516,
+          "eigenvalue_min": 0.15868210295658516,
+          "eigenvalue_max": 0.15868210295658516,
+          "multiplicity": 1,
+          "target_mass": 0.38805540254088
+        },
+        {
+          "eigenvalue": 0.23277641660984816,
+          "eigenvalue_min": 0.23277641660984816,
+          "eigenvalue_max": 0.23277641660984816,
+          "multiplicity": 1,
+          "target_mass": 0.19605768578863278
+        },
+        {
+          "eigenvalue": 0.32435779009282295,
+          "eigenvalue_min": 0.32435779009282295,
+          "eigenvalue_max": 0.32435779009282295,
+          "multiplicity": 1,
+          "target_mass": 0.07329208918066914
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.0151133861493986,
+        0.06110219474519079,
+        0.08598613601467604,
+        0.1219819734314784,
+        0.15868210295658516,
+        0.23277641660984816,
+        0.32435779009282295
+      ],
+      "label_counts_y0_y1": [
+        164,
+        348
+      ]
+    },
+    {
+      "cid": 2,
+      "pair_id": 2,
+      "arm": "fast_geometry",
+      "counts": [
+        24,
+        41,
+        107,
+        64,
+        147,
+        1,
+        84,
+        44
+      ],
+      "coverage": 0.7642904929884743,
+      "lambda_min_raw": 0.015877523310613966,
+      "target_tau": 10.519932787259581,
+      "target_min_mass": 0.08374254575793831,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.015877523310613966,
+          "eigenvalue_min": 0.015877523310613966,
+          "eigenvalue_max": 0.015877523310613966,
+          "multiplicity": 1,
+          "target_mass": 0.08374254575793831
+        },
+        {
+          "eigenvalue": 0.06549346389285553,
+          "eigenvalue_min": 0.06549346389285553,
+          "eigenvalue_max": 0.06549346389285553,
+          "multiplicity": 1,
+          "target_mass": 0.30929133159079325
+        },
+        {
+          "eigenvalue": 0.09482237954466603,
+          "eigenvalue_min": 0.09482237954466603,
+          "eigenvalue_max": 0.09482237954466603,
+          "multiplicity": 1,
+          "target_mass": 3.2786205796528006e-05
+        },
+        {
+          "eigenvalue": 0.12559592725055022,
+          "eigenvalue_min": 0.12559592725055022,
+          "eigenvalue_max": 0.12559592725055022,
+          "multiplicity": 1,
+          "target_mass": 0.2198396899857893
+        },
+        {
+          "eigenvalue": 0.17001314762409034,
+          "eigenvalue_min": 0.17001314762409034,
+          "eigenvalue_max": 0.17001314762409034,
+          "multiplicity": 1,
+          "target_mass": 0.0031626785491631745
+        },
+        {
+          "eigenvalue": 0.2217988929392687,
+          "eigenvalue_min": 0.2217988929392687,
+          "eigenvalue_max": 0.2217988929392687,
+          "multiplicity": 1,
+          "target_mass": 0.28979692259757517
+        },
+        {
+          "eigenvalue": 0.30639866543795513,
+          "eigenvalue_min": 0.30639866543795513,
+          "eigenvalue_max": 0.30639866543795513,
+          "multiplicity": 1,
+          "target_mass": 0.09413404531294418
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.015877523310613966,
+        0.06549346389285553,
+        0.09482237954466603,
+        0.12559592725055022,
+        0.17001314762409034,
+        0.2217988929392687,
+        0.30639866543795513
+      ],
+      "label_counts_y0_y1": [
+        173,
+        339
+      ]
+    },
+    {
+      "cid": 3,
+      "pair_id": 2,
+      "arm": "slow_geometry",
+      "counts": [
+        64,
+        1,
+        147,
+        24,
+        107,
+        41,
+        44,
+        84
+      ],
+      "coverage": 0.7642904929884743,
+      "lambda_min_raw": 0.01587752331061396,
+      "target_tau": 14.352266891551377,
+      "target_min_mass": 0.2738344908237509,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.01587752331061396,
+          "eigenvalue_min": 0.01587752331061396,
+          "eigenvalue_max": 0.01587752331061396,
+          "multiplicity": 1,
+          "target_mass": 0.2738344908237509
+        },
+        {
+          "eigenvalue": 0.06549346389285551,
+          "eigenvalue_min": 0.06549346389285551,
+          "eigenvalue_max": 0.06549346389285551,
+          "multiplicity": 1,
+          "target_mass": 0.00019353911056862186
+        },
+        {
+          "eigenvalue": 0.09482237954466612,
+          "eigenvalue_min": 0.09482237954466612,
+          "eigenvalue_max": 0.09482237954466612,
+          "multiplicity": 1,
+          "target_mass": 0.0003500317070409777
+        },
+        {
+          "eigenvalue": 0.12559592725055008,
+          "eigenvalue_min": 0.12559592725055008,
+          "eigenvalue_max": 0.12559592725055008,
+          "multiplicity": 1,
+          "target_mass": 0.03855050714006466
+        },
+        {
+          "eigenvalue": 0.17001314762409042,
+          "eigenvalue_min": 0.17001314762409042,
+          "eigenvalue_max": 0.17001314762409042,
+          "multiplicity": 1,
+          "target_mass": 0.48620342381745896
+        },
+        {
+          "eigenvalue": 0.22179889293926872,
+          "eigenvalue_min": 0.22179889293926872,
+          "eigenvalue_max": 0.22179889293926872,
+          "multiplicity": 1,
+          "target_mass": 0.12511839315392617
+        },
+        {
+          "eigenvalue": 0.30639866543795513,
+          "eigenvalue_min": 0.30639866543795513,
+          "eigenvalue_max": 0.30639866543795513,
+          "multiplicity": 1,
+          "target_mass": 0.0757496142471898
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.01587752331061396,
+        0.06549346389285551,
+        0.09482237954466612,
+        0.12559592725055008,
+        0.17001314762409042,
+        0.22179889293926872,
+        0.30639866543795513
+      ],
+      "label_counts_y0_y1": [
+        173,
+        339
+      ]
+    },
+    {
+      "cid": 4,
+      "pair_id": 3,
+      "arm": "fast_geometry",
+      "counts": [
+        39,
+        126,
+        66,
+        63,
+        25,
+        1,
+        90,
+        102
+      ],
+      "coverage": 0.7947214272460695,
+      "lambda_min_raw": 0.016641399859858286,
+      "target_tau": 11.383967792936938,
+      "target_min_mass": 0.14840692771106367,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.016641399859858286,
+          "eigenvalue_min": 0.016641399859858286,
+          "eigenvalue_max": 0.016641399859858286,
+          "multiplicity": 1,
+          "target_mass": 0.14840692771106367
+        },
+        {
+          "eigenvalue": 0.06798620302691669,
+          "eigenvalue_min": 0.06798620302691669,
+          "eigenvalue_max": 0.06798620302691669,
+          "multiplicity": 1,
+          "target_mass": 0.1681528875684122
+        },
+        {
+          "eigenvalue": 0.10699904989112091,
+          "eigenvalue_min": 0.10699904989112091,
+          "eigenvalue_max": 0.10699904989112091,
+          "multiplicity": 1,
+          "target_mass": 0.03958861178941255
+        },
+        {
+          "eigenvalue": 0.14396856350200277,
+          "eigenvalue_min": 0.14396856350200277,
+          "eigenvalue_max": 0.14396856350200277,
+          "multiplicity": 1,
+          "target_mass": 0.26121498358720957
+        },
+        {
+          "eigenvalue": 0.1803699675186472,
+          "eigenvalue_min": 0.1803699675186472,
+          "eigenvalue_max": 0.1803699675186472,
+          "multiplicity": 1,
+          "target_mass": 0.0055952066514166525
+        },
+        {
+          "eigenvalue": 0.21691548802812846,
+          "eigenvalue_min": 0.21691548802812846,
+          "eigenvalue_max": 0.21691548802812846,
+          "multiplicity": 1,
+          "target_mass": 0.29104487547086894
+        },
+        {
+          "eigenvalue": 0.2671193281733257,
+          "eigenvalue_min": 0.2671193281733257,
+          "eigenvalue_max": 0.2671193281733257,
+          "multiplicity": 1,
+          "target_mass": 0.08599650722161653
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.016641399859858286,
+        0.06798620302691669,
+        0.10699904989112091,
+        0.14396856350200277,
+        0.1803699675186472,
+        0.21691548802812846,
+        0.2671193281733257
+      ],
+      "label_counts_y0_y1": [
+        193,
+        319
+      ]
+    },
+    {
+      "cid": 5,
+      "pair_id": 3,
+      "arm": "slow_geometry",
+      "counts": [
+        63,
+        102,
+        90,
+        39,
+        1,
+        25,
+        66,
+        126
+      ],
+      "coverage": 0.7947214272460695,
+      "lambda_min_raw": 0.016641399859858214,
+      "target_tau": 13.661201233080572,
+      "target_min_mass": 0.26239797827373573,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.016641399859858214,
+          "eigenvalue_min": 0.016641399859858214,
+          "eigenvalue_max": 0.016641399859858214,
+          "multiplicity": 1,
+          "target_mass": 0.26239797827373573
+        },
+        {
+          "eigenvalue": 0.06798620302691666,
+          "eigenvalue_min": 0.06798620302691666,
+          "eigenvalue_max": 0.06798620302691666,
+          "multiplicity": 1,
+          "target_mass": 0.0005239148005697086
+        },
+        {
+          "eigenvalue": 0.10699904989112095,
+          "eigenvalue_min": 0.10699904989112095,
+          "eigenvalue_max": 0.10699904989112095,
+          "multiplicity": 1,
+          "target_mass": 0.024350569024285746
+        },
+        {
+          "eigenvalue": 0.14396856350200274,
+          "eigenvalue_min": 0.14396856350200274,
+          "eigenvalue_max": 0.14396856350200274,
+          "multiplicity": 1,
+          "target_mass": 0.0024654816578666408
+        },
+        {
+          "eigenvalue": 0.18036996751864745,
+          "eigenvalue_min": 0.18036996751864745,
+          "eigenvalue_max": 0.18036996751864745,
+          "multiplicity": 1,
+          "target_mass": 0.5877836939216715
+        },
+        {
+          "eigenvalue": 0.21691548802812854,
+          "eigenvalue_min": 0.21691548802812854,
+          "eigenvalue_max": 0.21691548802812854,
+          "multiplicity": 1,
+          "target_mass": 0.06454584017312776
+        },
+        {
+          "eigenvalue": 0.2671193281733256,
+          "eigenvalue_min": 0.2671193281733256,
+          "eigenvalue_max": 0.2671193281733256,
+          "multiplicity": 1,
+          "target_mass": 0.057932522148742886
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.016641399859858214,
+        0.06798620302691666,
+        0.10699904989112095,
+        0.14396856350200274,
+        0.18036996751864745,
+        0.21691548802812854,
+        0.2671193281733256
+      ],
+      "label_counts_y0_y1": [
+        193,
+        319
+      ]
+    },
+    {
+      "cid": 6,
+      "pair_id": 4,
+      "arm": "fast_geometry",
+      "counts": [
+        4,
+        18,
+        44,
+        36,
+        172,
+        22,
+        58,
+        158
+      ],
+      "coverage": 0.6603113270963437,
+      "lambda_min_raw": 0.017383436972910667,
+      "target_tau": 12.382393254803507,
+      "target_min_mass": 0.1102332255252592,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.017383436972910667,
+          "eigenvalue_min": 0.017383436972910667,
+          "eigenvalue_max": 0.017383436972910667,
+          "multiplicity": 1,
+          "target_mass": 0.1102332255252592
+        },
+        {
+          "eigenvalue": 0.04428725639189436,
+          "eigenvalue_min": 0.04428725639189436,
+          "eigenvalue_max": 0.04428725639189436,
+          "multiplicity": 1,
+          "target_mass": 0.22908361946168085
+        },
+        {
+          "eigenvalue": 0.06532678318234901,
+          "eigenvalue_min": 0.06532678318234901,
+          "eigenvalue_max": 0.06532678318234901,
+          "multiplicity": 1,
+          "target_mass": 0.0003315261624021669
+        },
+        {
+          "eigenvalue": 0.09022767600040495,
+          "eigenvalue_min": 0.09022767600040495,
+          "eigenvalue_max": 0.09022767600040495,
+          "multiplicity": 1,
+          "target_mass": 0.2277401879212664
+        },
+        {
+          "eigenvalue": 0.11949667544247294,
+          "eigenvalue_min": 0.11949667544247294,
+          "eigenvalue_max": 0.11949667544247294,
+          "multiplicity": 1,
+          "target_mass": 0.09905167689861757
+        },
+        {
+          "eigenvalue": 0.29257205645580703,
+          "eigenvalue_min": 0.29257205645580703,
+          "eigenvalue_max": 0.29257205645580703,
+          "multiplicity": 1,
+          "target_mass": 0.3233377440526502
+        },
+        {
+          "eigenvalue": 0.3707061155541608,
+          "eigenvalue_min": 0.3707061155541608,
+          "eigenvalue_max": 0.3707061155541608,
+          "multiplicity": 1,
+          "target_mass": 0.0102220199781235
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.017383436972910667,
+        0.04428725639189436,
+        0.06532678318234901,
+        0.09022767600040495,
+        0.11949667544247294,
+        0.29257205645580703,
+        0.3707061155541608
+      ],
+      "label_counts_y0_y1": [
+        120,
+        392
+      ]
+    },
+    {
+      "cid": 7,
+      "pair_id": 4,
+      "arm": "slow_geometry",
+      "counts": [
+        18,
+        4,
+        58,
+        22,
+        158,
+        36,
+        44,
+        172
+      ],
+      "coverage": 0.6603113270963437,
+      "lambda_min_raw": 0.017383436972910716,
+      "target_tau": 15.238802593750162,
+      "target_min_mass": 0.3085234480823176,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.017383436972910716,
+          "eigenvalue_min": 0.017383436972910716,
+          "eigenvalue_max": 0.017383436972910716,
+          "multiplicity": 1,
+          "target_mass": 0.3085234480823176
+        },
+        {
+          "eigenvalue": 0.04428725639189436,
+          "eigenvalue_min": 0.04428725639189436,
+          "eigenvalue_max": 0.04428725639189436,
+          "multiplicity": 1,
+          "target_mass": 0.0005137142647709148
+        },
+        {
+          "eigenvalue": 0.06532678318234895,
+          "eigenvalue_min": 0.06532678318234895,
+          "eigenvalue_max": 0.06532678318234895,
+          "multiplicity": 1,
+          "target_mass": 0.000886747063340947
+        },
+        {
+          "eigenvalue": 0.09022767600040493,
+          "eigenvalue_min": 0.09022767600040493,
+          "eigenvalue_max": 0.09022767600040493,
+          "multiplicity": 1,
+          "target_mass": 0.007496813805202023
+        },
+        {
+          "eigenvalue": 0.11949667544247294,
+          "eigenvalue_min": 0.11949667544247294,
+          "eigenvalue_max": 0.11949667544247294,
+          "multiplicity": 1,
+          "target_mass": 0.36828039918760636
+        },
+        {
+          "eigenvalue": 0.2925720564558073,
+          "eigenvalue_min": 0.2925720564558073,
+          "eigenvalue_max": 0.2925720564558073,
+          "multiplicity": 1,
+          "target_mass": 0.30439931212774074
+        },
+        {
+          "eigenvalue": 0.3707061155541606,
+          "eigenvalue_min": 0.3707061155541606,
+          "eigenvalue_max": 0.3707061155541606,
+          "multiplicity": 1,
+          "target_mass": 0.009899565469021349
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.017383436972910716,
+        0.04428725639189436,
+        0.06532678318234895,
+        0.09022767600040493,
+        0.11949667544247294,
+        0.2925720564558073,
+        0.3707061155541606
+      ],
+      "label_counts_y0_y1": [
+        120,
+        392
+      ]
+    },
+    {
+      "cid": 8,
+      "pair_id": 5,
+      "arm": "fast_geometry",
+      "counts": [
+        1,
+        28,
+        69,
+        70,
+        116,
+        43,
+        96,
+        89
+      ],
+      "coverage": 0.8156730587760581,
+      "lambda_min_raw": 0.017748461965666342,
+      "target_tau": 11.09958520690765,
+      "target_min_mass": 0.1550307334616061,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.017748461965666342,
+          "eigenvalue_min": 0.017748461965666342,
+          "eigenvalue_max": 0.017748461965666342,
+          "multiplicity": 1,
+          "target_mass": 0.1550307334616061
+        },
+        {
+          "eigenvalue": 0.07504480112149808,
+          "eigenvalue_min": 0.07504480112149808,
+          "eigenvalue_max": 0.07504480112149808,
+          "multiplicity": 1,
+          "target_mass": 0.15430873848653046
+        },
+        {
+          "eigenvalue": 0.11535148856610807,
+          "eigenvalue_min": 0.11535148856610807,
+          "eigenvalue_max": 0.11535148856610807,
+          "multiplicity": 1,
+          "target_mass": 0.07198203928467184
+        },
+        {
+          "eigenvalue": 0.15512442484297123,
+          "eigenvalue_min": 0.15512442484297123,
+          "eigenvalue_max": 0.15512442484297123,
+          "multiplicity": 1,
+          "target_mass": 0.24193114601449853
+        },
+        {
+          "eigenvalue": 0.18149704124591257,
+          "eigenvalue_min": 0.18149704124591257,
+          "eigenvalue_max": 0.18149704124591257,
+          "multiplicity": 1,
+          "target_mass": 0.04565294232059675
+        },
+        {
+          "eigenvalue": 0.20764603720042774,
+          "eigenvalue_min": 0.20764603720042774,
+          "eigenvalue_max": 0.20764603720042774,
+          "multiplicity": 1,
+          "target_mass": 0.18947457268044857
+        },
+        {
+          "eigenvalue": 0.2475877450574158,
+          "eigenvalue_min": 0.2475877450574158,
+          "eigenvalue_max": 0.2475877450574158,
+          "multiplicity": 1,
+          "target_mass": 0.14161982775164783
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.017748461965666342,
+        0.07504480112149808,
+        0.11535148856610807,
+        0.15512442484297123,
+        0.18149704124591257,
+        0.20764603720042774,
+        0.2475877450574158
+      ],
+      "label_counts_y0_y1": [
+        210,
+        302
+      ]
+    },
+    {
+      "cid": 9,
+      "pair_id": 5,
+      "arm": "slow_geometry",
+      "counts": [
+        28,
+        1,
+        96,
+        43,
+        89,
+        70,
+        69,
+        116
+      ],
+      "coverage": 0.8156730587760581,
+      "lambda_min_raw": 0.01774846196566629,
+      "target_tau": 12.868900816716797,
+      "target_min_mass": 0.24707566246535412,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.01774846196566629,
+          "eigenvalue_min": 0.01774846196566629,
+          "eigenvalue_max": 0.01774846196566629,
+          "multiplicity": 1,
+          "target_mass": 0.24707566246535412
+        },
+        {
+          "eigenvalue": 0.07504480112149811,
+          "eigenvalue_min": 0.07504480112149811,
+          "eigenvalue_max": 0.07504480112149811,
+          "multiplicity": 1,
+          "target_mass": 0.0026210254086479184
+        },
+        {
+          "eigenvalue": 0.11535148856610813,
+          "eigenvalue_min": 0.11535148856610813,
+          "eigenvalue_max": 0.11535148856610813,
+          "multiplicity": 1,
+          "target_mass": 0.043907985877386806
+        },
+        {
+          "eigenvalue": 0.1551244248429712,
+          "eigenvalue_min": 0.1551244248429712,
+          "eigenvalue_max": 0.1551244248429712,
+          "multiplicity": 1,
+          "target_mass": 0.0005742475799002882
+        },
+        {
+          "eigenvalue": 0.18149704124591248,
+          "eigenvalue_min": 0.18149704124591248,
+          "eigenvalue_max": 0.18149704124591248,
+          "multiplicity": 1,
+          "target_mass": 0.6057027303967367
+        },
+        {
+          "eigenvalue": 0.20764603720042765,
+          "eigenvalue_min": 0.20764603720042765,
+          "eigenvalue_max": 0.20764603720042765,
+          "multiplicity": 1,
+          "target_mass": 0.040059012062673344
+        },
+        {
+          "eigenvalue": 0.2475877450574158,
+          "eigenvalue_min": 0.2475877450574158,
+          "eigenvalue_max": 0.2475877450574158,
+          "multiplicity": 1,
+          "target_mass": 0.06005933620930079
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.01774846196566629,
+        0.07504480112149811,
+        0.11535148856610813,
+        0.1551244248429712,
+        0.18149704124591248,
+        0.20764603720042765,
+        0.2475877450574158
+      ],
+      "label_counts_y0_y1": [
+        210,
+        302
+      ]
+    },
+    {
+      "cid": 10,
+      "pair_id": 6,
+      "arm": "fast_geometry",
+      "counts": [
+        35,
+        81,
+        1,
+        47,
+        41,
+        99,
+        133,
+        75
+      ],
+      "coverage": 0.8013320038000149,
+      "lambda_min_raw": 0.018070409687063957,
+      "target_tau": 10.883719099038519,
+      "target_min_mass": 0.14310111468001918,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.018070409687063957,
+          "eigenvalue_min": 0.018070409687063957,
+          "eigenvalue_max": 0.018070409687063957,
+          "multiplicity": 1,
+          "target_mass": 0.14310111468001918
+        },
+        {
+          "eigenvalue": 0.08336471358862903,
+          "eigenvalue_min": 0.08336471358862903,
+          "eigenvalue_max": 0.08336471358862903,
+          "multiplicity": 1,
+          "target_mass": 0.16224230345769491
+        },
+        {
+          "eigenvalue": 0.09864255597135495,
+          "eigenvalue_min": 0.09864255597135495,
+          "eigenvalue_max": 0.09864255597135495,
+          "multiplicity": 1,
+          "target_mass": 0.15991946165147353
+        },
+        {
+          "eigenvalue": 0.1380258824633174,
+          "eigenvalue_min": 0.1380258824633174,
+          "eigenvalue_max": 0.1380258824633174,
+          "multiplicity": 1,
+          "target_mass": 0.11325020373995708
+        },
+        {
+          "eigenvalue": 0.17439852056698738,
+          "eigenvalue_min": 0.17439852056698738,
+          "eigenvalue_max": 0.17439852056698738,
+          "multiplicity": 1,
+          "target_mass": 0.0002567380082428604
+        },
+        {
+          "eigenvalue": 0.2084692504130673,
+          "eigenvalue_min": 0.2084692504130673,
+          "eigenvalue_max": 0.2084692504130673,
+          "multiplicity": 1,
+          "target_mass": 0.31520144103745595
+        },
+        {
+          "eigenvalue": 0.27902866730958004,
+          "eigenvalue_min": 0.27902866730958004,
+          "eigenvalue_max": 0.27902866730958004,
+          "multiplicity": 1,
+          "target_mass": 0.10602873742515659
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.018070409687063957,
+        0.08336471358862903,
+        0.09864255597135495,
+        0.1380258824633174,
+        0.17439852056698738,
+        0.2084692504130673,
+        0.27902866730958004
+      ],
+      "label_counts_y0_y1": [
+        314,
+        198
+      ]
+    },
+    {
+      "cid": 11,
+      "pair_id": 6,
+      "arm": "slow_geometry",
+      "counts": [
+        1,
+        47,
+        35,
+        81,
+        75,
+        133,
+        99,
+        41
+      ],
+      "coverage": 0.8013320038000149,
+      "lambda_min_raw": 0.018070409687063974,
+      "target_tau": 12.915686109606112,
+      "target_min_mass": 0.24993803498371836,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.018070409687063974,
+          "eigenvalue_min": 0.018070409687063974,
+          "eigenvalue_max": 0.018070409687063974,
+          "multiplicity": 1,
+          "target_mass": 0.24993803498371836
+        },
+        {
+          "eigenvalue": 0.08336471358862903,
+          "eigenvalue_min": 0.08336471358862903,
+          "eigenvalue_max": 0.08336471358862903,
+          "multiplicity": 1,
+          "target_mass": 0.0009036164776605633
+        },
+        {
+          "eigenvalue": 0.09864255597135488,
+          "eigenvalue_min": 0.09864255597135488,
+          "eigenvalue_max": 0.09864255597135488,
+          "multiplicity": 1,
+          "target_mass": 0.0023449643279879386
+        },
+        {
+          "eigenvalue": 0.13802588246331735,
+          "eigenvalue_min": 0.13802588246331735,
+          "eigenvalue_max": 0.13802588246331735,
+          "multiplicity": 1,
+          "target_mass": 0.16414780717300997
+        },
+        {
+          "eigenvalue": 0.17439852056698724,
+          "eigenvalue_min": 0.17439852056698724,
+          "eigenvalue_max": 0.17439852056698724,
+          "multiplicity": 1,
+          "target_mass": 0.3529236003115646
+        },
+        {
+          "eigenvalue": 0.20846925041306721,
+          "eigenvalue_min": 0.20846925041306721,
+          "eigenvalue_max": 0.20846925041306721,
+          "multiplicity": 1,
+          "target_mass": 0.14564434607245916
+        },
+        {
+          "eigenvalue": 0.2790286673095801,
+          "eigenvalue_min": 0.2790286673095801,
+          "eigenvalue_max": 0.2790286673095801,
+          "multiplicity": 1,
+          "target_mass": 0.08409763065359939
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.018070409687063974,
+        0.08336471358862903,
+        0.09864255597135488,
+        0.13802588246331735,
+        0.17439852056698724,
+        0.20846925041306721,
+        0.2790286673095801
+      ],
+      "label_counts_y0_y1": [
+        314,
+        198
+      ]
+    },
+    {
+      "cid": 12,
+      "pair_id": 7,
+      "arm": "fast_geometry",
+      "counts": [
+        5,
+        23,
+        169,
+        46,
+        187,
+        18,
+        36,
+        28
+      ],
+      "coverage": 0.6179642688624524,
+      "lambda_min_raw": 0.0186626086775787,
+      "target_tau": 12.489350674262656,
+      "target_min_mass": 0.07904405771067272,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.0186626086775787,
+          "eigenvalue_min": 0.0186626086775787,
+          "eigenvalue_max": 0.0186626086775787,
+          "multiplicity": 1,
+          "target_mass": 0.07904405771067272
+        },
+        {
+          "eigenvalue": 0.04461219509446198,
+          "eigenvalue_min": 0.04461219509446198,
+          "eigenvalue_max": 0.04461219509446198,
+          "multiplicity": 1,
+          "target_mass": 0.28304739620689706
+        },
+        {
+          "eigenvalue": 0.0570778301892846,
+          "eigenvalue_min": 0.0570778301892846,
+          "eigenvalue_max": 0.0570778301892846,
+          "multiplicity": 1,
+          "target_mass": 0.001825552385160807
+        },
+        {
+          "eigenvalue": 0.07337459146590103,
+          "eigenvalue_min": 0.07337459146590103,
+          "eigenvalue_max": 0.07337459146590103,
+          "multiplicity": 1,
+          "target_mass": 0.25764485080526117
+        },
+        {
+          "eigenvalue": 0.09561397216355219,
+          "eigenvalue_min": 0.09561397216355219,
+          "eigenvalue_max": 0.09561397216355219,
+          "multiplicity": 1,
+          "target_mass": 0.0405381024224219
+        },
+        {
+          "eigenvalue": 0.3098842792383324,
+          "eigenvalue_min": 0.3098842792383324,
+          "eigenvalue_max": 0.3098842792383324,
+          "multiplicity": 1,
+          "target_mass": 0.32513843815914467
+        },
+        {
+          "eigenvalue": 0.4007745231708891,
+          "eigenvalue_min": 0.4007745231708891,
+          "eigenvalue_max": 0.4007745231708891,
+          "multiplicity": 1,
+          "target_mass": 0.012761602310441668
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.0186626086775787,
+        0.04461219509446198,
+        0.0570778301892846,
+        0.07337459146590103,
+        0.09561397216355219,
+        0.3098842792383324,
+        0.4007745231708891
+      ],
+      "label_counts_y0_y1": [
+        105,
+        407
+      ]
+    },
+    {
+      "cid": 13,
+      "pair_id": 7,
+      "arm": "slow_geometry",
+      "counts": [
+        23,
+        5,
+        187,
+        28,
+        169,
+        36,
+        18,
+        46
+      ],
+      "coverage": 0.6179642688624524,
+      "lambda_min_raw": 0.018662608677578723,
+      "target_tau": 15.268270359706348,
+      "target_min_mass": 0.3090977727274947,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.018662608677578723,
+          "eigenvalue_min": 0.018662608677578723,
+          "eigenvalue_max": 0.018662608677578723,
+          "multiplicity": 1,
+          "target_mass": 0.3090977727274947
+        },
+        {
+          "eigenvalue": 0.04461219509446199,
+          "eigenvalue_min": 0.04461219509446199,
+          "eigenvalue_max": 0.04461219509446199,
+          "multiplicity": 1,
+          "target_mass": 0.0003122877036543755
+        },
+        {
+          "eigenvalue": 0.05707783018928461,
+          "eigenvalue_min": 0.05707783018928461,
+          "eigenvalue_max": 0.05707783018928461,
+          "multiplicity": 1,
+          "target_mass": 0.00025884155691635016
+        },
+        {
+          "eigenvalue": 0.0733745914659011,
+          "eigenvalue_min": 0.0733745914659011,
+          "eigenvalue_max": 0.0733745914659011,
+          "multiplicity": 1,
+          "target_mass": 0.008809160922326094
+        },
+        {
+          "eigenvalue": 0.09561397216355226,
+          "eigenvalue_min": 0.09561397216355226,
+          "eigenvalue_max": 0.09561397216355226,
+          "multiplicity": 1,
+          "target_mass": 0.3543148098759403
+        },
+        {
+          "eigenvalue": 0.30988427923833234,
+          "eigenvalue_min": 0.30988427923833234,
+          "eigenvalue_max": 0.30988427923833234,
+          "multiplicity": 1,
+          "target_mass": 0.3146677572305366
+        },
+        {
+          "eigenvalue": 0.400774523170889,
+          "eigenvalue_min": 0.400774523170889,
+          "eigenvalue_max": 0.400774523170889,
+          "multiplicity": 1,
+          "target_mass": 0.012539369983131668
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.018662608677578723,
+        0.04461219509446199,
+        0.05707783018928461,
+        0.0733745914659011,
+        0.09561397216355226,
+        0.30988427923833234,
+        0.400774523170889
+      ],
+      "label_counts_y0_y1": [
+        105,
+        407
+      ]
+    },
+    {
+      "cid": 14,
+      "pair_id": 8,
+      "arm": "fast_geometry",
+      "counts": [
+        3,
+        63,
+        42,
+        60,
+        130,
+        102,
+        21,
+        91
+      ],
+      "coverage": 0.7964012792626406,
+      "lambda_min_raw": 0.019145042806176724,
+      "target_tau": 9.535914657963154,
+      "target_min_mass": 0.058100971837837544,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.019145042806176724,
+          "eigenvalue_min": 0.019145042806176724,
+          "eigenvalue_max": 0.019145042806176724,
+          "multiplicity": 1,
+          "target_mass": 0.058100971837837544
+        },
+        {
+          "eigenvalue": 0.06347597586347278,
+          "eigenvalue_min": 0.06347597586347278,
+          "eigenvalue_max": 0.06347597586347278,
+          "multiplicity": 1,
+          "target_mass": 0.3008630565308556
+        },
+        {
+          "eigenvalue": 0.10836123648820595,
+          "eigenvalue_min": 0.10836123648820595,
+          "eigenvalue_max": 0.10836123648820595,
+          "multiplicity": 1,
+          "target_mass": 0.029536456527838588
+        },
+        {
+          "eigenvalue": 0.1373263877578677,
+          "eigenvalue_min": 0.1373263877578677,
+          "eigenvalue_max": 0.1373263877578677,
+          "multiplicity": 1,
+          "target_mass": 0.25378915871154545
+        },
+        {
+          "eigenvalue": 0.17964571300264778,
+          "eigenvalue_min": 0.17964571300264778,
+          "eigenvalue_max": 0.17964571300264778,
+          "multiplicity": 1,
+          "target_mass": 0.027972986711148482
+        },
+        {
+          "eigenvalue": 0.21758042766050614,
+          "eigenvalue_min": 0.21758042766050614,
+          "eigenvalue_max": 0.21758042766050614,
+          "multiplicity": 1,
+          "target_mass": 0.19217791137882734
+        },
+        {
+          "eigenvalue": 0.2744652164211231,
+          "eigenvalue_min": 0.2744652164211231,
+          "eigenvalue_max": 0.2744652164211231,
+          "multiplicity": 1,
+          "target_mass": 0.13755945830194696
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.019145042806176724,
+        0.06347597586347278,
+        0.10836123648820595,
+        0.1373263877578677,
+        0.17964571300264778,
+        0.21758042766050614,
+        0.2744652164211231
+      ],
+      "label_counts_y0_y1": [
+        186,
+        326
+      ]
+    },
+    {
+      "cid": 15,
+      "pair_id": 8,
+      "arm": "slow_geometry",
+      "counts": [
+        42,
+        102,
+        3,
+        21,
+        91,
+        63,
+        60,
+        130
+      ],
+      "coverage": 0.7964012792626406,
+      "lambda_min_raw": 0.019145042806176633,
+      "target_tau": 13.030973273613984,
+      "target_min_mass": 0.27080478289491633,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.019145042806176633,
+          "eigenvalue_min": 0.019145042806176633,
+          "eigenvalue_max": 0.019145042806176633,
+          "multiplicity": 1,
+          "target_mass": 0.27080478289491633
+        },
+        {
+          "eigenvalue": 0.06347597586347273,
+          "eigenvalue_min": 0.06347597586347273,
+          "eigenvalue_max": 0.06347597586347273,
+          "multiplicity": 1,
+          "target_mass": 2.26404846475013e-07
+        },
+        {
+          "eigenvalue": 0.10836123648820585,
+          "eigenvalue_min": 0.10836123648820585,
+          "eigenvalue_max": 0.10836123648820585,
+          "multiplicity": 1,
+          "target_mass": 0.013751432372402133
+        },
+        {
+          "eigenvalue": 0.13732638775786768,
+          "eigenvalue_min": 0.13732638775786768,
+          "eigenvalue_max": 0.13732638775786768,
+          "multiplicity": 1,
+          "target_mass": 0.0017610617194060995
+        },
+        {
+          "eigenvalue": 0.17964571300264778,
+          "eigenvalue_min": 0.17964571300264778,
+          "eigenvalue_max": 0.17964571300264778,
+          "multiplicity": 1,
+          "target_mass": 0.6023482716580858
+        },
+        {
+          "eigenvalue": 0.21758042766050603,
+          "eigenvalue_min": 0.21758042766050603,
+          "eigenvalue_max": 0.21758042766050603,
+          "multiplicity": 1,
+          "target_mass": 0.04968041686090115
+        },
+        {
+          "eigenvalue": 0.2744652164211232,
+          "eigenvalue_min": 0.2744652164211232,
+          "eigenvalue_max": 0.2744652164211232,
+          "multiplicity": 1,
+          "target_mass": 0.06165380808944207
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.019145042806176633,
+        0.06347597586347273,
+        0.10836123648820585,
+        0.13732638775786768,
+        0.17964571300264778,
+        0.21758042766050603,
+        0.2744652164211232
+      ],
+      "label_counts_y0_y1": [
+        186,
+        326
+      ]
+    },
+    {
+      "cid": 16,
+      "pair_id": 9,
+      "arm": "fast_geometry",
+      "counts": [
+        4,
+        82,
+        124,
+        46,
+        22,
+        100,
+        28,
+        106
+      ],
+      "coverage": 0.7795211138974977,
+      "lambda_min_raw": 0.020077029595120744,
+      "target_tau": 10.805942114581077,
+      "target_min_mass": 0.12013046742400113,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.020077029595120744,
+          "eigenvalue_min": 0.020077029595120744,
+          "eigenvalue_max": 0.020077029595120744,
+          "multiplicity": 1,
+          "target_mass": 0.12013046742400113
+        },
+        {
+          "eigenvalue": 0.05528345114637606,
+          "eigenvalue_min": 0.05528345114637606,
+          "eigenvalue_max": 0.05528345114637606,
+          "multiplicity": 1,
+          "target_mass": 0.22325104893708297
+        },
+        {
+          "eigenvalue": 0.08494318189919103,
+          "eigenvalue_min": 0.08494318189919103,
+          "eigenvalue_max": 0.08494318189919103,
+          "multiplicity": 1,
+          "target_mass": 0.002747888164123053
+        },
+        {
+          "eigenvalue": 0.1428571428571428,
+          "eigenvalue_min": 0.1428571428571428,
+          "eigenvalue_max": 0.1428571428571428,
+          "multiplicity": 1,
+          "target_mass": 0.2772903830699167
+        },
+        {
+          "eigenvalue": 0.20077110381509458,
+          "eigenvalue_min": 0.20077110381509458,
+          "eigenvalue_max": 0.20077110381509458,
+          "multiplicity": 1,
+          "target_mass": 0.037866580044786484
+        },
+        {
+          "eigenvalue": 0.23043083456790944,
+          "eigenvalue_min": 0.23043083456790944,
+          "eigenvalue_max": 0.23043083456790944,
+          "multiplicity": 1,
+          "target_mass": 0.26474175318285126
+        },
+        {
+          "eigenvalue": 0.265637256119165,
+          "eigenvalue_min": 0.265637256119165,
+          "eigenvalue_max": 0.265637256119165,
+          "multiplicity": 1,
+          "target_mass": 0.07397187917723841
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.020077029595120744,
+        0.05528345114637606,
+        0.08494318189919103,
+        0.1428571428571428,
+        0.20077110381509458,
+        0.23043083456790944,
+        0.265637256119165
+      ],
+      "label_counts_y0_y1": [
+        178,
+        334
+      ]
+    },
+    {
+      "cid": 17,
+      "pair_id": 9,
+      "arm": "slow_geometry",
+      "counts": [
+        22,
+        100,
+        106,
+        28,
+        4,
+        82,
+        46,
+        124
+      ],
+      "coverage": 0.7795211138974977,
+      "lambda_min_raw": 0.020077029595120824,
+      "target_tau": 13.22628098236681,
+      "target_min_mass": 0.2898373280739292,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.020077029595120824,
+          "eigenvalue_min": 0.020077029595120824,
+          "eigenvalue_max": 0.020077029595120824,
+          "multiplicity": 1,
+          "target_mass": 0.2898373280739292
+        },
+        {
+          "eigenvalue": 0.0552834511463762,
+          "eigenvalue_min": 0.0552834511463762,
+          "eigenvalue_max": 0.0552834511463762,
+          "multiplicity": 1,
+          "target_mass": 0.0003359751455324355
+        },
+        {
+          "eigenvalue": 0.08494318189919098,
+          "eigenvalue_min": 0.08494318189919098,
+          "eigenvalue_max": 0.08494318189919098,
+          "multiplicity": 1,
+          "target_mass": 0.002728055791563506
+        },
+        {
+          "eigenvalue": 0.14285714285714285,
+          "eigenvalue_min": 0.14285714285714285,
+          "eigenvalue_max": 0.14285714285714285,
+          "multiplicity": 1,
+          "target_mass": 0.1414746852397539
+        },
+        {
+          "eigenvalue": 0.20077110381509466,
+          "eigenvalue_min": 0.20077110381509466,
+          "eigenvalue_max": 0.20077110381509466,
+          "multiplicity": 1,
+          "target_mass": 0.5095967753346078
+        },
+        {
+          "eigenvalue": 0.23043083456790955,
+          "eigenvalue_min": 0.23043083456790955,
+          "eigenvalue_max": 0.23043083456790955,
+          "multiplicity": 1,
+          "target_mass": 0.01755691751531226
+        },
+        {
+          "eigenvalue": 0.26563725611916483,
+          "eigenvalue_min": 0.26563725611916483,
+          "eigenvalue_max": 0.26563725611916483,
+          "multiplicity": 1,
+          "target_mass": 0.03847026289930103
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.020077029595120824,
+        0.0552834511463762,
+        0.08494318189919098,
+        0.14285714285714285,
+        0.20077110381509466,
+        0.23043083456790955,
+        0.26563725611916483
+      ],
+      "label_counts_y0_y1": [
+        178,
+        334
+      ]
+    },
+    {
+      "cid": 18,
+      "pair_id": 10,
+      "arm": "fast_geometry",
+      "counts": [
+        9,
+        36,
+        133,
+        12,
+        75,
+        39,
+        102,
+        106
+      ],
+      "coverage": 0.7720896468135693,
+      "lambda_min_raw": 0.023141177192758426,
+      "target_tau": 9.093870377042109,
+      "target_min_mass": 0.0029250099143876837,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.023141177192758426,
+          "eigenvalue_min": 0.023141177192758426,
+          "eigenvalue_max": 0.023141177192758426,
+          "multiplicity": 1,
+          "target_mass": 0.0029250099143876837
+        },
+        {
+          "eigenvalue": 0.04861439486698381,
+          "eigenvalue_min": 0.04861439486698381,
+          "eigenvalue_max": 0.04861439486698381,
+          "multiplicity": 1,
+          "target_mass": 0.23596700164358847
+        },
+        {
+          "eigenvalue": 0.08372301297928363,
+          "eigenvalue_min": 0.08372301297928363,
+          "eigenvalue_max": 0.08372301297928363,
+          "multiplicity": 1,
+          "target_mass": 0.2093160418705644
+        },
+        {
+          "eigenvalue": 0.1347358354471382,
+          "eigenvalue_min": 0.1347358354471382,
+          "eigenvalue_max": 0.1347358354471382,
+          "multiplicity": 1,
+          "target_mass": 0.18695025800706616
+        },
+        {
+          "eigenvalue": 0.1954578585013469,
+          "eigenvalue_min": 0.1954578585013469,
+          "eigenvalue_max": 0.1954578585013469,
+          "multiplicity": 1,
+          "target_mass": 0.016447864606266537
+        },
+        {
+          "eigenvalue": 0.23237071778409882,
+          "eigenvalue_min": 0.23237071778409882,
+          "eigenvalue_max": 0.23237071778409882,
+          "multiplicity": 1,
+          "target_mass": 0.2589899611012306
+        },
+        {
+          "eigenvalue": 0.2819570032283907,
+          "eigenvalue_min": 0.2819570032283907,
+          "eigenvalue_max": 0.2819570032283907,
+          "multiplicity": 1,
+          "target_mass": 0.08940386285689611
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.023141177192758426,
+        0.04861439486698381,
+        0.08372301297928363,
+        0.1347358354471382,
+        0.1954578585013469,
+        0.23237071778409882,
+        0.2819570032283907
+      ],
+      "label_counts_y0_y1": [
+        162,
+        350
+      ]
+    },
+    {
+      "cid": 19,
+      "pair_id": 10,
+      "arm": "slow_geometry",
+      "counts": [
+        36,
+        9,
+        106,
+        39,
+        102,
+        12,
+        75,
+        133
+      ],
+      "coverage": 0.7720896468135693,
+      "lambda_min_raw": 0.023141177192758364,
+      "target_tau": 12.25592829575812,
+      "target_min_mass": 0.269686813816635,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.023141177192758364,
+          "eigenvalue_min": 0.023141177192758364,
+          "eigenvalue_max": 0.023141177192758364,
+          "multiplicity": 1,
+          "target_mass": 0.269686813816635
+        },
+        {
+          "eigenvalue": 0.04861439486698387,
+          "eigenvalue_min": 0.04861439486698387,
+          "eigenvalue_max": 0.04861439486698387,
+          "multiplicity": 1,
+          "target_mass": 0.03937133477001203
+        },
+        {
+          "eigenvalue": 0.08372301297928365,
+          "eigenvalue_min": 0.08372301297928365,
+          "eigenvalue_max": 0.08372301297928365,
+          "multiplicity": 1,
+          "target_mass": 1.6937755317958675e-05
+        },
+        {
+          "eigenvalue": 0.13473583544713816,
+          "eigenvalue_min": 0.13473583544713816,
+          "eigenvalue_max": 0.13473583544713816,
+          "multiplicity": 1,
+          "target_mass": 0.07634961028300685
+        },
+        {
+          "eigenvalue": 0.19545785850134656,
+          "eigenvalue_min": 0.19545785850134656,
+          "eigenvalue_max": 0.19545785850134656,
+          "multiplicity": 1,
+          "target_mass": 0.5617741096306774
+        },
+        {
+          "eigenvalue": 0.23237071778409865,
+          "eigenvalue_min": 0.23237071778409865,
+          "eigenvalue_max": 0.23237071778409865,
+          "multiplicity": 1,
+          "target_mass": 0.005586595019370548
+        },
+        {
+          "eigenvalue": 0.28195700322839073,
+          "eigenvalue_min": 0.28195700322839073,
+          "eigenvalue_max": 0.28195700322839073,
+          "multiplicity": 1,
+          "target_mass": 0.04721459872498017
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.023141177192758364,
+        0.04861439486698387,
+        0.08372301297928365,
+        0.13473583544713816,
+        0.19545785850134656,
+        0.23237071778409865,
+        0.28195700322839073
+      ],
+      "label_counts_y0_y1": [
+        162,
+        350
+      ]
+    },
+    {
+      "cid": 20,
+      "pair_id": 11,
+      "arm": "fast_geometry",
+      "counts": [
+        9,
+        23,
+        20,
+        25,
+        199,
+        34,
+        14,
+        188
+      ],
+      "coverage": 0.5592081051048721,
+      "lambda_min_raw": 0.02375460527085972,
+      "target_tau": 13.363884706669806,
+      "target_min_mass": 0.04077604953765173,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.02375460527085972,
+          "eigenvalue_min": 0.02375460527085972,
+          "eigenvalue_max": 0.02375460527085972,
+          "multiplicity": 1,
+          "target_mass": 0.04077604953765173
+        },
+        {
+          "eigenvalue": 0.036174883409366386,
+          "eigenvalue_min": 0.036174883409366386,
+          "eigenvalue_max": 0.036174883409366386,
+          "multiplicity": 1,
+          "target_mass": 0.26831994873219206
+        },
+        {
+          "eigenvalue": 0.0476280438841924,
+          "eigenvalue_min": 0.0476280438841924,
+          "eigenvalue_max": 0.0476280438841924,
+          "multiplicity": 1,
+          "target_mass": 0.008829088140975515
+        },
+        {
+          "eigenvalue": 0.053891387731439686,
+          "eigenvalue_min": 0.053891387731439686,
+          "eigenvalue_max": 0.053891387731439686,
+          "multiplicity": 1,
+          "target_mass": 0.27578931088332487
+        },
+        {
+          "eigenvalue": 0.07078761054172399,
+          "eigenvalue_min": 0.07078761054172399,
+          "eigenvalue_max": 0.07078761054172399,
+          "multiplicity": 1,
+          "target_mass": 0.07375632499056169
+        },
+        {
+          "eigenvalue": 0.33468216444611515,
+          "eigenvalue_min": 0.33468216444611515,
+          "eigenvalue_max": 0.33468216444611515,
+          "multiplicity": 1,
+          "target_mass": 0.3286039615519441
+        },
+        {
+          "eigenvalue": 0.43308130471630224,
+          "eigenvalue_min": 0.43308130471630224,
+          "eigenvalue_max": 0.43308130471630224,
+          "multiplicity": 1,
+          "target_mass": 0.003925316163350037
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.02375460527085972,
+        0.036174883409366386,
+        0.0476280438841924,
+        0.053891387731439686,
+        0.07078761054172399,
+        0.33468216444611515,
+        0.43308130471630224
+      ],
+      "label_counts_y0_y1": [
+        82,
+        430
+      ]
+    },
+    {
+      "cid": 21,
+      "pair_id": 11,
+      "arm": "slow_geometry",
+      "counts": [
+        20,
+        34,
+        9,
+        14,
+        188,
+        23,
+        25,
+        199
+      ],
+      "coverage": 0.5592081051048721,
+      "lambda_min_raw": 0.023754605270859812,
+      "target_tau": 14.816490964831173,
+      "target_min_mass": 0.31829738798891977,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.023754605270859812,
+          "eigenvalue_min": 0.023754605270859812,
+          "eigenvalue_max": 0.023754605270859812,
+          "multiplicity": 1,
+          "target_mass": 0.31829738798891977
+        },
+        {
+          "eigenvalue": 0.0361748834093664,
+          "eigenvalue_min": 0.0361748834093664,
+          "eigenvalue_max": 0.0361748834093664,
+          "multiplicity": 1,
+          "target_mass": 0.007651158294573476
+        },
+        {
+          "eigenvalue": 0.04762804388419243,
+          "eigenvalue_min": 0.04762804388419243,
+          "eigenvalue_max": 0.04762804388419243,
+          "multiplicity": 1,
+          "target_mass": 4.43779066003553e-05
+        },
+        {
+          "eigenvalue": 0.05389138773143972,
+          "eigenvalue_min": 0.05389138773143972,
+          "eigenvalue_max": 0.05389138773143972,
+          "multiplicity": 1,
+          "target_mass": 0.0005048283648380303
+        },
+        {
+          "eigenvalue": 0.07078761054172411,
+          "eigenvalue_min": 0.07078761054172411,
+          "eigenvalue_max": 0.07078761054172411,
+          "multiplicity": 1,
+          "target_mass": 0.3440897500786938
+        },
+        {
+          "eigenvalue": 0.33468216444611537,
+          "eigenvalue_min": 0.33468216444611537,
+          "eigenvalue_max": 0.33468216444611537,
+          "multiplicity": 1,
+          "target_mass": 0.32550762667102223
+        },
+        {
+          "eigenvalue": 0.43308130471630224,
+          "eigenvalue_min": 0.43308130471630224,
+          "eigenvalue_max": 0.43308130471630224,
+          "multiplicity": 1,
+          "target_mass": 0.0039048706953524253
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.023754605270859812,
+        0.0361748834093664,
+        0.04762804388419243,
+        0.05389138773143972,
+        0.07078761054172411,
+        0.33468216444611537,
+        0.43308130471630224
+      ],
+      "label_counts_y0_y1": [
+        82,
+        430
+      ]
+    },
+    {
+      "cid": 22,
+      "pair_id": 12,
+      "arm": "fast_geometry",
+      "counts": [
+        7,
+        51,
+        54,
+        62,
+        133,
+        18,
+        98,
+        89
+      ],
+      "coverage": 0.8108654890667721,
+      "lambda_min_raw": 0.024733781956899563,
+      "target_tau": 8.878979936619295,
+      "target_min_mass": 0.029051902632779843,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.024733781956899563,
+          "eigenvalue_min": 0.024733781956899563,
+          "eigenvalue_max": 0.024733781956899563,
+          "multiplicity": 1,
+          "target_mass": 0.029051902632779843
+        },
+        {
+          "eigenvalue": 0.06199177152141372,
+          "eigenvalue_min": 0.06199177152141372,
+          "eigenvalue_max": 0.06199177152141372,
+          "multiplicity": 1,
+          "target_mass": 0.3270296634324387
+        },
+        {
+          "eigenvalue": 0.11690241898672192,
+          "eigenvalue_min": 0.11690241898672192,
+          "eigenvalue_max": 0.11690241898672192,
+          "multiplicity": 1,
+          "target_mass": 0.003022186756888095
+        },
+        {
+          "eigenvalue": 0.13119071578402905,
+          "eigenvalue_min": 0.13119071578402905,
+          "eigenvalue_max": 0.13119071578402905,
+          "multiplicity": 1,
+          "target_mass": 0.266697637221499
+        },
+        {
+          "eigenvalue": 0.1756204177326101,
+          "eigenvalue_min": 0.1756204177326101,
+          "eigenvalue_max": 0.1756204177326101,
+          "multiplicity": 1,
+          "target_mass": 0.03845076911670331
+        },
+        {
+          "eigenvalue": 0.21041079452433128,
+          "eigenvalue_min": 0.21041079452433128,
+          "eigenvalue_max": 0.21041079452433128,
+          "multiplicity": 1,
+          "target_mass": 0.2029829502584082
+        },
+        {
+          "eigenvalue": 0.2791500994939946,
+          "eigenvalue_min": 0.2791500994939946,
+          "eigenvalue_max": 0.2791500994939946,
+          "multiplicity": 1,
+          "target_mass": 0.13276489058128293
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.024733781956899563,
+        0.06199177152141372,
+        0.11690241898672192,
+        0.13119071578402905,
+        0.1756204177326101,
+        0.21041079452433128,
+        0.2791500994939946
+      ],
+      "label_counts_y0_y1": [
+        185,
+        327
+      ]
+    },
+    {
+      "cid": 23,
+      "pair_id": 12,
+      "arm": "slow_geometry",
+      "counts": [
+        51,
+        7,
+        98,
+        18,
+        89,
+        62,
+        54,
+        133
+      ],
+      "coverage": 0.8108654890667721,
+      "lambda_min_raw": 0.0247337819568996,
+      "target_tau": 11.622380179121098,
+      "target_min_mass": 0.27252182708142086,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.0247337819568996,
+          "eigenvalue_min": 0.0247337819568996,
+          "eigenvalue_max": 0.0247337819568996,
+          "multiplicity": 1,
+          "target_mass": 0.27252182708142086
+        },
+        {
+          "eigenvalue": 0.0619917715214137,
+          "eigenvalue_min": 0.0619917715214137,
+          "eigenvalue_max": 0.0619917715214137,
+          "multiplicity": 1,
+          "target_mass": 0.001857815164949841
+        },
+        {
+          "eigenvalue": 0.11690241898672195,
+          "eigenvalue_min": 0.11690241898672195,
+          "eigenvalue_max": 0.11690241898672195,
+          "multiplicity": 1,
+          "target_mass": 0.0008496371756914069
+        },
+        {
+          "eigenvalue": 0.131190715784029,
+          "eigenvalue_min": 0.131190715784029,
+          "eigenvalue_max": 0.131190715784029,
+          "multiplicity": 1,
+          "target_mass": 0.008723314280670146
+        },
+        {
+          "eigenvalue": 0.17562041773261014,
+          "eigenvalue_min": 0.17562041773261014,
+          "eigenvalue_max": 0.17562041773261014,
+          "multiplicity": 1,
+          "target_mass": 0.6036782976492149
+        },
+        {
+          "eigenvalue": 0.21041079452433128,
+          "eigenvalue_min": 0.21041079452433128,
+          "eigenvalue_max": 0.21041079452433128,
+          "multiplicity": 1,
+          "target_mass": 0.03823645003088813
+        },
+        {
+          "eigenvalue": 0.27915009949399455,
+          "eigenvalue_min": 0.27915009949399455,
+          "eigenvalue_max": 0.27915009949399455,
+          "multiplicity": 1,
+          "target_mass": 0.07413265861716485
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.0247337819568996,
+        0.0619917715214137,
+        0.11690241898672195,
+        0.131190715784029,
+        0.17562041773261014,
+        0.21041079452433128,
+        0.27915009949399455
+      ],
+      "label_counts_y0_y1": [
+        185,
+        327
+      ]
+    },
+    {
+      "cid": 24,
+      "pair_id": 13,
+      "arm": "fast_geometry",
+      "counts": [
+        7,
+        34,
+        85,
+        105,
+        112,
+        32,
+        59,
+        78
+      ],
+      "coverage": 0.8384180100364224,
+      "lambda_min_raw": 0.028659308996014196,
+      "target_tau": 9.16058808285311,
+      "target_min_mass": 0.10579477632053687,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.028659308996014196,
+          "eigenvalue_min": 0.028659308996014196,
+          "eigenvalue_max": 0.028659308996014196,
+          "multiplicity": 1,
+          "target_mass": 0.10579477632053687
+        },
+        {
+          "eigenvalue": 0.07358506619381987,
+          "eigenvalue_min": 0.07358506619381987,
+          "eigenvalue_max": 0.07358506619381987,
+          "multiplicity": 1,
+          "target_mass": 0.25932549062891064
+        },
+        {
+          "eigenvalue": 0.10425540158446857,
+          "eigenvalue_min": 0.10425540158446857,
+          "eigenvalue_max": 0.10425540158446857,
+          "multiplicity": 1,
+          "target_mass": 0.0006959018572200443
+        },
+        {
+          "eigenvalue": 0.1499657925722989,
+          "eigenvalue_min": 0.1499657925722989,
+          "eigenvalue_max": 0.1499657925722989,
+          "multiplicity": 1,
+          "target_mass": 0.33230930577349416
+        },
+        {
+          "eigenvalue": 0.18223297022941926,
+          "eigenvalue_min": 0.18223297022941926,
+          "eigenvalue_max": 0.18223297022941926,
+          "multiplicity": 1,
+          "target_mass": 0.0035839496519333575
+        },
+        {
+          "eigenvalue": 0.21743040987501705,
+          "eigenvalue_min": 0.21743040987501705,
+          "eigenvalue_max": 0.21743040987501705,
+          "multiplicity": 1,
+          "target_mass": 0.09691427569864074
+        },
+        {
+          "eigenvalue": 0.24387105054896233,
+          "eigenvalue_min": 0.24387105054896233,
+          "eigenvalue_max": 0.24387105054896233,
+          "multiplicity": 1,
+          "target_mass": 0.20137630006926419
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.028659308996014196,
+        0.07358506619381987,
+        0.10425540158446857,
+        0.1499657925722989,
+        0.18223297022941926,
+        0.21743040987501705,
+        0.24387105054896233
+      ],
+      "label_counts_y0_y1": [
+        203,
+        309
+      ]
+    },
+    {
+      "cid": 25,
+      "pair_id": 13,
+      "arm": "slow_geometry",
+      "counts": [
+        34,
+        7,
+        112,
+        78,
+        85,
+        59,
+        32,
+        105
+      ],
+      "coverage": 0.8384180100364224,
+      "lambda_min_raw": 0.028659308996014193,
+      "target_tau": 10.705368284954895,
+      "target_min_mass": 0.26300256710111586,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.028659308996014193,
+          "eigenvalue_min": 0.028659308996014193,
+          "eigenvalue_max": 0.028659308996014193,
+          "multiplicity": 1,
+          "target_mass": 0.26300256710111586
+        },
+        {
+          "eigenvalue": 0.07358506619381988,
+          "eigenvalue_min": 0.07358506619381988,
+          "eigenvalue_max": 0.07358506619381988,
+          "multiplicity": 1,
+          "target_mass": 1.30381918337038e-05
+        },
+        {
+          "eigenvalue": 0.1042554015844685,
+          "eigenvalue_min": 0.1042554015844685,
+          "eigenvalue_max": 0.1042554015844685,
+          "multiplicity": 1,
+          "target_mass": 0.02747503047151834
+        },
+        {
+          "eigenvalue": 0.14996579257229894,
+          "eigenvalue_min": 0.14996579257229894,
+          "eigenvalue_max": 0.14996579257229894,
+          "multiplicity": 1,
+          "target_mass": 0.1306695162338204
+        },
+        {
+          "eigenvalue": 0.18223297022941914,
+          "eigenvalue_min": 0.18223297022941914,
+          "eigenvalue_max": 0.18223297022941914,
+          "multiplicity": 1,
+          "target_mass": 0.38129307091679976
+        },
+        {
+          "eigenvalue": 0.21743040987501702,
+          "eigenvalue_min": 0.21743040987501702,
+          "eigenvalue_max": 0.21743040987501702,
+          "multiplicity": 1,
+          "target_mass": 0.1816058566544271
+        },
+        {
+          "eigenvalue": 0.2438710505489623,
+          "eigenvalue_min": 0.2438710505489623,
+          "eigenvalue_max": 0.2438710505489623,
+          "multiplicity": 1,
+          "target_mass": 0.01594092043048486
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.028659308996014193,
+        0.07358506619381988,
+        0.1042554015844685,
+        0.14996579257229894,
+        0.18223297022941914,
+        0.21743040987501702,
+        0.2438710505489623
+      ],
+      "label_counts_y0_y1": [
+        203,
+        309
+      ]
+    },
+    {
+      "cid": 26,
+      "pair_id": 14,
+      "arm": "fast_geometry",
+      "counts": [
+        12,
+        32,
+        60,
+        67,
+        145,
+        80,
+        19,
+        97
+      ],
+      "coverage": 0.8056767651533476,
+      "lambda_min_raw": 0.03285451657202647,
+      "target_tau": 9.11948618351312,
+      "target_min_mass": 0.025595879546097912,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.03285451657202647,
+          "eigenvalue_min": 0.03285451657202647,
+          "eigenvalue_max": 0.03285451657202647,
+          "multiplicity": 1,
+          "target_mass": 0.025595879546097912
+        },
+        {
+          "eigenvalue": 0.05612148768136143,
+          "eigenvalue_min": 0.05612148768136143,
+          "eigenvalue_max": 0.05612148768136143,
+          "multiplicity": 1,
+          "target_mass": 0.34851934192902506
+        },
+        {
+          "eigenvalue": 0.09715347960429538,
+          "eigenvalue_min": 0.09715347960429538,
+          "eigenvalue_max": 0.09715347960429538,
+          "multiplicity": 1,
+          "target_mass": 0.00018235479052308254
+        },
+        {
+          "eigenvalue": 0.14135960264004635,
+          "eigenvalue_min": 0.14135960264004635,
+          "eigenvalue_max": 0.14135960264004635,
+          "multiplicity": 1,
+          "target_mass": 0.24654810631704577
+        },
+        {
+          "eigenvalue": 0.16701456816717752,
+          "eigenvalue_min": 0.16701456816717752,
+          "eigenvalue_max": 0.16701456816717752,
+          "multiplicity": 1,
+          "target_mass": 0.008048054223425598
+        },
+        {
+          "eigenvalue": 0.20435071617371375,
+          "eigenvalue_min": 0.20435071617371375,
+          "eigenvalue_max": 0.20435071617371375,
+          "multiplicity": 1,
+          "target_mass": 0.26358876430452644
+        },
+        {
+          "eigenvalue": 0.30114562916137877,
+          "eigenvalue_min": 0.30114562916137877,
+          "eigenvalue_max": 0.30114562916137877,
+          "multiplicity": 1,
+          "target_mass": 0.10751749888935613
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.03285451657202647,
+        0.05612148768136143,
+        0.09715347960429538,
+        0.14135960264004635,
+        0.16701456816717752,
+        0.20435071617371375,
+        0.30114562916137877
+      ],
+      "label_counts_y0_y1": [
+        178,
+        334
+      ]
+    },
+    {
+      "cid": 27,
+      "pair_id": 14,
+      "arm": "slow_geometry",
+      "counts": [
+        60,
+        80,
+        12,
+        19,
+        97,
+        32,
+        67,
+        145
+      ],
+      "coverage": 0.8056767651533476,
+      "lambda_min_raw": 0.032854516572026496,
+      "target_tau": 10.52705351180951,
+      "target_min_mass": 0.28450002598977076,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.032854516572026496,
+          "eigenvalue_min": 0.032854516572026496,
+          "eigenvalue_max": 0.032854516572026496,
+          "multiplicity": 1,
+          "target_mass": 0.28450002598977076
+        },
+        {
+          "eigenvalue": 0.05612148768136144,
+          "eigenvalue_min": 0.05612148768136144,
+          "eigenvalue_max": 0.05612148768136144,
+          "multiplicity": 1,
+          "target_mass": 0.011408253016094924
+        },
+        {
+          "eigenvalue": 0.09715347960429543,
+          "eigenvalue_min": 0.09715347960429543,
+          "eigenvalue_max": 0.09715347960429543,
+          "multiplicity": 1,
+          "target_mass": 0.01740290289777775
+        },
+        {
+          "eigenvalue": 0.14135960264004638,
+          "eigenvalue_min": 0.14135960264004638,
+          "eigenvalue_max": 0.14135960264004638,
+          "multiplicity": 1,
+          "target_mass": 0.019878232724190467
+        },
+        {
+          "eigenvalue": 0.16701456816717755,
+          "eigenvalue_min": 0.16701456816717755,
+          "eigenvalue_max": 0.16701456816717755,
+          "multiplicity": 1,
+          "target_mass": 0.4545909755999493
+        },
+        {
+          "eigenvalue": 0.20435071617371384,
+          "eigenvalue_min": 0.20435071617371384,
+          "eigenvalue_max": 0.20435071617371384,
+          "multiplicity": 1,
+          "target_mass": 0.11842844605501311
+        },
+        {
+          "eigenvalue": 0.301145629161379,
+          "eigenvalue_min": 0.301145629161379,
+          "eigenvalue_max": 0.301145629161379,
+          "multiplicity": 1,
+          "target_mass": 0.0937911637172037
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.032854516572026496,
+        0.05612148768136144,
+        0.09715347960429543,
+        0.14135960264004638,
+        0.16701456816717755,
+        0.20435071617371384,
+        0.301145629161379
+      ],
+      "label_counts_y0_y1": [
+        178,
+        334
+      ]
+    },
+    {
+      "cid": 28,
+      "pair_id": 15,
+      "arm": "fast_geometry",
+      "counts": [
+        13,
+        38,
+        61,
+        46,
+        136,
+        21,
+        86,
+        111
+      ],
+      "coverage": 0.8114189400373216,
+      "lambda_min_raw": 0.03570247064665233,
+      "target_tau": 8.55853417816266,
+      "target_min_mass": 0.024074975068683085,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.03570247064665233,
+          "eigenvalue_min": 0.03570247064665233,
+          "eigenvalue_max": 0.03570247064665233,
+          "multiplicity": 1,
+          "target_mass": 0.024074975068683085
+        },
+        {
+          "eigenvalue": 0.061673682095603574,
+          "eigenvalue_min": 0.061673682095603574,
+          "eigenvalue_max": 0.061673682095603574,
+          "multiplicity": 1,
+          "target_mass": 0.26506667633984804
+        },
+        {
+          "eigenvalue": 0.09343956268225422,
+          "eigenvalue_min": 0.09343956268225422,
+          "eigenvalue_max": 0.09343956268225422,
+          "multiplicity": 1,
+          "target_mass": 0.12452650726675846
+        },
+        {
+          "eigenvalue": 0.12247901080638814,
+          "eigenvalue_min": 0.12247901080638814,
+          "eigenvalue_max": 0.12247901080638814,
+          "multiplicity": 1,
+          "target_mass": 0.19614520592652973
+        },
+        {
+          "eigenvalue": 0.17146330060751083,
+          "eigenvalue_min": 0.17146330060751083,
+          "eigenvalue_max": 0.17146330060751083,
+          "multiplicity": 1,
+          "target_mass": 0.047606988248266105
+        },
+        {
+          "eigenvalue": 0.2280867117231177,
+          "eigenvalue_min": 0.2280867117231177,
+          "eigenvalue_max": 0.2280867117231177,
+          "multiplicity": 1,
+          "target_mass": 0.28011190218035664
+        },
+        {
+          "eigenvalue": 0.2871552614384732,
+          "eigenvalue_min": 0.2871552614384732,
+          "eigenvalue_max": 0.2871552614384732,
+          "multiplicity": 1,
+          "target_mass": 0.0624677449695579
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.03570247064665233,
+        0.061673682095603574,
+        0.09343956268225422,
+        0.12247901080638814,
+        0.17146330060751083,
+        0.2280867117231177,
+        0.2871552614384732
+      ],
+      "label_counts_y0_y1": [
+        166,
+        346
+      ]
+    },
+    {
+      "cid": 29,
+      "pair_id": 15,
+      "arm": "slow_geometry",
+      "counts": [
+        38,
+        13,
+        86,
+        21,
+        111,
+        46,
+        61,
+        136
+      ],
+      "coverage": 0.8114189400373216,
+      "lambda_min_raw": 0.03570247064665232,
+      "target_tau": 10.127906910212126,
+      "target_min_mass": 0.29094380313945134,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.03570247064665232,
+          "eigenvalue_min": 0.03570247064665232,
+          "eigenvalue_max": 0.03570247064665232,
+          "multiplicity": 1,
+          "target_mass": 0.29094380313945134
+        },
+        {
+          "eigenvalue": 0.06167368209560357,
+          "eigenvalue_min": 0.06167368209560357,
+          "eigenvalue_max": 0.06167368209560357,
+          "multiplicity": 1,
+          "target_mass": 0.010946829158726301
+        },
+        {
+          "eigenvalue": 0.09343956268225424,
+          "eigenvalue_min": 0.09343956268225424,
+          "eigenvalue_max": 0.09343956268225424,
+          "multiplicity": 1,
+          "target_mass": 0.0006467972457821523
+        },
+        {
+          "eigenvalue": 0.12247901080638819,
+          "eigenvalue_min": 0.12247901080638819,
+          "eigenvalue_max": 0.12247901080638819,
+          "multiplicity": 1,
+          "target_mass": 0.016089517842577394
+        },
+        {
+          "eigenvalue": 0.17146330060751086,
+          "eigenvalue_min": 0.17146330060751086,
+          "eigenvalue_max": 0.17146330060751086,
+          "multiplicity": 1,
+          "target_mass": 0.5037263827465784
+        },
+        {
+          "eigenvalue": 0.22808671172311776,
+          "eigenvalue_min": 0.22808671172311776,
+          "eigenvalue_max": 0.22808671172311776,
+          "multiplicity": 1,
+          "target_mass": 0.1289896202308285
+        },
+        {
+          "eigenvalue": 0.2871552614384731,
+          "eigenvalue_min": 0.2871552614384731,
+          "eigenvalue_max": 0.2871552614384731,
+          "multiplicity": 1,
+          "target_mass": 0.04865704963605595
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.03570247064665232,
+        0.06167368209560357,
+        0.09343956268225424,
+        0.12247901080638819,
+        0.17146330060751086,
+        0.22808671172311776,
+        0.2871552614384731
+      ],
+      "label_counts_y0_y1": [
+        166,
+        346
+      ]
+    },
+    {
+      "cid": 30,
+      "pair_id": 16,
+      "arm": "fast_geometry",
+      "counts": [
+        19,
+        59,
+        76,
+        65,
+        116,
+        25,
+        96,
+        56
+      ],
+      "coverage": 0.8840024006102887,
+      "lambda_min_raw": 0.04793007080078759,
+      "target_tau": 7.783594931248392,
+      "target_min_mass": 0.014485064949431846,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.04793007080078759,
+          "eigenvalue_min": 0.04793007080078759,
+          "eigenvalue_max": 0.04793007080078759,
+          "multiplicity": 1,
+          "target_mass": 0.014485064949431846
+        },
+        {
+          "eigenvalue": 0.07669872023572813,
+          "eigenvalue_min": 0.07669872023572813,
+          "eigenvalue_max": 0.07669872023572813,
+          "multiplicity": 1,
+          "target_mass": 0.3524022956823803
+        },
+        {
+          "eigenvalue": 0.12792940800038932,
+          "eigenvalue_min": 0.12792940800038932,
+          "eigenvalue_max": 0.12792940800038932,
+          "multiplicity": 1,
+          "target_mass": 0.0051235877215654434
+        },
+        {
+          "eigenvalue": 0.1392318869030181,
+          "eigenvalue_min": 0.1392318869030181,
+          "eigenvalue_max": 0.1392318869030181,
+          "multiplicity": 1,
+          "target_mass": 0.24550267305892146
+        },
+        {
+          "eigenvalue": 0.16089942217181533,
+          "eigenvalue_min": 0.16089942217181533,
+          "eigenvalue_max": 0.16089942217181533,
+          "multiplicity": 1,
+          "target_mass": 0.0993294158526867
+        },
+        {
+          "eigenvalue": 0.20074252438329362,
+          "eigenvalue_min": 0.20074252438329362,
+          "eigenvalue_max": 0.20074252438329362,
+          "multiplicity": 1,
+          "target_mass": 0.12007898667554742
+        },
+        {
+          "eigenvalue": 0.2465679675049679,
+          "eigenvalue_min": 0.2465679675049679,
+          "eigenvalue_max": 0.2465679675049679,
+          "multiplicity": 1,
+          "target_mass": 0.1630779760594668
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.04793007080078759,
+        0.07669872023572813,
+        0.12792940800038932,
+        0.1392318869030181,
+        0.16089942217181533,
+        0.20074252438329362,
+        0.2465679675049679
+      ],
+      "label_counts_y0_y1": [
+        205,
+        307
+      ]
+    },
+    {
+      "cid": 31,
+      "pair_id": 16,
+      "arm": "slow_geometry",
+      "counts": [
+        59,
+        19,
+        116,
+        25,
+        76,
+        65,
+        56,
+        96
+      ],
+      "coverage": 0.8840024006102887,
+      "lambda_min_raw": 0.04793007080078757,
+      "target_tau": 8.597063464639422,
+      "target_min_mass": 0.26578920459765887,
+      "eigenspace_groups": [
+        {
+          "eigenvalue": 0.04793007080078757,
+          "eigenvalue_min": 0.04793007080078757,
+          "eigenvalue_max": 0.04793007080078757,
+          "multiplicity": 1,
+          "target_mass": 0.26578920459765887
+        },
+        {
+          "eigenvalue": 0.07669872023572813,
+          "eigenvalue_min": 0.07669872023572813,
+          "eigenvalue_max": 0.07669872023572813,
+          "multiplicity": 1,
+          "target_mass": 0.0037008045020112007
+        },
+        {
+          "eigenvalue": 0.1279294080003893,
+          "eigenvalue_min": 0.1279294080003893,
+          "eigenvalue_max": 0.1279294080003893,
+          "multiplicity": 1,
+          "target_mass": 0.002589727807252055
+        },
+        {
+          "eigenvalue": 0.13923188690301813,
+          "eigenvalue_min": 0.13923188690301813,
+          "eigenvalue_max": 0.13923188690301813,
+          "multiplicity": 1,
+          "target_mass": 0.018363071578748804
+        },
+        {
+          "eigenvalue": 0.16089942217181535,
+          "eigenvalue_min": 0.16089942217181535,
+          "eigenvalue_max": 0.16089942217181535,
+          "multiplicity": 1,
+          "target_mass": 0.46288688725872845
+        },
+        {
+          "eigenvalue": 0.20074252438329349,
+          "eigenvalue_min": 0.20074252438329349,
+          "eigenvalue_max": 0.20074252438329349,
+          "multiplicity": 1,
+          "target_mass": 0.1822842212296553
+        },
+        {
+          "eigenvalue": 0.24656796750496782,
+          "eigenvalue_min": 0.24656796750496782,
+          "eigenvalue_max": 0.24656796750496782,
+          "multiplicity": 1,
+          "target_mass": 0.06438608302594544
+        }
+      ],
+      "eigenvalues_ascending": [
+        0.04793007080078757,
+        0.07669872023572813,
+        0.1279294080003893,
+        0.13923188690301813,
+        0.16089942217181535,
+        0.20074252438329349,
+        0.24656796750496782
+      ],
+      "label_counts_y0_y1": [
+        205,
+        307
+      ]
+    }
+  ],
+  "paired_differences": [
+    {
+      "pair_id": 1,
+      "changed_degree_two_mask": 6,
+      "count_difference_slow_minus_fast": [
+        41,
+        41,
+        -41,
+        -41,
+        -41,
+        -41,
+        41,
+        41
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        328,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.3566229697905416
+    },
+    {
+      "pair_id": 2,
+      "changed_degree_two_mask": 5,
+      "count_difference_slow_minus_fast": [
+        40,
+        -40,
+        40,
+        -40,
+        -40,
+        40,
+        -40,
+        40
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        320,
+        0,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.364292641577809
+    },
+    {
+      "pair_id": 3,
+      "changed_degree_two_mask": 5,
+      "count_difference_slow_minus_fast": [
+        24,
+        -24,
+        24,
+        -24,
+        -24,
+        24,
+        -24,
+        24
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        192,
+        0,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.2000386404427918
+    },
+    {
+      "pair_id": 4,
+      "changed_degree_two_mask": 5,
+      "count_difference_slow_minus_fast": [
+        14,
+        -14,
+        14,
+        -14,
+        -14,
+        14,
+        -14,
+        14
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        112,
+        0,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.2306831385635864
+    },
+    {
+      "pair_id": 5,
+      "changed_degree_two_mask": 5,
+      "count_difference_slow_minus_fast": [
+        27,
+        -27,
+        27,
+        -27,
+        -27,
+        27,
+        -27,
+        27
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        216,
+        0,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.159403759404274
+    },
+    {
+      "pair_id": 6,
+      "changed_degree_two_mask": 6,
+      "count_difference_slow_minus_fast": [
+        -34,
+        -34,
+        34,
+        34,
+        34,
+        34,
+        -34,
+        -34
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -272,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.186697855032578
+    },
+    {
+      "pair_id": 7,
+      "changed_degree_two_mask": 5,
+      "count_difference_slow_minus_fast": [
+        18,
+        -18,
+        18,
+        -18,
+        -18,
+        18,
+        -18,
+        18
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        144,
+        0,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.222503135504901
+    },
+    {
+      "pair_id": 8,
+      "changed_degree_two_mask": 6,
+      "count_difference_slow_minus_fast": [
+        39,
+        39,
+        -39,
+        -39,
+        -39,
+        -39,
+        39,
+        39
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        312,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.36651529937217
+    },
+    {
+      "pair_id": 9,
+      "changed_degree_two_mask": 6,
+      "count_difference_slow_minus_fast": [
+        18,
+        18,
+        -18,
+        -18,
+        -18,
+        -18,
+        18,
+        18
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        144,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.2239822166472492
+    },
+    {
+      "pair_id": 10,
+      "changed_degree_two_mask": 3,
+      "count_difference_slow_minus_fast": [
+        27,
+        -27,
+        -27,
+        27,
+        27,
+        -27,
+        -27,
+        27
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        216,
+        0,
+        0,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.347713106478708
+    },
+    {
+      "pair_id": 11,
+      "changed_degree_two_mask": 6,
+      "count_difference_slow_minus_fast": [
+        11,
+        11,
+        -11,
+        -11,
+        -11,
+        -11,
+        11,
+        11
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        88,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.108696407522611
+    },
+    {
+      "pair_id": 12,
+      "changed_degree_two_mask": 5,
+      "count_difference_slow_minus_fast": [
+        44,
+        -44,
+        44,
+        -44,
+        -44,
+        44,
+        -44,
+        44
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        352,
+        0,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.308976961552451
+    },
+    {
+      "pair_id": 13,
+      "changed_degree_two_mask": 5,
+      "count_difference_slow_minus_fast": [
+        27,
+        -27,
+        27,
+        -27,
+        -27,
+        27,
+        -27,
+        27
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        216,
+        0,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.168633300409318
+    },
+    {
+      "pair_id": 14,
+      "changed_degree_two_mask": 6,
+      "count_difference_slow_minus_fast": [
+        48,
+        48,
+        -48,
+        -48,
+        -48,
+        -48,
+        48,
+        48
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        384,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.1543472186888222
+    },
+    {
+      "pair_id": 15,
+      "changed_degree_two_mask": 5,
+      "count_difference_slow_minus_fast": [
+        25,
+        -25,
+        25,
+        -25,
+        -25,
+        25,
+        -25,
+        25
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        200,
+        0,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.1833693363115572
+    },
+    {
+      "pair_id": 16,
+      "changed_degree_two_mask": 5,
+      "count_difference_slow_minus_fast": [
+        40,
+        -40,
+        40,
+        -40,
+        -40,
+        40,
+        -40,
+        40
+      ],
+      "walsh_moment_difference_masks_basis_order": [
+        0,
+        0,
+        0,
+        0,
+        320,
+        0,
+        0
+      ],
+      "tau_ratio_slow_over_fast": 1.1045106458617522
+    }
+  ],
+  "estimands": {
+    "independent_intervention_unit": "one unique count multiset / matched assignment pair; 16 units",
+    "seed_repetitions": "eight crossed common initialization/data seeds, nested within each arm; no result selection",
+    "direction": "fast_geometry means lower tau from geometry, with all arm labels fixed before training",
+    "co_primary": [
+      "mean pair fast-minus-slow event rate",
+      "mean pair fast-minus-slow RMST through 15000"
+    ],
+    "inference": "20000 crossed pair by common-seed bootstrap; retain all pairs; exact pair sign flips require sign-symmetry, report both endpoints and Holm-adjusted values",
+    "scope": "Target-aware refinement at fixed full spectrum; does not identify raw lambda_min as the unique neural cause"
+  },
+  "controlled": [
+    "N and full support-pattern count multiset",
+    "all unlabeled count order statistics and entropy coverage",
+    "full seven-dimensional Gram eigenvalue spectrum and rank",
+    "both target label counts",
+    "all sixteen global input-bit marginals for each paired seed"
+  ],
+  "not_matched": [
+    "complete empirical distribution / Gram eigenvectors",
+    "one degree-two support moment",
+    "label-conditional nuisance correlations",
+    "all higher-order MLP-relevant statistics"
+  ],
+  "resource_policy": {
+    "max_project_training_processes": 2,
+    "per_process_memory_fraction": 0.1,
+    "min_physical_free_mib": 2300,
+    "never_modify_other_project_processes": true
+  },
+  "source_sha256_before_training": {
+    "rebuttal\\analysis\\freeze_target_alignment.py": "45ff40e0673e04b33aad3184e9eadc5db32ebf50d137669b074ec01c62a95981",
+    "rebuttal\\analysis\\design_target_alignment.py": "292a41aa150292958d17f4ad5e0875a106b492777995fccfa72d111ad6dde1f1",
+    "rebuttal\\analysis\\target_alignment_runner.py": "95ee446f4ded8b90107b32b989fb6c8832cf1ad0cf6893265f5c48868031d60b",
+    "rebuttal\\analysis\\batched_training.py": "8ec2157f3cf76661c7bfe2ad8c83faf5ab3fa18ebb755c12f50a8440fb62f75e",
+    "_parity_decisive_v2.py": "2dbbc6746489758c3c3f09c7e4b8b9bd6c78a2b96aa8f308f8d9eca644f45881",
+    "src\\parity_task.py": "f8ef72bcb1e5d699b40f862c7367065fa41bbe1060bb654f7e1f0c207cffcd00",
+    "src\\parity_composition.py": "643476257bf5b70511dfe892c4f2aaa3d40cd31e12e1eaf000f8d96ab89ea352"
+  },
+  "root_geometry_acceptance": {
+    "n_pairs": 16,
+    "n_groups": 32,
+    "n_runs": 256,
+    "max_eigenvalue_error": 3.3306690738754696e-16,
+    "max_coverage_error": 2.220446049250313e-16,
+    "all_data_builders_checked": true,
+    "all_16_input_bit_margins_exactly_matched_each_pair_seed": true,
+    "closed_form_resolvent_matches_projector_calculation": true
+  },
+  "protocol_sha256_before_this_field": "0f5e143f878bf28af0635136dd05deb512cba13895ed3fed326d5f7047e7b138"
+}

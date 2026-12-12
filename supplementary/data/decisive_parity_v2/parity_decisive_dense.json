@@ -1,0 +1,7215 @@
+{
+  "records": [
+    {
+      "cid": 0,
+      "seed": 0,
+      "conditioning": 0.002232152857142585,
+      "coverage": 0.16575257012415626,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5205078125
+    },
+    {
+      "cid": 0,
+      "seed": 1,
+      "conditioning": 0.002232152857142585,
+      "coverage": 0.16575257012415626,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5244140625
+    },
+    {
+      "cid": 0,
+      "seed": 2,
+      "conditioning": 0.002232152857142585,
+      "coverage": 0.16575257012415626,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.515625
+    },
+    {
+      "cid": 0,
+      "seed": 3,
+      "conditioning": 0.002232152857142585,
+      "coverage": 0.16575257012415626,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.509765625
+    },
+    {
+      "cid": 0,
+      "seed": 4,
+      "conditioning": 0.002232152857142585,
+      "coverage": 0.16575257012415626,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5244140625
+    },
+    {
+      "cid": 0,
+      "seed": 5,
+      "conditioning": 0.002232152857142585,
+      "coverage": 0.16575257012415626,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5244140625
+    },
+    {
+      "cid": 0,
+      "seed": 6,
+      "conditioning": 0.002232152857142585,
+      "coverage": 0.16575257012415626,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.525390625
+    },
+    {
+      "cid": 0,
+      "seed": 7,
+      "conditioning": 0.002232152857142585,
+      "coverage": 0.16575257012415626,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.515625
+    },
+    {
+      "cid": 1,
+      "seed": 0,
+      "conditioning": 0.0022321528571426314,
+      "coverage": 0.1466530262071622,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5263671875
+    },
+    {
+      "cid": 1,
+      "seed": 1,
+      "conditioning": 0.0022321528571426314,
+      "coverage": 0.1466530262071622,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5146484375
+    },
+    {
+      "cid": 1,
+      "seed": 2,
+      "conditioning": 0.0022321528571426314,
+      "coverage": 0.1466530262071622,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5087890625
+    },
+    {
+      "cid": 1,
+      "seed": 3,
+      "conditioning": 0.0022321528571426314,
+      "coverage": 0.1466530262071622,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.517578125
+    },
+    {
+      "cid": 1,
+      "seed": 4,
+      "conditioning": 0.0022321528571426314,
+      "coverage": 0.1466530262071622,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5087890625
+    },
+    {
+      "cid": 1,
+      "seed": 5,
+      "conditioning": 0.0022321528571426314,
+      "coverage": 0.1466530262071622,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5166015625
+    },
+    {
+      "cid": 1,
+      "seed": 6,
+      "conditioning": 0.0022321528571426314,
+      "coverage": 0.1466530262071622,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.52734375
+    },
+    {
+      "cid": 1,
+      "seed": 7,
+      "conditioning": 0.0022321528571426314,
+      "coverage": 0.1466530262071622,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.529296875
+    },
+    {
+      "cid": 2,
+      "seed": 0,
+      "conditioning": 0.020001810702437624,
+      "coverage": 0.5352757831747058,
+      "onset": 8800,
+      "event": 1,
+      "max_step": 9000,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 2,
+      "seed": 1,
+      "conditioning": 0.020001810702437624,
+      "coverage": 0.5352757831747058,
+      "onset": 2600,
+      "event": 1,
+      "max_step": 2800,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 2,
+      "seed": 2,
+      "conditioning": 0.020001810702437624,
+      "coverage": 0.5352757831747058,
+      "onset": 8200,
+      "event": 1,
+      "max_step": 8400,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 2,
+      "seed": 3,
+      "conditioning": 0.020001810702437624,
+      "coverage": 0.5352757831747058,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9306640625
+    },
+    {
+      "cid": 2,
+      "seed": 4,
+      "conditioning": 0.020001810702437624,
+      "coverage": 0.5352757831747058,
+      "onset": 2400,
+      "event": 1,
+      "max_step": 2600,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 2,
+      "seed": 5,
+      "conditioning": 0.020001810702437624,
+      "coverage": 0.5352757831747058,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9365234375
+    },
+    {
+      "cid": 2,
+      "seed": 6,
+      "conditioning": 0.020001810702437624,
+      "coverage": 0.5352757831747058,
+      "onset": 700,
+      "event": 1,
+      "max_step": 900,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 2,
+      "seed": 7,
+      "conditioning": 0.020001810702437624,
+      "coverage": 0.5352757831747058,
+      "onset": 9000,
+      "event": 1,
+      "max_step": 9200,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 3,
+      "seed": 0,
+      "conditioning": 0.020006984078057545,
+      "coverage": 0.7612001423750726,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8662109375
+    },
+    {
+      "cid": 3,
+      "seed": 1,
+      "conditioning": 0.020006984078057545,
+      "coverage": 0.7612001423750726,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8603515625
+    },
+    {
+      "cid": 3,
+      "seed": 2,
+      "conditioning": 0.020006984078057545,
+      "coverage": 0.7612001423750726,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8564453125
+    },
+    {
+      "cid": 3,
+      "seed": 3,
+      "conditioning": 0.020006984078057545,
+      "coverage": 0.7612001423750726,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8603515625
+    },
+    {
+      "cid": 3,
+      "seed": 4,
+      "conditioning": 0.020006984078057545,
+      "coverage": 0.7612001423750726,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8525390625
+    },
+    {
+      "cid": 3,
+      "seed": 5,
+      "conditioning": 0.020006984078057545,
+      "coverage": 0.7612001423750726,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8515625
+    },
+    {
+      "cid": 3,
+      "seed": 6,
+      "conditioning": 0.020006984078057545,
+      "coverage": 0.7612001423750726,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.87109375
+    },
+    {
+      "cid": 3,
+      "seed": 7,
+      "conditioning": 0.020006984078057545,
+      "coverage": 0.7612001423750726,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.86328125
+    },
+    {
+      "cid": 4,
+      "seed": 0,
+      "conditioning": 0.02004704431343738,
+      "coverage": 0.7319380745793651,
+      "onset": 800,
+      "event": 1,
+      "max_step": 1000,
+      "best_test_acc": 0.95703125
+    },
+    {
+      "cid": 4,
+      "seed": 1,
+      "conditioning": 0.02004704431343738,
+      "coverage": 0.7319380745793651,
+      "onset": 3100,
+      "event": 1,
+      "max_step": 3300,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 4,
+      "seed": 2,
+      "conditioning": 0.02004704431343738,
+      "coverage": 0.7319380745793651,
+      "onset": 10500,
+      "event": 1,
+      "max_step": 10700,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 4,
+      "seed": 3,
+      "conditioning": 0.02004704431343738,
+      "coverage": 0.7319380745793651,
+      "onset": 1000,
+      "event": 1,
+      "max_step": 1200,
+      "best_test_acc": 0.955078125
+    },
+    {
+      "cid": 4,
+      "seed": 4,
+      "conditioning": 0.02004704431343738,
+      "coverage": 0.7319380745793651,
+      "onset": 4100,
+      "event": 1,
+      "max_step": 4300,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 4,
+      "seed": 5,
+      "conditioning": 0.02004704431343738,
+      "coverage": 0.7319380745793651,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.9658203125
+    },
+    {
+      "cid": 4,
+      "seed": 6,
+      "conditioning": 0.02004704431343738,
+      "coverage": 0.7319380745793651,
+      "onset": 1000,
+      "event": 1,
+      "max_step": 1200,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 4,
+      "seed": 7,
+      "conditioning": 0.02004704431343738,
+      "coverage": 0.7319380745793651,
+      "onset": 4500,
+      "event": 1,
+      "max_step": 4700,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 5,
+      "seed": 0,
+      "conditioning": 0.02037323357276842,
+      "coverage": 0.5608952636751097,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.865234375
+    },
+    {
+      "cid": 5,
+      "seed": 1,
+      "conditioning": 0.02037323357276842,
+      "coverage": 0.5608952636751097,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.896484375
+    },
+    {
+      "cid": 5,
+      "seed": 2,
+      "conditioning": 0.02037323357276842,
+      "coverage": 0.5608952636751097,
+      "onset": 7900,
+      "event": 1,
+      "max_step": 8100,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 5,
+      "seed": 3,
+      "conditioning": 0.02037323357276842,
+      "coverage": 0.5608952636751097,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.830078125
+    },
+    {
+      "cid": 5,
+      "seed": 4,
+      "conditioning": 0.02037323357276842,
+      "coverage": 0.5608952636751097,
+      "onset": 12600,
+      "event": 1,
+      "max_step": 12800,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 5,
+      "seed": 5,
+      "conditioning": 0.02037323357276842,
+      "coverage": 0.5608952636751097,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.931640625
+    },
+    {
+      "cid": 5,
+      "seed": 6,
+      "conditioning": 0.02037323357276842,
+      "coverage": 0.5608952636751097,
+      "onset": 8000,
+      "event": 1,
+      "max_step": 8200,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 5,
+      "seed": 7,
+      "conditioning": 0.02037323357276842,
+      "coverage": 0.5608952636751097,
+      "onset": 7800,
+      "event": 1,
+      "max_step": 8000,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 6,
+      "seed": 0,
+      "conditioning": 0.020752620688923737,
+      "coverage": 0.5713064921069793,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8974609375
+    },
+    {
+      "cid": 6,
+      "seed": 1,
+      "conditioning": 0.020752620688923737,
+      "coverage": 0.5713064921069793,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.798828125
+    },
+    {
+      "cid": 6,
+      "seed": 2,
+      "conditioning": 0.020752620688923737,
+      "coverage": 0.5713064921069793,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8984375
+    },
+    {
+      "cid": 6,
+      "seed": 3,
+      "conditioning": 0.020752620688923737,
+      "coverage": 0.5713064921069793,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.869140625
+    },
+    {
+      "cid": 6,
+      "seed": 4,
+      "conditioning": 0.020752620688923737,
+      "coverage": 0.5713064921069793,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7744140625
+    },
+    {
+      "cid": 6,
+      "seed": 5,
+      "conditioning": 0.020752620688923737,
+      "coverage": 0.5713064921069793,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.681640625
+    },
+    {
+      "cid": 6,
+      "seed": 6,
+      "conditioning": 0.020752620688923737,
+      "coverage": 0.5713064921069793,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8564453125
+    },
+    {
+      "cid": 6,
+      "seed": 7,
+      "conditioning": 0.020752620688923737,
+      "coverage": 0.5713064921069793,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.853515625
+    },
+    {
+      "cid": 7,
+      "seed": 0,
+      "conditioning": 0.020867619882412147,
+      "coverage": 0.7025306714809627,
+      "onset": 4900,
+      "event": 1,
+      "max_step": 5100,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 7,
+      "seed": 1,
+      "conditioning": 0.020867619882412147,
+      "coverage": 0.7025306714809627,
+      "onset": 4100,
+      "event": 1,
+      "max_step": 4300,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 7,
+      "seed": 2,
+      "conditioning": 0.020867619882412147,
+      "coverage": 0.7025306714809627,
+      "onset": 4000,
+      "event": 1,
+      "max_step": 4200,
+      "best_test_acc": 0.955078125
+    },
+    {
+      "cid": 7,
+      "seed": 3,
+      "conditioning": 0.020867619882412147,
+      "coverage": 0.7025306714809627,
+      "onset": 900,
+      "event": 1,
+      "max_step": 1100,
+      "best_test_acc": 0.9560546875
+    },
+    {
+      "cid": 7,
+      "seed": 4,
+      "conditioning": 0.020867619882412147,
+      "coverage": 0.7025306714809627,
+      "onset": 3200,
+      "event": 1,
+      "max_step": 3400,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 7,
+      "seed": 5,
+      "conditioning": 0.020867619882412147,
+      "coverage": 0.7025306714809627,
+      "onset": 3900,
+      "event": 1,
+      "max_step": 4100,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 7,
+      "seed": 6,
+      "conditioning": 0.020867619882412147,
+      "coverage": 0.7025306714809627,
+      "onset": 5400,
+      "event": 1,
+      "max_step": 5600,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 7,
+      "seed": 7,
+      "conditioning": 0.020867619882412147,
+      "coverage": 0.7025306714809627,
+      "onset": 800,
+      "event": 1,
+      "max_step": 1000,
+      "best_test_acc": 0.9560546875
+    },
+    {
+      "cid": 8,
+      "seed": 0,
+      "conditioning": 0.021218343749795438,
+      "coverage": 0.6125275238438448,
+      "onset": 6200,
+      "event": 1,
+      "max_step": 6400,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 8,
+      "seed": 1,
+      "conditioning": 0.021218343749795438,
+      "coverage": 0.6125275238438448,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8701171875
+    },
+    {
+      "cid": 8,
+      "seed": 2,
+      "conditioning": 0.021218343749795438,
+      "coverage": 0.6125275238438448,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.80859375
+    },
+    {
+      "cid": 8,
+      "seed": 3,
+      "conditioning": 0.021218343749795438,
+      "coverage": 0.6125275238438448,
+      "onset": 6400,
+      "event": 1,
+      "max_step": 6600,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 8,
+      "seed": 4,
+      "conditioning": 0.021218343749795438,
+      "coverage": 0.6125275238438448,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.921875
+    },
+    {
+      "cid": 8,
+      "seed": 5,
+      "conditioning": 0.021218343749795438,
+      "coverage": 0.6125275238438448,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9384765625
+    },
+    {
+      "cid": 8,
+      "seed": 6,
+      "conditioning": 0.021218343749795438,
+      "coverage": 0.6125275238438448,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.787109375
+    },
+    {
+      "cid": 8,
+      "seed": 7,
+      "conditioning": 0.021218343749795438,
+      "coverage": 0.6125275238438448,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7373046875
+    },
+    {
+      "cid": 9,
+      "seed": 0,
+      "conditioning": 0.021478227012726035,
+      "coverage": 0.6145512564538677,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.703125
+    },
+    {
+      "cid": 9,
+      "seed": 1,
+      "conditioning": 0.021478227012726035,
+      "coverage": 0.6145512564538677,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.734375
+    },
+    {
+      "cid": 9,
+      "seed": 2,
+      "conditioning": 0.021478227012726035,
+      "coverage": 0.6145512564538677,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.6962890625
+    },
+    {
+      "cid": 9,
+      "seed": 3,
+      "conditioning": 0.021478227012726035,
+      "coverage": 0.6145512564538677,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.69140625
+    },
+    {
+      "cid": 9,
+      "seed": 4,
+      "conditioning": 0.021478227012726035,
+      "coverage": 0.6145512564538677,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.763671875
+    },
+    {
+      "cid": 9,
+      "seed": 5,
+      "conditioning": 0.021478227012726035,
+      "coverage": 0.6145512564538677,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.619140625
+    },
+    {
+      "cid": 9,
+      "seed": 6,
+      "conditioning": 0.021478227012726035,
+      "coverage": 0.6145512564538677,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.673828125
+    },
+    {
+      "cid": 9,
+      "seed": 7,
+      "conditioning": 0.021478227012726035,
+      "coverage": 0.6145512564538677,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.6484375
+    },
+    {
+      "cid": 10,
+      "seed": 0,
+      "conditioning": 0.021613712688179385,
+      "coverage": 0.7326405959048914,
+      "onset": 9600,
+      "event": 1,
+      "max_step": 9800,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 10,
+      "seed": 1,
+      "conditioning": 0.021613712688179385,
+      "coverage": 0.7326405959048914,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9033203125
+    },
+    {
+      "cid": 10,
+      "seed": 2,
+      "conditioning": 0.021613712688179385,
+      "coverage": 0.7326405959048914,
+      "onset": 11300,
+      "event": 1,
+      "max_step": 11500,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 10,
+      "seed": 3,
+      "conditioning": 0.021613712688179385,
+      "coverage": 0.7326405959048914,
+      "onset": 12100,
+      "event": 1,
+      "max_step": 12300,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 10,
+      "seed": 4,
+      "conditioning": 0.021613712688179385,
+      "coverage": 0.7326405959048914,
+      "onset": 13200,
+      "event": 1,
+      "max_step": 13400,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 10,
+      "seed": 5,
+      "conditioning": 0.021613712688179385,
+      "coverage": 0.7326405959048914,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.87109375
+    },
+    {
+      "cid": 10,
+      "seed": 6,
+      "conditioning": 0.021613712688179385,
+      "coverage": 0.7326405959048914,
+      "onset": 3700,
+      "event": 1,
+      "max_step": 3900,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 10,
+      "seed": 7,
+      "conditioning": 0.021613712688179385,
+      "coverage": 0.7326405959048914,
+      "onset": 2000,
+      "event": 1,
+      "max_step": 2200,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 11,
+      "seed": 0,
+      "conditioning": 0.022053062489405296,
+      "coverage": 0.540029666048695,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7255859375
+    },
+    {
+      "cid": 11,
+      "seed": 1,
+      "conditioning": 0.022053062489405296,
+      "coverage": 0.540029666048695,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.84375
+    },
+    {
+      "cid": 11,
+      "seed": 2,
+      "conditioning": 0.022053062489405296,
+      "coverage": 0.540029666048695,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8564453125
+    },
+    {
+      "cid": 11,
+      "seed": 3,
+      "conditioning": 0.022053062489405296,
+      "coverage": 0.540029666048695,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.69140625
+    },
+    {
+      "cid": 11,
+      "seed": 4,
+      "conditioning": 0.022053062489405296,
+      "coverage": 0.540029666048695,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.79296875
+    },
+    {
+      "cid": 11,
+      "seed": 5,
+      "conditioning": 0.022053062489405296,
+      "coverage": 0.540029666048695,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7626953125
+    },
+    {
+      "cid": 11,
+      "seed": 6,
+      "conditioning": 0.022053062489405296,
+      "coverage": 0.540029666048695,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7578125
+    },
+    {
+      "cid": 11,
+      "seed": 7,
+      "conditioning": 0.022053062489405296,
+      "coverage": 0.540029666048695,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8369140625
+    },
+    {
+      "cid": 12,
+      "seed": 0,
+      "conditioning": 0.022141776912659807,
+      "coverage": 0.680933265152739,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8212890625
+    },
+    {
+      "cid": 12,
+      "seed": 1,
+      "conditioning": 0.022141776912659807,
+      "coverage": 0.680933265152739,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8564453125
+    },
+    {
+      "cid": 12,
+      "seed": 2,
+      "conditioning": 0.022141776912659807,
+      "coverage": 0.680933265152739,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8173828125
+    },
+    {
+      "cid": 12,
+      "seed": 3,
+      "conditioning": 0.022141776912659807,
+      "coverage": 0.680933265152739,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.81640625
+    },
+    {
+      "cid": 12,
+      "seed": 4,
+      "conditioning": 0.022141776912659807,
+      "coverage": 0.680933265152739,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.818359375
+    },
+    {
+      "cid": 12,
+      "seed": 5,
+      "conditioning": 0.022141776912659807,
+      "coverage": 0.680933265152739,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.82421875
+    },
+    {
+      "cid": 12,
+      "seed": 6,
+      "conditioning": 0.022141776912659807,
+      "coverage": 0.680933265152739,
+      "onset": 4700,
+      "event": 1,
+      "max_step": 4900,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 12,
+      "seed": 7,
+      "conditioning": 0.022141776912659807,
+      "coverage": 0.680933265152739,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.86328125
+    },
+    {
+      "cid": 13,
+      "seed": 0,
+      "conditioning": 0.02225800199954194,
+      "coverage": 0.8624482845451928,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.845703125
+    },
+    {
+      "cid": 13,
+      "seed": 1,
+      "conditioning": 0.02225800199954194,
+      "coverage": 0.8624482845451928,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8681640625
+    },
+    {
+      "cid": 13,
+      "seed": 2,
+      "conditioning": 0.02225800199954194,
+      "coverage": 0.8624482845451928,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.865234375
+    },
+    {
+      "cid": 13,
+      "seed": 3,
+      "conditioning": 0.02225800199954194,
+      "coverage": 0.8624482845451928,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.861328125
+    },
+    {
+      "cid": 13,
+      "seed": 4,
+      "conditioning": 0.02225800199954194,
+      "coverage": 0.8624482845451928,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8681640625
+    },
+    {
+      "cid": 13,
+      "seed": 5,
+      "conditioning": 0.02225800199954194,
+      "coverage": 0.8624482845451928,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.869140625
+    },
+    {
+      "cid": 13,
+      "seed": 6,
+      "conditioning": 0.02225800199954194,
+      "coverage": 0.8624482845451928,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.86328125
+    },
+    {
+      "cid": 13,
+      "seed": 7,
+      "conditioning": 0.02225800199954194,
+      "coverage": 0.8624482845451928,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.865234375
+    },
+    {
+      "cid": 14,
+      "seed": 0,
+      "conditioning": 0.022274467140704482,
+      "coverage": 0.7852510899211971,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8642578125
+    },
+    {
+      "cid": 14,
+      "seed": 1,
+      "conditioning": 0.022274467140704482,
+      "coverage": 0.7852510899211971,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.85546875
+    },
+    {
+      "cid": 14,
+      "seed": 2,
+      "conditioning": 0.022274467140704482,
+      "coverage": 0.7852510899211971,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8583984375
+    },
+    {
+      "cid": 14,
+      "seed": 3,
+      "conditioning": 0.022274467140704482,
+      "coverage": 0.7852510899211971,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.849609375
+    },
+    {
+      "cid": 14,
+      "seed": 4,
+      "conditioning": 0.022274467140704482,
+      "coverage": 0.7852510899211971,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.861328125
+    },
+    {
+      "cid": 14,
+      "seed": 5,
+      "conditioning": 0.022274467140704482,
+      "coverage": 0.7852510899211971,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8388671875
+    },
+    {
+      "cid": 14,
+      "seed": 6,
+      "conditioning": 0.022274467140704482,
+      "coverage": 0.7852510899211971,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8681640625
+    },
+    {
+      "cid": 14,
+      "seed": 7,
+      "conditioning": 0.022274467140704482,
+      "coverage": 0.7852510899211971,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8544921875
+    },
+    {
+      "cid": 15,
+      "seed": 0,
+      "conditioning": 0.022449535381077072,
+      "coverage": 0.5982407628119487,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8369140625
+    },
+    {
+      "cid": 15,
+      "seed": 1,
+      "conditioning": 0.022449535381077072,
+      "coverage": 0.5982407628119487,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8603515625
+    },
+    {
+      "cid": 15,
+      "seed": 2,
+      "conditioning": 0.022449535381077072,
+      "coverage": 0.5982407628119487,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8671875
+    },
+    {
+      "cid": 15,
+      "seed": 3,
+      "conditioning": 0.022449535381077072,
+      "coverage": 0.5982407628119487,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8603515625
+    },
+    {
+      "cid": 15,
+      "seed": 4,
+      "conditioning": 0.022449535381077072,
+      "coverage": 0.5982407628119487,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8896484375
+    },
+    {
+      "cid": 15,
+      "seed": 5,
+      "conditioning": 0.022449535381077072,
+      "coverage": 0.5982407628119487,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.841796875
+    },
+    {
+      "cid": 15,
+      "seed": 6,
+      "conditioning": 0.022449535381077072,
+      "coverage": 0.5982407628119487,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.876953125
+    },
+    {
+      "cid": 15,
+      "seed": 7,
+      "conditioning": 0.022449535381077072,
+      "coverage": 0.5982407628119487,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.880859375
+    },
+    {
+      "cid": 16,
+      "seed": 0,
+      "conditioning": 0.02303427963657491,
+      "coverage": 0.69033460254563,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9423828125
+    },
+    {
+      "cid": 16,
+      "seed": 1,
+      "conditioning": 0.02303427963657491,
+      "coverage": 0.69033460254563,
+      "onset": 13600,
+      "event": 1,
+      "max_step": 13800,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 16,
+      "seed": 2,
+      "conditioning": 0.02303427963657491,
+      "coverage": 0.69033460254563,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.876953125
+    },
+    {
+      "cid": 16,
+      "seed": 3,
+      "conditioning": 0.02303427963657491,
+      "coverage": 0.69033460254563,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9130859375
+    },
+    {
+      "cid": 16,
+      "seed": 4,
+      "conditioning": 0.02303427963657491,
+      "coverage": 0.69033460254563,
+      "onset": 9100,
+      "event": 1,
+      "max_step": 9300,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 16,
+      "seed": 5,
+      "conditioning": 0.02303427963657491,
+      "coverage": 0.69033460254563,
+      "onset": 11600,
+      "event": 1,
+      "max_step": 11800,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 16,
+      "seed": 6,
+      "conditioning": 0.02303427963657491,
+      "coverage": 0.69033460254563,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9306640625
+    },
+    {
+      "cid": 16,
+      "seed": 7,
+      "conditioning": 0.02303427963657491,
+      "coverage": 0.69033460254563,
+      "onset": 6000,
+      "event": 1,
+      "max_step": 6200,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 17,
+      "seed": 0,
+      "conditioning": 0.023349136983079874,
+      "coverage": 0.5165525104147144,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.548828125
+    },
+    {
+      "cid": 17,
+      "seed": 1,
+      "conditioning": 0.023349136983079874,
+      "coverage": 0.5165525104147144,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.794921875
+    },
+    {
+      "cid": 17,
+      "seed": 2,
+      "conditioning": 0.023349136983079874,
+      "coverage": 0.5165525104147144,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5947265625
+    },
+    {
+      "cid": 17,
+      "seed": 3,
+      "conditioning": 0.023349136983079874,
+      "coverage": 0.5165525104147144,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5927734375
+    },
+    {
+      "cid": 17,
+      "seed": 4,
+      "conditioning": 0.023349136983079874,
+      "coverage": 0.5165525104147144,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.52734375
+    },
+    {
+      "cid": 17,
+      "seed": 5,
+      "conditioning": 0.023349136983079874,
+      "coverage": 0.5165525104147144,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7109375
+    },
+    {
+      "cid": 17,
+      "seed": 6,
+      "conditioning": 0.023349136983079874,
+      "coverage": 0.5165525104147144,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5576171875
+    },
+    {
+      "cid": 17,
+      "seed": 7,
+      "conditioning": 0.023349136983079874,
+      "coverage": 0.5165525104147144,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5859375
+    },
+    {
+      "cid": 18,
+      "seed": 0,
+      "conditioning": 0.02370455568499785,
+      "coverage": 0.5982657716600225,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.70703125
+    },
+    {
+      "cid": 18,
+      "seed": 1,
+      "conditioning": 0.02370455568499785,
+      "coverage": 0.5982657716600225,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7119140625
+    },
+    {
+      "cid": 18,
+      "seed": 2,
+      "conditioning": 0.02370455568499785,
+      "coverage": 0.5982657716600225,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7578125
+    },
+    {
+      "cid": 18,
+      "seed": 3,
+      "conditioning": 0.02370455568499785,
+      "coverage": 0.5982657716600225,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.6484375
+    },
+    {
+      "cid": 18,
+      "seed": 4,
+      "conditioning": 0.02370455568499785,
+      "coverage": 0.5982657716600225,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.80078125
+    },
+    {
+      "cid": 18,
+      "seed": 5,
+      "conditioning": 0.02370455568499785,
+      "coverage": 0.5982657716600225,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7939453125
+    },
+    {
+      "cid": 18,
+      "seed": 6,
+      "conditioning": 0.02370455568499785,
+      "coverage": 0.5982657716600225,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.74609375
+    },
+    {
+      "cid": 18,
+      "seed": 7,
+      "conditioning": 0.02370455568499785,
+      "coverage": 0.5982657716600225,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8134765625
+    },
+    {
+      "cid": 19,
+      "seed": 0,
+      "conditioning": 0.023826361732207948,
+      "coverage": 0.6917488877302169,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.841796875
+    },
+    {
+      "cid": 19,
+      "seed": 1,
+      "conditioning": 0.023826361732207948,
+      "coverage": 0.6917488877302169,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.927734375
+    },
+    {
+      "cid": 19,
+      "seed": 2,
+      "conditioning": 0.023826361732207948,
+      "coverage": 0.6917488877302169,
+      "onset": 6900,
+      "event": 1,
+      "max_step": 7100,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 19,
+      "seed": 3,
+      "conditioning": 0.023826361732207948,
+      "coverage": 0.6917488877302169,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8994140625
+    },
+    {
+      "cid": 19,
+      "seed": 4,
+      "conditioning": 0.023826361732207948,
+      "coverage": 0.6917488877302169,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.833984375
+    },
+    {
+      "cid": 19,
+      "seed": 5,
+      "conditioning": 0.023826361732207948,
+      "coverage": 0.6917488877302169,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.865234375
+    },
+    {
+      "cid": 19,
+      "seed": 6,
+      "conditioning": 0.023826361732207948,
+      "coverage": 0.6917488877302169,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9130859375
+    },
+    {
+      "cid": 19,
+      "seed": 7,
+      "conditioning": 0.023826361732207948,
+      "coverage": 0.6917488877302169,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8359375
+    },
+    {
+      "cid": 20,
+      "seed": 0,
+      "conditioning": 0.024295943590274767,
+      "coverage": 0.7768719265035409,
+      "onset": 8400,
+      "event": 1,
+      "max_step": 8600,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 20,
+      "seed": 1,
+      "conditioning": 0.024295943590274767,
+      "coverage": 0.7768719265035409,
+      "onset": 6700,
+      "event": 1,
+      "max_step": 6900,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 20,
+      "seed": 2,
+      "conditioning": 0.024295943590274767,
+      "coverage": 0.7768719265035409,
+      "onset": 5200,
+      "event": 1,
+      "max_step": 5400,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 20,
+      "seed": 3,
+      "conditioning": 0.024295943590274767,
+      "coverage": 0.7768719265035409,
+      "onset": 700,
+      "event": 1,
+      "max_step": 900,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 20,
+      "seed": 4,
+      "conditioning": 0.024295943590274767,
+      "coverage": 0.7768719265035409,
+      "onset": 2400,
+      "event": 1,
+      "max_step": 2600,
+      "best_test_acc": 0.955078125
+    },
+    {
+      "cid": 20,
+      "seed": 5,
+      "conditioning": 0.024295943590274767,
+      "coverage": 0.7768719265035409,
+      "onset": 10800,
+      "event": 1,
+      "max_step": 11000,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 20,
+      "seed": 6,
+      "conditioning": 0.024295943590274767,
+      "coverage": 0.7768719265035409,
+      "onset": 9900,
+      "event": 1,
+      "max_step": 10100,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 20,
+      "seed": 7,
+      "conditioning": 0.024295943590274767,
+      "coverage": 0.7768719265035409,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9609375
+    },
+    {
+      "cid": 21,
+      "seed": 0,
+      "conditioning": 0.024553581428571773,
+      "coverage": 0.6000720803354064,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8701171875
+    },
+    {
+      "cid": 21,
+      "seed": 1,
+      "conditioning": 0.024553581428571773,
+      "coverage": 0.6000720803354064,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.712890625
+    },
+    {
+      "cid": 21,
+      "seed": 2,
+      "conditioning": 0.024553581428571773,
+      "coverage": 0.6000720803354064,
+      "onset": 13200,
+      "event": 1,
+      "max_step": 13400,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 21,
+      "seed": 3,
+      "conditioning": 0.024553581428571773,
+      "coverage": 0.6000720803354064,
+      "onset": 800,
+      "event": 1,
+      "max_step": 1000,
+      "best_test_acc": 0.9580078125
+    },
+    {
+      "cid": 21,
+      "seed": 4,
+      "conditioning": 0.024553581428571773,
+      "coverage": 0.6000720803354064,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9033203125
+    },
+    {
+      "cid": 21,
+      "seed": 5,
+      "conditioning": 0.024553581428571773,
+      "coverage": 0.6000720803354064,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8466796875
+    },
+    {
+      "cid": 21,
+      "seed": 6,
+      "conditioning": 0.024553581428571773,
+      "coverage": 0.6000720803354064,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.896484375
+    },
+    {
+      "cid": 21,
+      "seed": 7,
+      "conditioning": 0.024553581428571773,
+      "coverage": 0.6000720803354064,
+      "onset": 2400,
+      "event": 1,
+      "max_step": 2600,
+      "best_test_acc": 0.9580078125
+    },
+    {
+      "cid": 22,
+      "seed": 0,
+      "conditioning": 0.02467823722839608,
+      "coverage": 0.705349055237266,
+      "onset": 500,
+      "event": 1,
+      "max_step": 700,
+      "best_test_acc": 0.962890625
+    },
+    {
+      "cid": 22,
+      "seed": 1,
+      "conditioning": 0.02467823722839608,
+      "coverage": 0.705349055237266,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9140625
+    },
+    {
+      "cid": 22,
+      "seed": 2,
+      "conditioning": 0.02467823722839608,
+      "coverage": 0.705349055237266,
+      "onset": 1200,
+      "event": 1,
+      "max_step": 1400,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 22,
+      "seed": 3,
+      "conditioning": 0.02467823722839608,
+      "coverage": 0.705349055237266,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.9638671875
+    },
+    {
+      "cid": 22,
+      "seed": 4,
+      "conditioning": 0.02467823722839608,
+      "coverage": 0.705349055237266,
+      "onset": 6800,
+      "event": 1,
+      "max_step": 7000,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 22,
+      "seed": 5,
+      "conditioning": 0.02467823722839608,
+      "coverage": 0.705349055237266,
+      "onset": 6000,
+      "event": 1,
+      "max_step": 6200,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 22,
+      "seed": 6,
+      "conditioning": 0.02467823722839608,
+      "coverage": 0.705349055237266,
+      "onset": 4100,
+      "event": 1,
+      "max_step": 4300,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 22,
+      "seed": 7,
+      "conditioning": 0.02467823722839608,
+      "coverage": 0.705349055237266,
+      "onset": 900,
+      "event": 1,
+      "max_step": 1100,
+      "best_test_acc": 0.9599609375
+    },
+    {
+      "cid": 23,
+      "seed": 0,
+      "conditioning": 0.025339364078147724,
+      "coverage": 0.5745365397862453,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.76171875
+    },
+    {
+      "cid": 23,
+      "seed": 1,
+      "conditioning": 0.025339364078147724,
+      "coverage": 0.5745365397862453,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.72265625
+    },
+    {
+      "cid": 23,
+      "seed": 2,
+      "conditioning": 0.025339364078147724,
+      "coverage": 0.5745365397862453,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7578125
+    },
+    {
+      "cid": 23,
+      "seed": 3,
+      "conditioning": 0.025339364078147724,
+      "coverage": 0.5745365397862453,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.767578125
+    },
+    {
+      "cid": 23,
+      "seed": 4,
+      "conditioning": 0.025339364078147724,
+      "coverage": 0.5745365397862453,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.5908203125
+    },
+    {
+      "cid": 23,
+      "seed": 5,
+      "conditioning": 0.025339364078147724,
+      "coverage": 0.5745365397862453,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7294921875
+    },
+    {
+      "cid": 23,
+      "seed": 6,
+      "conditioning": 0.025339364078147724,
+      "coverage": 0.5745365397862453,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7509765625
+    },
+    {
+      "cid": 23,
+      "seed": 7,
+      "conditioning": 0.025339364078147724,
+      "coverage": 0.5745365397862453,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7431640625
+    },
+    {
+      "cid": 24,
+      "seed": 0,
+      "conditioning": 0.025589450711021818,
+      "coverage": 0.632330758616453,
+      "onset": 11000,
+      "event": 1,
+      "max_step": 11200,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 24,
+      "seed": 1,
+      "conditioning": 0.025589450711021818,
+      "coverage": 0.632330758616453,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.99609375
+    },
+    {
+      "cid": 24,
+      "seed": 2,
+      "conditioning": 0.025589450711021818,
+      "coverage": 0.632330758616453,
+      "onset": 3100,
+      "event": 1,
+      "max_step": 3300,
+      "best_test_acc": 0.955078125
+    },
+    {
+      "cid": 24,
+      "seed": 3,
+      "conditioning": 0.025589450711021818,
+      "coverage": 0.632330758616453,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 24,
+      "seed": 4,
+      "conditioning": 0.025589450711021818,
+      "coverage": 0.632330758616453,
+      "onset": 700,
+      "event": 1,
+      "max_step": 900,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 24,
+      "seed": 5,
+      "conditioning": 0.025589450711021818,
+      "coverage": 0.632330758616453,
+      "onset": 800,
+      "event": 1,
+      "max_step": 1000,
+      "best_test_acc": 0.95703125
+    },
+    {
+      "cid": 24,
+      "seed": 6,
+      "conditioning": 0.025589450711021818,
+      "coverage": 0.632330758616453,
+      "onset": 10600,
+      "event": 1,
+      "max_step": 10800,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 24,
+      "seed": 7,
+      "conditioning": 0.025589450711021818,
+      "coverage": 0.632330758616453,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.98046875
+    },
+    {
+      "cid": 25,
+      "seed": 0,
+      "conditioning": 0.02662443782694411,
+      "coverage": 0.7633696873847688,
+      "onset": 12100,
+      "event": 1,
+      "max_step": 12300,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 25,
+      "seed": 1,
+      "conditioning": 0.02662443782694411,
+      "coverage": 0.7633696873847688,
+      "onset": 8900,
+      "event": 1,
+      "max_step": 9100,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 25,
+      "seed": 2,
+      "conditioning": 0.02662443782694411,
+      "coverage": 0.7633696873847688,
+      "onset": 10900,
+      "event": 1,
+      "max_step": 11100,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 25,
+      "seed": 3,
+      "conditioning": 0.02662443782694411,
+      "coverage": 0.7633696873847688,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9111328125
+    },
+    {
+      "cid": 25,
+      "seed": 4,
+      "conditioning": 0.02662443782694411,
+      "coverage": 0.7633696873847688,
+      "onset": 6800,
+      "event": 1,
+      "max_step": 7000,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 25,
+      "seed": 5,
+      "conditioning": 0.02662443782694411,
+      "coverage": 0.7633696873847688,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.896484375
+    },
+    {
+      "cid": 25,
+      "seed": 6,
+      "conditioning": 0.02662443782694411,
+      "coverage": 0.7633696873847688,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.904296875
+    },
+    {
+      "cid": 25,
+      "seed": 7,
+      "conditioning": 0.02662443782694411,
+      "coverage": 0.7633696873847688,
+      "onset": 11800,
+      "event": 1,
+      "max_step": 12000,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 26,
+      "seed": 0,
+      "conditioning": 0.026785724285714397,
+      "coverage": 0.5743509325277222,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.71875
+    },
+    {
+      "cid": 26,
+      "seed": 1,
+      "conditioning": 0.026785724285714397,
+      "coverage": 0.5743509325277222,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.716796875
+    },
+    {
+      "cid": 26,
+      "seed": 2,
+      "conditioning": 0.026785724285714397,
+      "coverage": 0.5743509325277222,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7421875
+    },
+    {
+      "cid": 26,
+      "seed": 3,
+      "conditioning": 0.026785724285714397,
+      "coverage": 0.5743509325277222,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7353515625
+    },
+    {
+      "cid": 26,
+      "seed": 4,
+      "conditioning": 0.026785724285714397,
+      "coverage": 0.5743509325277222,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7236328125
+    },
+    {
+      "cid": 26,
+      "seed": 5,
+      "conditioning": 0.026785724285714397,
+      "coverage": 0.5743509325277222,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8046875
+    },
+    {
+      "cid": 26,
+      "seed": 6,
+      "conditioning": 0.026785724285714397,
+      "coverage": 0.5743509325277222,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.751953125
+    },
+    {
+      "cid": 26,
+      "seed": 7,
+      "conditioning": 0.026785724285714397,
+      "coverage": 0.5743509325277222,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7763671875
+    },
+    {
+      "cid": 27,
+      "seed": 0,
+      "conditioning": 0.02678572428571453,
+      "coverage": 0.7328444686885874,
+      "onset": 9300,
+      "event": 1,
+      "max_step": 9500,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 27,
+      "seed": 1,
+      "conditioning": 0.02678572428571453,
+      "coverage": 0.7328444686885874,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.806640625
+    },
+    {
+      "cid": 27,
+      "seed": 2,
+      "conditioning": 0.02678572428571453,
+      "coverage": 0.7328444686885874,
+      "onset": 10700,
+      "event": 1,
+      "max_step": 10900,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 27,
+      "seed": 3,
+      "conditioning": 0.02678572428571453,
+      "coverage": 0.7328444686885874,
+      "onset": 11600,
+      "event": 1,
+      "max_step": 11800,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 27,
+      "seed": 4,
+      "conditioning": 0.02678572428571453,
+      "coverage": 0.7328444686885874,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9453125
+    },
+    {
+      "cid": 27,
+      "seed": 5,
+      "conditioning": 0.02678572428571453,
+      "coverage": 0.7328444686885874,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.880859375
+    },
+    {
+      "cid": 27,
+      "seed": 6,
+      "conditioning": 0.02678572428571453,
+      "coverage": 0.7328444686885874,
+      "onset": 13100,
+      "event": 1,
+      "max_step": 13300,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 27,
+      "seed": 7,
+      "conditioning": 0.02678572428571453,
+      "coverage": 0.7328444686885874,
+      "onset": 7500,
+      "event": 1,
+      "max_step": 7700,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 28,
+      "seed": 0,
+      "conditioning": 0.027838575820843,
+      "coverage": 0.5926568627886823,
+      "onset": 700,
+      "event": 1,
+      "max_step": 900,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 28,
+      "seed": 1,
+      "conditioning": 0.027838575820843,
+      "coverage": 0.5926568627886823,
+      "onset": 3200,
+      "event": 1,
+      "max_step": 3400,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 28,
+      "seed": 2,
+      "conditioning": 0.027838575820843,
+      "coverage": 0.5926568627886823,
+      "onset": 800,
+      "event": 1,
+      "max_step": 1000,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 28,
+      "seed": 3,
+      "conditioning": 0.027838575820843,
+      "coverage": 0.5926568627886823,
+      "onset": 500,
+      "event": 1,
+      "max_step": 700,
+      "best_test_acc": 0.9619140625
+    },
+    {
+      "cid": 28,
+      "seed": 4,
+      "conditioning": 0.027838575820843,
+      "coverage": 0.5926568627886823,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.978515625
+    },
+    {
+      "cid": 28,
+      "seed": 5,
+      "conditioning": 0.027838575820843,
+      "coverage": 0.5926568627886823,
+      "onset": 4500,
+      "event": 1,
+      "max_step": 4700,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 28,
+      "seed": 6,
+      "conditioning": 0.027838575820843,
+      "coverage": 0.5926568627886823,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.97265625
+    },
+    {
+      "cid": 28,
+      "seed": 7,
+      "conditioning": 0.027838575820843,
+      "coverage": 0.5926568627886823,
+      "onset": 700,
+      "event": 1,
+      "max_step": 900,
+      "best_test_acc": 0.9609375
+    },
+    {
+      "cid": 29,
+      "seed": 0,
+      "conditioning": 0.028056005713509784,
+      "coverage": 0.7201048823877586,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9072265625
+    },
+    {
+      "cid": 29,
+      "seed": 1,
+      "conditioning": 0.028056005713509784,
+      "coverage": 0.7201048823877586,
+      "onset": 3000,
+      "event": 1,
+      "max_step": 3200,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 29,
+      "seed": 2,
+      "conditioning": 0.028056005713509784,
+      "coverage": 0.7201048823877586,
+      "onset": 12800,
+      "event": 1,
+      "max_step": 13000,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 29,
+      "seed": 3,
+      "conditioning": 0.028056005713509784,
+      "coverage": 0.7201048823877586,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8408203125
+    },
+    {
+      "cid": 29,
+      "seed": 4,
+      "conditioning": 0.028056005713509784,
+      "coverage": 0.7201048823877586,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.892578125
+    },
+    {
+      "cid": 29,
+      "seed": 5,
+      "conditioning": 0.028056005713509784,
+      "coverage": 0.7201048823877586,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8955078125
+    },
+    {
+      "cid": 29,
+      "seed": 6,
+      "conditioning": 0.028056005713509784,
+      "coverage": 0.7201048823877586,
+      "onset": 1600,
+      "event": 1,
+      "max_step": 1800,
+      "best_test_acc": 0.95703125
+    },
+    {
+      "cid": 29,
+      "seed": 7,
+      "conditioning": 0.028056005713509784,
+      "coverage": 0.7201048823877586,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.92578125
+    },
+    {
+      "cid": 30,
+      "seed": 0,
+      "conditioning": 0.028816742659578336,
+      "coverage": 0.7598692176671654,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9736328125
+    },
+    {
+      "cid": 30,
+      "seed": 1,
+      "conditioning": 0.028816742659578336,
+      "coverage": 0.7598692176671654,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9697265625
+    },
+    {
+      "cid": 30,
+      "seed": 2,
+      "conditioning": 0.028816742659578336,
+      "coverage": 0.7598692176671654,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9921875
+    },
+    {
+      "cid": 30,
+      "seed": 3,
+      "conditioning": 0.028816742659578336,
+      "coverage": 0.7598692176671654,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.978515625
+    },
+    {
+      "cid": 30,
+      "seed": 4,
+      "conditioning": 0.028816742659578336,
+      "coverage": 0.7598692176671654,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.974609375
+    },
+    {
+      "cid": 30,
+      "seed": 5,
+      "conditioning": 0.028816742659578336,
+      "coverage": 0.7598692176671654,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9716796875
+    },
+    {
+      "cid": 30,
+      "seed": 6,
+      "conditioning": 0.028816742659578336,
+      "coverage": 0.7598692176671654,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.97265625
+    },
+    {
+      "cid": 30,
+      "seed": 7,
+      "conditioning": 0.028816742659578336,
+      "coverage": 0.7598692176671654,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9951171875
+    },
+    {
+      "cid": 31,
+      "seed": 0,
+      "conditioning": 0.029466654760406184,
+      "coverage": 0.6609225393082973,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.734375
+    },
+    {
+      "cid": 31,
+      "seed": 1,
+      "conditioning": 0.029466654760406184,
+      "coverage": 0.6609225393082973,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7724609375
+    },
+    {
+      "cid": 31,
+      "seed": 2,
+      "conditioning": 0.029466654760406184,
+      "coverage": 0.6609225393082973,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.705078125
+    },
+    {
+      "cid": 31,
+      "seed": 3,
+      "conditioning": 0.029466654760406184,
+      "coverage": 0.6609225393082973,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.76953125
+    },
+    {
+      "cid": 31,
+      "seed": 4,
+      "conditioning": 0.029466654760406184,
+      "coverage": 0.6609225393082973,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.77734375
+    },
+    {
+      "cid": 31,
+      "seed": 5,
+      "conditioning": 0.029466654760406184,
+      "coverage": 0.6609225393082973,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7734375
+    },
+    {
+      "cid": 31,
+      "seed": 6,
+      "conditioning": 0.029466654760406184,
+      "coverage": 0.6609225393082973,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7783203125
+    },
+    {
+      "cid": 31,
+      "seed": 7,
+      "conditioning": 0.029466654760406184,
+      "coverage": 0.6609225393082973,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7958984375
+    },
+    {
+      "cid": 32,
+      "seed": 0,
+      "conditioning": 0.030045764670311028,
+      "coverage": 0.6017459909423917,
+      "onset": 500,
+      "event": 1,
+      "max_step": 700,
+      "best_test_acc": 0.9619140625
+    },
+    {
+      "cid": 32,
+      "seed": 1,
+      "conditioning": 0.030045764670311028,
+      "coverage": 0.6017459909423917,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9814453125
+    },
+    {
+      "cid": 32,
+      "seed": 2,
+      "conditioning": 0.030045764670311028,
+      "coverage": 0.6017459909423917,
+      "onset": 900,
+      "event": 1,
+      "max_step": 1100,
+      "best_test_acc": 0.9580078125
+    },
+    {
+      "cid": 32,
+      "seed": 3,
+      "conditioning": 0.030045764670311028,
+      "coverage": 0.6017459909423917,
+      "onset": 1100,
+      "event": 1,
+      "max_step": 1300,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 32,
+      "seed": 4,
+      "conditioning": 0.030045764670311028,
+      "coverage": 0.6017459909423917,
+      "onset": 2400,
+      "event": 1,
+      "max_step": 2600,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 32,
+      "seed": 5,
+      "conditioning": 0.030045764670311028,
+      "coverage": 0.6017459909423917,
+      "onset": 11100,
+      "event": 1,
+      "max_step": 11300,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 32,
+      "seed": 6,
+      "conditioning": 0.030045764670311028,
+      "coverage": 0.6017459909423917,
+      "onset": 500,
+      "event": 1,
+      "max_step": 700,
+      "best_test_acc": 0.97265625
+    },
+    {
+      "cid": 32,
+      "seed": 7,
+      "conditioning": 0.030045764670311028,
+      "coverage": 0.6017459909423917,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.96484375
+    },
+    {
+      "cid": 33,
+      "seed": 0,
+      "conditioning": 0.030825129140222816,
+      "coverage": 0.7017966890187581,
+      "onset": 5100,
+      "event": 1,
+      "max_step": 5300,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 33,
+      "seed": 1,
+      "conditioning": 0.030825129140222816,
+      "coverage": 0.7017966890187581,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8681640625
+    },
+    {
+      "cid": 33,
+      "seed": 2,
+      "conditioning": 0.030825129140222816,
+      "coverage": 0.7017966890187581,
+      "onset": 5200,
+      "event": 1,
+      "max_step": 5400,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 33,
+      "seed": 3,
+      "conditioning": 0.030825129140222816,
+      "coverage": 0.7017966890187581,
+      "onset": 5600,
+      "event": 1,
+      "max_step": 5800,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 33,
+      "seed": 4,
+      "conditioning": 0.030825129140222816,
+      "coverage": 0.7017966890187581,
+      "onset": 5600,
+      "event": 1,
+      "max_step": 5800,
+      "best_test_acc": 0.9560546875
+    },
+    {
+      "cid": 33,
+      "seed": 5,
+      "conditioning": 0.030825129140222816,
+      "coverage": 0.7017966890187581,
+      "onset": 9800,
+      "event": 1,
+      "max_step": 10000,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 33,
+      "seed": 6,
+      "conditioning": 0.030825129140222816,
+      "coverage": 0.7017966890187581,
+      "onset": 4500,
+      "event": 1,
+      "max_step": 4700,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 33,
+      "seed": 7,
+      "conditioning": 0.030825129140222816,
+      "coverage": 0.7017966890187581,
+      "onset": 7700,
+      "event": 1,
+      "max_step": 7900,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 34,
+      "seed": 0,
+      "conditioning": 0.03090131076359605,
+      "coverage": 0.8450127158388915,
+      "onset": 13700,
+      "event": 1,
+      "max_step": 13900,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 34,
+      "seed": 1,
+      "conditioning": 0.03090131076359605,
+      "coverage": 0.8450127158388915,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9111328125
+    },
+    {
+      "cid": 34,
+      "seed": 2,
+      "conditioning": 0.03090131076359605,
+      "coverage": 0.8450127158388915,
+      "onset": 3500,
+      "event": 1,
+      "max_step": 3700,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 34,
+      "seed": 3,
+      "conditioning": 0.03090131076359605,
+      "coverage": 0.8450127158388915,
+      "onset": 1600,
+      "event": 1,
+      "max_step": 1800,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 34,
+      "seed": 4,
+      "conditioning": 0.03090131076359605,
+      "coverage": 0.8450127158388915,
+      "onset": 14800,
+      "event": 1,
+      "max_step": 15000,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 34,
+      "seed": 5,
+      "conditioning": 0.03090131076359605,
+      "coverage": 0.8450127158388915,
+      "onset": 14700,
+      "event": 1,
+      "max_step": 14900,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 34,
+      "seed": 6,
+      "conditioning": 0.03090131076359605,
+      "coverage": 0.8450127158388915,
+      "onset": 14000,
+      "event": 1,
+      "max_step": 14200,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 34,
+      "seed": 7,
+      "conditioning": 0.03090131076359605,
+      "coverage": 0.8450127158388915,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9345703125
+    },
+    {
+      "cid": 35,
+      "seed": 0,
+      "conditioning": 0.03201873649378613,
+      "coverage": 0.7374210256752226,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.939453125
+    },
+    {
+      "cid": 35,
+      "seed": 1,
+      "conditioning": 0.03201873649378613,
+      "coverage": 0.7374210256752226,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.896484375
+    },
+    {
+      "cid": 35,
+      "seed": 2,
+      "conditioning": 0.03201873649378613,
+      "coverage": 0.7374210256752226,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9345703125
+    },
+    {
+      "cid": 35,
+      "seed": 3,
+      "conditioning": 0.03201873649378613,
+      "coverage": 0.7374210256752226,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.927734375
+    },
+    {
+      "cid": 35,
+      "seed": 4,
+      "conditioning": 0.03201873649378613,
+      "coverage": 0.7374210256752226,
+      "onset": 10500,
+      "event": 1,
+      "max_step": 10700,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 35,
+      "seed": 5,
+      "conditioning": 0.03201873649378613,
+      "coverage": 0.7374210256752226,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.904296875
+    },
+    {
+      "cid": 35,
+      "seed": 6,
+      "conditioning": 0.03201873649378613,
+      "coverage": 0.7374210256752226,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8984375
+    },
+    {
+      "cid": 35,
+      "seed": 7,
+      "conditioning": 0.03201873649378613,
+      "coverage": 0.7374210256752226,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9345703125
+    },
+    {
+      "cid": 36,
+      "seed": 0,
+      "conditioning": 0.032193213577846484,
+      "coverage": 0.5842371198829811,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8974609375
+    },
+    {
+      "cid": 36,
+      "seed": 1,
+      "conditioning": 0.032193213577846484,
+      "coverage": 0.5842371198829811,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.939453125
+    },
+    {
+      "cid": 36,
+      "seed": 2,
+      "conditioning": 0.032193213577846484,
+      "coverage": 0.5842371198829811,
+      "onset": 13300,
+      "event": 1,
+      "max_step": 13500,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 36,
+      "seed": 3,
+      "conditioning": 0.032193213577846484,
+      "coverage": 0.5842371198829811,
+      "onset": 9500,
+      "event": 1,
+      "max_step": 9700,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 36,
+      "seed": 4,
+      "conditioning": 0.032193213577846484,
+      "coverage": 0.5842371198829811,
+      "onset": 8100,
+      "event": 1,
+      "max_step": 8300,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 36,
+      "seed": 5,
+      "conditioning": 0.032193213577846484,
+      "coverage": 0.5842371198829811,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.865234375
+    },
+    {
+      "cid": 36,
+      "seed": 6,
+      "conditioning": 0.032193213577846484,
+      "coverage": 0.5842371198829811,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.912109375
+    },
+    {
+      "cid": 36,
+      "seed": 7,
+      "conditioning": 0.032193213577846484,
+      "coverage": 0.5842371198829811,
+      "onset": 11200,
+      "event": 1,
+      "max_step": 11400,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 37,
+      "seed": 0,
+      "conditioning": 0.032829296887359895,
+      "coverage": 0.7636400556472924,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8603515625
+    },
+    {
+      "cid": 37,
+      "seed": 1,
+      "conditioning": 0.032829296887359895,
+      "coverage": 0.7636400556472924,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.880859375
+    },
+    {
+      "cid": 37,
+      "seed": 2,
+      "conditioning": 0.032829296887359895,
+      "coverage": 0.7636400556472924,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.90234375
+    },
+    {
+      "cid": 37,
+      "seed": 3,
+      "conditioning": 0.032829296887359895,
+      "coverage": 0.7636400556472924,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.921875
+    },
+    {
+      "cid": 37,
+      "seed": 4,
+      "conditioning": 0.032829296887359895,
+      "coverage": 0.7636400556472924,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8671875
+    },
+    {
+      "cid": 37,
+      "seed": 5,
+      "conditioning": 0.032829296887359895,
+      "coverage": 0.7636400556472924,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9013671875
+    },
+    {
+      "cid": 37,
+      "seed": 6,
+      "conditioning": 0.032829296887359895,
+      "coverage": 0.7636400556472924,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.90234375
+    },
+    {
+      "cid": 37,
+      "seed": 7,
+      "conditioning": 0.032829296887359895,
+      "coverage": 0.7636400556472924,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7763671875
+    },
+    {
+      "cid": 38,
+      "seed": 0,
+      "conditioning": 0.03373388506692798,
+      "coverage": 0.6813390377977213,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.84765625
+    },
+    {
+      "cid": 38,
+      "seed": 1,
+      "conditioning": 0.03373388506692798,
+      "coverage": 0.6813390377977213,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8466796875
+    },
+    {
+      "cid": 38,
+      "seed": 2,
+      "conditioning": 0.03373388506692798,
+      "coverage": 0.6813390377977213,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8896484375
+    },
+    {
+      "cid": 38,
+      "seed": 3,
+      "conditioning": 0.03373388506692798,
+      "coverage": 0.6813390377977213,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.84375
+    },
+    {
+      "cid": 38,
+      "seed": 4,
+      "conditioning": 0.03373388506692798,
+      "coverage": 0.6813390377977213,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8505859375
+    },
+    {
+      "cid": 38,
+      "seed": 5,
+      "conditioning": 0.03373388506692798,
+      "coverage": 0.6813390377977213,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8115234375
+    },
+    {
+      "cid": 38,
+      "seed": 6,
+      "conditioning": 0.03373388506692798,
+      "coverage": 0.6813390377977213,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8486328125
+    },
+    {
+      "cid": 38,
+      "seed": 7,
+      "conditioning": 0.03373388506692798,
+      "coverage": 0.6813390377977213,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.7880859375
+    },
+    {
+      "cid": 39,
+      "seed": 0,
+      "conditioning": 0.03448715251411269,
+      "coverage": 0.5452260268808511,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.984375
+    },
+    {
+      "cid": 39,
+      "seed": 1,
+      "conditioning": 0.03448715251411269,
+      "coverage": 0.5452260268808511,
+      "onset": 7700,
+      "event": 1,
+      "max_step": 7900,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 39,
+      "seed": 2,
+      "conditioning": 0.03448715251411269,
+      "coverage": 0.5452260268808511,
+      "onset": 1700,
+      "event": 1,
+      "max_step": 1900,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 39,
+      "seed": 3,
+      "conditioning": 0.03448715251411269,
+      "coverage": 0.5452260268808511,
+      "onset": 13200,
+      "event": 1,
+      "max_step": 13400,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 39,
+      "seed": 4,
+      "conditioning": 0.03448715251411269,
+      "coverage": 0.5452260268808511,
+      "onset": 3900,
+      "event": 1,
+      "max_step": 4100,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 39,
+      "seed": 5,
+      "conditioning": 0.03448715251411269,
+      "coverage": 0.5452260268808511,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.912109375
+    },
+    {
+      "cid": 39,
+      "seed": 6,
+      "conditioning": 0.03448715251411269,
+      "coverage": 0.5452260268808511,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9453125
+    },
+    {
+      "cid": 39,
+      "seed": 7,
+      "conditioning": 0.03448715251411269,
+      "coverage": 0.5452260268808511,
+      "onset": 3200,
+      "event": 1,
+      "max_step": 3400,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 40,
+      "seed": 0,
+      "conditioning": 0.03486324302345422,
+      "coverage": 0.8027553908370542,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 40,
+      "seed": 1,
+      "conditioning": 0.03486324302345422,
+      "coverage": 0.8027553908370542,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9873046875
+    },
+    {
+      "cid": 40,
+      "seed": 2,
+      "conditioning": 0.03486324302345422,
+      "coverage": 0.8027553908370542,
+      "onset": 500,
+      "event": 1,
+      "max_step": 700,
+      "best_test_acc": 0.9609375
+    },
+    {
+      "cid": 40,
+      "seed": 3,
+      "conditioning": 0.03486324302345422,
+      "coverage": 0.8027553908370542,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.99609375
+    },
+    {
+      "cid": 40,
+      "seed": 4,
+      "conditioning": 0.03486324302345422,
+      "coverage": 0.8027553908370542,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 40,
+      "seed": 5,
+      "conditioning": 0.03486324302345422,
+      "coverage": 0.8027553908370542,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9833984375
+    },
+    {
+      "cid": 40,
+      "seed": 6,
+      "conditioning": 0.03486324302345422,
+      "coverage": 0.8027553908370542,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9736328125
+    },
+    {
+      "cid": 40,
+      "seed": 7,
+      "conditioning": 0.03486324302345422,
+      "coverage": 0.8027553908370542,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.990234375
+    },
+    {
+      "cid": 41,
+      "seed": 0,
+      "conditioning": 0.036087661342675076,
+      "coverage": 0.5719946321124649,
+      "onset": 1300,
+      "event": 1,
+      "max_step": 1500,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 41,
+      "seed": 1,
+      "conditioning": 0.036087661342675076,
+      "coverage": 0.5719946321124649,
+      "onset": 1100,
+      "event": 1,
+      "max_step": 1300,
+      "best_test_acc": 0.9560546875
+    },
+    {
+      "cid": 41,
+      "seed": 2,
+      "conditioning": 0.036087661342675076,
+      "coverage": 0.5719946321124649,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 41,
+      "seed": 3,
+      "conditioning": 0.036087661342675076,
+      "coverage": 0.5719946321124649,
+      "onset": 500,
+      "event": 1,
+      "max_step": 700,
+      "best_test_acc": 0.9580078125
+    },
+    {
+      "cid": 41,
+      "seed": 4,
+      "conditioning": 0.036087661342675076,
+      "coverage": 0.5719946321124649,
+      "onset": 3000,
+      "event": 1,
+      "max_step": 3200,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 41,
+      "seed": 5,
+      "conditioning": 0.036087661342675076,
+      "coverage": 0.5719946321124649,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8349609375
+    },
+    {
+      "cid": 41,
+      "seed": 6,
+      "conditioning": 0.036087661342675076,
+      "coverage": 0.5719946321124649,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.986328125
+    },
+    {
+      "cid": 41,
+      "seed": 7,
+      "conditioning": 0.036087661342675076,
+      "coverage": 0.5719946321124649,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.982421875
+    },
+    {
+      "cid": 42,
+      "seed": 0,
+      "conditioning": 0.036630697065987546,
+      "coverage": 0.7107448321235176,
+      "onset": 1400,
+      "event": 1,
+      "max_step": 1600,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 42,
+      "seed": 1,
+      "conditioning": 0.036630697065987546,
+      "coverage": 0.7107448321235176,
+      "onset": 3600,
+      "event": 1,
+      "max_step": 3800,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 42,
+      "seed": 2,
+      "conditioning": 0.036630697065987546,
+      "coverage": 0.7107448321235176,
+      "onset": 2700,
+      "event": 1,
+      "max_step": 2900,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 42,
+      "seed": 3,
+      "conditioning": 0.036630697065987546,
+      "coverage": 0.7107448321235176,
+      "onset": 7500,
+      "event": 1,
+      "max_step": 7700,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 42,
+      "seed": 4,
+      "conditioning": 0.036630697065987546,
+      "coverage": 0.7107448321235176,
+      "onset": 4600,
+      "event": 1,
+      "max_step": 4800,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 42,
+      "seed": 5,
+      "conditioning": 0.036630697065987546,
+      "coverage": 0.7107448321235176,
+      "onset": 1000,
+      "event": 1,
+      "max_step": 1200,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 42,
+      "seed": 6,
+      "conditioning": 0.036630697065987546,
+      "coverage": 0.7107448321235176,
+      "onset": 2300,
+      "event": 1,
+      "max_step": 2500,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 42,
+      "seed": 7,
+      "conditioning": 0.036630697065987546,
+      "coverage": 0.7107448321235176,
+      "onset": 1300,
+      "event": 1,
+      "max_step": 1500,
+      "best_test_acc": 0.955078125
+    },
+    {
+      "cid": 43,
+      "seed": 0,
+      "conditioning": 0.03683089998555028,
+      "coverage": 0.7880179912627169,
+      "onset": 12200,
+      "event": 1,
+      "max_step": 12400,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 43,
+      "seed": 1,
+      "conditioning": 0.03683089998555028,
+      "coverage": 0.7880179912627169,
+      "onset": 4900,
+      "event": 1,
+      "max_step": 5100,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 43,
+      "seed": 2,
+      "conditioning": 0.03683089998555028,
+      "coverage": 0.7880179912627169,
+      "onset": 700,
+      "event": 1,
+      "max_step": 900,
+      "best_test_acc": 0.9599609375
+    },
+    {
+      "cid": 43,
+      "seed": 3,
+      "conditioning": 0.03683089998555028,
+      "coverage": 0.7880179912627169,
+      "onset": 11800,
+      "event": 1,
+      "max_step": 12000,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 43,
+      "seed": 4,
+      "conditioning": 0.03683089998555028,
+      "coverage": 0.7880179912627169,
+      "onset": 2600,
+      "event": 1,
+      "max_step": 2800,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 43,
+      "seed": 5,
+      "conditioning": 0.03683089998555028,
+      "coverage": 0.7880179912627169,
+      "onset": 13200,
+      "event": 1,
+      "max_step": 13400,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 43,
+      "seed": 6,
+      "conditioning": 0.03683089998555028,
+      "coverage": 0.7880179912627169,
+      "onset": 6100,
+      "event": 1,
+      "max_step": 6300,
+      "best_test_acc": 0.955078125
+    },
+    {
+      "cid": 43,
+      "seed": 7,
+      "conditioning": 0.03683089998555028,
+      "coverage": 0.7880179912627169,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9189453125
+    },
+    {
+      "cid": 44,
+      "seed": 0,
+      "conditioning": 0.039108274234733426,
+      "coverage": 0.7321463288052108,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8466796875
+    },
+    {
+      "cid": 44,
+      "seed": 1,
+      "conditioning": 0.039108274234733426,
+      "coverage": 0.7321463288052108,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.875
+    },
+    {
+      "cid": 44,
+      "seed": 2,
+      "conditioning": 0.039108274234733426,
+      "coverage": 0.7321463288052108,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9072265625
+    },
+    {
+      "cid": 44,
+      "seed": 3,
+      "conditioning": 0.039108274234733426,
+      "coverage": 0.7321463288052108,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.896484375
+    },
+    {
+      "cid": 44,
+      "seed": 4,
+      "conditioning": 0.039108274234733426,
+      "coverage": 0.7321463288052108,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9462890625
+    },
+    {
+      "cid": 44,
+      "seed": 5,
+      "conditioning": 0.039108274234733426,
+      "coverage": 0.7321463288052108,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.837890625
+    },
+    {
+      "cid": 44,
+      "seed": 6,
+      "conditioning": 0.039108274234733426,
+      "coverage": 0.7321463288052108,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.873046875
+    },
+    {
+      "cid": 44,
+      "seed": 7,
+      "conditioning": 0.039108274234733426,
+      "coverage": 0.7321463288052108,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.912109375
+    },
+    {
+      "cid": 45,
+      "seed": 0,
+      "conditioning": 0.03924057785207712,
+      "coverage": 0.7981366607877183,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.94921875
+    },
+    {
+      "cid": 45,
+      "seed": 1,
+      "conditioning": 0.03924057785207712,
+      "coverage": 0.7981366607877183,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9345703125
+    },
+    {
+      "cid": 45,
+      "seed": 2,
+      "conditioning": 0.03924057785207712,
+      "coverage": 0.7981366607877183,
+      "onset": 5200,
+      "event": 1,
+      "max_step": 5400,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 45,
+      "seed": 3,
+      "conditioning": 0.03924057785207712,
+      "coverage": 0.7981366607877183,
+      "onset": 9900,
+      "event": 1,
+      "max_step": 10100,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 45,
+      "seed": 4,
+      "conditioning": 0.03924057785207712,
+      "coverage": 0.7981366607877183,
+      "onset": 8400,
+      "event": 1,
+      "max_step": 8600,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 45,
+      "seed": 5,
+      "conditioning": 0.03924057785207712,
+      "coverage": 0.7981366607877183,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9345703125
+    },
+    {
+      "cid": 45,
+      "seed": 6,
+      "conditioning": 0.03924057785207712,
+      "coverage": 0.7981366607877183,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.8486328125
+    },
+    {
+      "cid": 45,
+      "seed": 7,
+      "conditioning": 0.03924057785207712,
+      "coverage": 0.7981366607877183,
+      "onset": 9400,
+      "event": 1,
+      "max_step": 9600,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 46,
+      "seed": 0,
+      "conditioning": 0.041250136929963384,
+      "coverage": 0.8313586508505537,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.978515625
+    },
+    {
+      "cid": 46,
+      "seed": 1,
+      "conditioning": 0.041250136929963384,
+      "coverage": 0.8313586508505537,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.9697265625
+    },
+    {
+      "cid": 46,
+      "seed": 2,
+      "conditioning": 0.041250136929963384,
+      "coverage": 0.8313586508505537,
+      "onset": 1600,
+      "event": 1,
+      "max_step": 1800,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 46,
+      "seed": 3,
+      "conditioning": 0.041250136929963384,
+      "coverage": 0.8313586508505537,
+      "onset": 1800,
+      "event": 1,
+      "max_step": 2000,
+      "best_test_acc": 0.955078125
+    },
+    {
+      "cid": 46,
+      "seed": 4,
+      "conditioning": 0.041250136929963384,
+      "coverage": 0.8313586508505537,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9736328125
+    },
+    {
+      "cid": 46,
+      "seed": 5,
+      "conditioning": 0.041250136929963384,
+      "coverage": 0.8313586508505537,
+      "onset": 1400,
+      "event": 1,
+      "max_step": 1600,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 46,
+      "seed": 6,
+      "conditioning": 0.041250136929963384,
+      "coverage": 0.8313586508505537,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9775390625
+    },
+    {
+      "cid": 46,
+      "seed": 7,
+      "conditioning": 0.041250136929963384,
+      "coverage": 0.8313586508505537,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9697265625
+    },
+    {
+      "cid": 47,
+      "seed": 0,
+      "conditioning": 0.04349129766916357,
+      "coverage": 0.8516621447412108,
+      "onset": 1300,
+      "event": 1,
+      "max_step": 1500,
+      "best_test_acc": 0.955078125
+    },
+    {
+      "cid": 47,
+      "seed": 1,
+      "conditioning": 0.04349129766916357,
+      "coverage": 0.8516621447412108,
+      "onset": 4000,
+      "event": 1,
+      "max_step": 4200,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 47,
+      "seed": 2,
+      "conditioning": 0.04349129766916357,
+      "coverage": 0.8516621447412108,
+      "onset": 6700,
+      "event": 1,
+      "max_step": 6900,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 47,
+      "seed": 3,
+      "conditioning": 0.04349129766916357,
+      "coverage": 0.8516621447412108,
+      "onset": 8700,
+      "event": 1,
+      "max_step": 8900,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 47,
+      "seed": 4,
+      "conditioning": 0.04349129766916357,
+      "coverage": 0.8516621447412108,
+      "onset": 900,
+      "event": 1,
+      "max_step": 1100,
+      "best_test_acc": 0.958984375
+    },
+    {
+      "cid": 47,
+      "seed": 5,
+      "conditioning": 0.04349129766916357,
+      "coverage": 0.8516621447412108,
+      "onset": 5400,
+      "event": 1,
+      "max_step": 5600,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 47,
+      "seed": 6,
+      "conditioning": 0.04349129766916357,
+      "coverage": 0.8516621447412108,
+      "onset": 1600,
+      "event": 1,
+      "max_step": 1800,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 47,
+      "seed": 7,
+      "conditioning": 0.04349129766916357,
+      "coverage": 0.8516621447412108,
+      "onset": 9200,
+      "event": 1,
+      "max_step": 9400,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 48,
+      "seed": 0,
+      "conditioning": 0.04394091107503182,
+      "coverage": 0.9165016851310723,
+      "onset": 4000,
+      "event": 1,
+      "max_step": 4200,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 48,
+      "seed": 1,
+      "conditioning": 0.04394091107503182,
+      "coverage": 0.9165016851310723,
+      "onset": 600,
+      "event": 1,
+      "max_step": 800,
+      "best_test_acc": 0.9580078125
+    },
+    {
+      "cid": 48,
+      "seed": 2,
+      "conditioning": 0.04394091107503182,
+      "coverage": 0.9165016851310723,
+      "onset": 2000,
+      "event": 1,
+      "max_step": 2200,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 48,
+      "seed": 3,
+      "conditioning": 0.04394091107503182,
+      "coverage": 0.9165016851310723,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.9619140625
+    },
+    {
+      "cid": 48,
+      "seed": 4,
+      "conditioning": 0.04394091107503182,
+      "coverage": 0.9165016851310723,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.97265625
+    },
+    {
+      "cid": 48,
+      "seed": 5,
+      "conditioning": 0.04394091107503182,
+      "coverage": 0.9165016851310723,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9609375
+    },
+    {
+      "cid": 48,
+      "seed": 6,
+      "conditioning": 0.04394091107503182,
+      "coverage": 0.9165016851310723,
+      "onset": 500,
+      "event": 1,
+      "max_step": 700,
+      "best_test_acc": 0.9560546875
+    },
+    {
+      "cid": 48,
+      "seed": 7,
+      "conditioning": 0.04394091107503182,
+      "coverage": 0.9165016851310723,
+      "onset": 1100,
+      "event": 1,
+      "max_step": 1300,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 49,
+      "seed": 0,
+      "conditioning": 0.044642867142857444,
+      "coverage": 0.7020616022148247,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.984375
+    },
+    {
+      "cid": 49,
+      "seed": 1,
+      "conditioning": 0.044642867142857444,
+      "coverage": 0.7020616022148247,
+      "onset": 600,
+      "event": 1,
+      "max_step": 800,
+      "best_test_acc": 0.95703125
+    },
+    {
+      "cid": 49,
+      "seed": 2,
+      "conditioning": 0.044642867142857444,
+      "coverage": 0.7020616022148247,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 49,
+      "seed": 3,
+      "conditioning": 0.044642867142857444,
+      "coverage": 0.7020616022148247,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.978515625
+    },
+    {
+      "cid": 49,
+      "seed": 4,
+      "conditioning": 0.044642867142857444,
+      "coverage": 0.7020616022148247,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9697265625
+    },
+    {
+      "cid": 49,
+      "seed": 5,
+      "conditioning": 0.044642867142857444,
+      "coverage": 0.7020616022148247,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9873046875
+    },
+    {
+      "cid": 49,
+      "seed": 6,
+      "conditioning": 0.044642867142857444,
+      "coverage": 0.7020616022148247,
+      "onset": 900,
+      "event": 1,
+      "max_step": 1100,
+      "best_test_acc": 0.955078125
+    },
+    {
+      "cid": 49,
+      "seed": 7,
+      "conditioning": 0.044642867142857444,
+      "coverage": 0.7020616022148247,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.986328125
+    },
+    {
+      "cid": 50,
+      "seed": 0,
+      "conditioning": 0.04588563027820421,
+      "coverage": 0.834890398159384,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9853515625
+    },
+    {
+      "cid": 50,
+      "seed": 1,
+      "conditioning": 0.04588563027820421,
+      "coverage": 0.834890398159384,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9970703125
+    },
+    {
+      "cid": 50,
+      "seed": 2,
+      "conditioning": 0.04588563027820421,
+      "coverage": 0.834890398159384,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.98828125
+    },
+    {
+      "cid": 50,
+      "seed": 3,
+      "conditioning": 0.04588563027820421,
+      "coverage": 0.834890398159384,
+      "onset": 1300,
+      "event": 1,
+      "max_step": 1500,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 50,
+      "seed": 4,
+      "conditioning": 0.04588563027820421,
+      "coverage": 0.834890398159384,
+      "onset": 2400,
+      "event": 1,
+      "max_step": 2600,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 50,
+      "seed": 5,
+      "conditioning": 0.04588563027820421,
+      "coverage": 0.834890398159384,
+      "onset": 1400,
+      "event": 1,
+      "max_step": 1600,
+      "best_test_acc": 0.955078125
+    },
+    {
+      "cid": 50,
+      "seed": 6,
+      "conditioning": 0.04588563027820421,
+      "coverage": 0.834890398159384,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9755859375
+    },
+    {
+      "cid": 50,
+      "seed": 7,
+      "conditioning": 0.04588563027820421,
+      "coverage": 0.834890398159384,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.98046875
+    },
+    {
+      "cid": 51,
+      "seed": 0,
+      "conditioning": 0.04664561010582891,
+      "coverage": 0.5915756272171935,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9345703125
+    },
+    {
+      "cid": 51,
+      "seed": 1,
+      "conditioning": 0.04664561010582891,
+      "coverage": 0.5915756272171935,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.890625
+    },
+    {
+      "cid": 51,
+      "seed": 2,
+      "conditioning": 0.04664561010582891,
+      "coverage": 0.5915756272171935,
+      "onset": 5300,
+      "event": 1,
+      "max_step": 5500,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 51,
+      "seed": 3,
+      "conditioning": 0.04664561010582891,
+      "coverage": 0.5915756272171935,
+      "onset": 3100,
+      "event": 1,
+      "max_step": 3300,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 51,
+      "seed": 4,
+      "conditioning": 0.04664561010582891,
+      "coverage": 0.5915756272171935,
+      "onset": 600,
+      "event": 1,
+      "max_step": 800,
+      "best_test_acc": 0.966796875
+    },
+    {
+      "cid": 51,
+      "seed": 5,
+      "conditioning": 0.04664561010582891,
+      "coverage": 0.5915756272171935,
+      "onset": 6600,
+      "event": 1,
+      "max_step": 6800,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 51,
+      "seed": 6,
+      "conditioning": 0.04664561010582891,
+      "coverage": 0.5915756272171935,
+      "onset": null,
+      "event": 0,
+      "max_step": 15000,
+      "best_test_acc": 0.9248046875
+    },
+    {
+      "cid": 51,
+      "seed": 7,
+      "conditioning": 0.04664561010582891,
+      "coverage": 0.5915756272171935,
+      "onset": 1000,
+      "event": 1,
+      "max_step": 1200,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 52,
+      "seed": 0,
+      "conditioning": 0.048467165175658196,
+      "coverage": 0.8059729085134751,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 52,
+      "seed": 1,
+      "conditioning": 0.048467165175658196,
+      "coverage": 0.8059729085134751,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.998046875
+    },
+    {
+      "cid": 52,
+      "seed": 2,
+      "conditioning": 0.048467165175658196,
+      "coverage": 0.8059729085134751,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 52,
+      "seed": 3,
+      "conditioning": 0.048467165175658196,
+      "coverage": 0.8059729085134751,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 52,
+      "seed": 4,
+      "conditioning": 0.048467165175658196,
+      "coverage": 0.8059729085134751,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9970703125
+    },
+    {
+      "cid": 52,
+      "seed": 5,
+      "conditioning": 0.048467165175658196,
+      "coverage": 0.8059729085134751,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.958984375
+    },
+    {
+      "cid": 52,
+      "seed": 6,
+      "conditioning": 0.048467165175658196,
+      "coverage": 0.8059729085134751,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9951171875
+    },
+    {
+      "cid": 52,
+      "seed": 7,
+      "conditioning": 0.048467165175658196,
+      "coverage": 0.8059729085134751,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 53,
+      "seed": 0,
+      "conditioning": 0.05054708925027608,
+      "coverage": 0.8667050436532383,
+      "onset": 900,
+      "event": 1,
+      "max_step": 1100,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 53,
+      "seed": 1,
+      "conditioning": 0.05054708925027608,
+      "coverage": 0.8667050436532383,
+      "onset": 1000,
+      "event": 1,
+      "max_step": 1200,
+      "best_test_acc": 0.95703125
+    },
+    {
+      "cid": 53,
+      "seed": 2,
+      "conditioning": 0.05054708925027608,
+      "coverage": 0.8667050436532383,
+      "onset": 1000,
+      "event": 1,
+      "max_step": 1200,
+      "best_test_acc": 0.955078125
+    },
+    {
+      "cid": 53,
+      "seed": 3,
+      "conditioning": 0.05054708925027608,
+      "coverage": 0.8667050436532383,
+      "onset": 3000,
+      "event": 1,
+      "max_step": 3200,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 53,
+      "seed": 4,
+      "conditioning": 0.05054708925027608,
+      "coverage": 0.8667050436532383,
+      "onset": 700,
+      "event": 1,
+      "max_step": 900,
+      "best_test_acc": 0.951171875
+    },
+    {
+      "cid": 53,
+      "seed": 5,
+      "conditioning": 0.05054708925027608,
+      "coverage": 0.8667050436532383,
+      "onset": 4100,
+      "event": 1,
+      "max_step": 4300,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 53,
+      "seed": 6,
+      "conditioning": 0.05054708925027608,
+      "coverage": 0.8667050436532383,
+      "onset": 800,
+      "event": 1,
+      "max_step": 1000,
+      "best_test_acc": 0.95703125
+    },
+    {
+      "cid": 53,
+      "seed": 7,
+      "conditioning": 0.05054708925027608,
+      "coverage": 0.8667050436532383,
+      "onset": 500,
+      "event": 1,
+      "max_step": 700,
+      "best_test_acc": 0.95703125
+    },
+    {
+      "cid": 54,
+      "seed": 0,
+      "conditioning": 0.05213044725414768,
+      "coverage": 0.8584085256342858,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9921875
+    },
+    {
+      "cid": 54,
+      "seed": 1,
+      "conditioning": 0.05213044725414768,
+      "coverage": 0.8584085256342858,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 54,
+      "seed": 2,
+      "conditioning": 0.05213044725414768,
+      "coverage": 0.8584085256342858,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 54,
+      "seed": 3,
+      "conditioning": 0.05213044725414768,
+      "coverage": 0.8584085256342858,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 54,
+      "seed": 4,
+      "conditioning": 0.05213044725414768,
+      "coverage": 0.8584085256342858,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 54,
+      "seed": 5,
+      "conditioning": 0.05213044725414768,
+      "coverage": 0.8584085256342858,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9931640625
+    },
+    {
+      "cid": 54,
+      "seed": 6,
+      "conditioning": 0.05213044725414768,
+      "coverage": 0.8584085256342858,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 54,
+      "seed": 7,
+      "conditioning": 0.05213044725414768,
+      "coverage": 0.8584085256342858,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9921875
+    },
+    {
+      "cid": 55,
+      "seed": 0,
+      "conditioning": 0.05560154281567045,
+      "coverage": 0.8714579119401538,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.99609375
+    },
+    {
+      "cid": 55,
+      "seed": 1,
+      "conditioning": 0.05560154281567045,
+      "coverage": 0.8714579119401538,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.96875
+    },
+    {
+      "cid": 55,
+      "seed": 2,
+      "conditioning": 0.05560154281567045,
+      "coverage": 0.8714579119401538,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9697265625
+    },
+    {
+      "cid": 55,
+      "seed": 3,
+      "conditioning": 0.05560154281567045,
+      "coverage": 0.8714579119401538,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.9658203125
+    },
+    {
+      "cid": 55,
+      "seed": 4,
+      "conditioning": 0.05560154281567045,
+      "coverage": 0.8714579119401538,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.98046875
+    },
+    {
+      "cid": 55,
+      "seed": 5,
+      "conditioning": 0.05560154281567045,
+      "coverage": 0.8714579119401538,
+      "onset": 600,
+      "event": 1,
+      "max_step": 800,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 55,
+      "seed": 6,
+      "conditioning": 0.05560154281567045,
+      "coverage": 0.8714579119401538,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9794921875
+    },
+    {
+      "cid": 55,
+      "seed": 7,
+      "conditioning": 0.05560154281567045,
+      "coverage": 0.8714579119401538,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.97265625
+    },
+    {
+      "cid": 56,
+      "seed": 0,
+      "conditioning": 0.05583574539238483,
+      "coverage": 0.8487727726113962,
+      "onset": 4600,
+      "event": 1,
+      "max_step": 4800,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 56,
+      "seed": 1,
+      "conditioning": 0.05583574539238483,
+      "coverage": 0.8487727726113962,
+      "onset": 1900,
+      "event": 1,
+      "max_step": 2100,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 56,
+      "seed": 2,
+      "conditioning": 0.05583574539238483,
+      "coverage": 0.8487727726113962,
+      "onset": 600,
+      "event": 1,
+      "max_step": 800,
+      "best_test_acc": 0.9697265625
+    },
+    {
+      "cid": 56,
+      "seed": 3,
+      "conditioning": 0.05583574539238483,
+      "coverage": 0.8487727726113962,
+      "onset": 2900,
+      "event": 1,
+      "max_step": 3100,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 56,
+      "seed": 4,
+      "conditioning": 0.05583574539238483,
+      "coverage": 0.8487727726113962,
+      "onset": 7500,
+      "event": 1,
+      "max_step": 7700,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 56,
+      "seed": 5,
+      "conditioning": 0.05583574539238483,
+      "coverage": 0.8487727726113962,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9658203125
+    },
+    {
+      "cid": 56,
+      "seed": 6,
+      "conditioning": 0.05583574539238483,
+      "coverage": 0.8487727726113962,
+      "onset": 5200,
+      "event": 1,
+      "max_step": 5400,
+      "best_test_acc": 0.9501953125
+    },
+    {
+      "cid": 56,
+      "seed": 7,
+      "conditioning": 0.05583574539238483,
+      "coverage": 0.8487727726113962,
+      "onset": 1600,
+      "event": 1,
+      "max_step": 1800,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 57,
+      "seed": 0,
+      "conditioning": 0.05971126547508593,
+      "coverage": 0.9271421259998377,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.998046875
+    },
+    {
+      "cid": 57,
+      "seed": 1,
+      "conditioning": 0.05971126547508593,
+      "coverage": 0.9271421259998377,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.96875
+    },
+    {
+      "cid": 57,
+      "seed": 2,
+      "conditioning": 0.05971126547508593,
+      "coverage": 0.9271421259998377,
+      "onset": 1000,
+      "event": 1,
+      "max_step": 1200,
+      "best_test_acc": 0.953125
+    },
+    {
+      "cid": 57,
+      "seed": 3,
+      "conditioning": 0.05971126547508593,
+      "coverage": 0.9271421259998377,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.986328125
+    },
+    {
+      "cid": 57,
+      "seed": 4,
+      "conditioning": 0.05971126547508593,
+      "coverage": 0.9271421259998377,
+      "onset": 1600,
+      "event": 1,
+      "max_step": 1800,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 57,
+      "seed": 5,
+      "conditioning": 0.05971126547508593,
+      "coverage": 0.9271421259998377,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9736328125
+    },
+    {
+      "cid": 57,
+      "seed": 6,
+      "conditioning": 0.05971126547508593,
+      "coverage": 0.9271421259998377,
+      "onset": 1700,
+      "event": 1,
+      "max_step": 1900,
+      "best_test_acc": 0.9521484375
+    },
+    {
+      "cid": 57,
+      "seed": 7,
+      "conditioning": 0.05971126547508593,
+      "coverage": 0.9271421259998377,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.9658203125
+    },
+    {
+      "cid": 58,
+      "seed": 0,
+      "conditioning": 0.06151769619054198,
+      "coverage": 0.8506121589133981,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9658203125
+    },
+    {
+      "cid": 58,
+      "seed": 1,
+      "conditioning": 0.06151769619054198,
+      "coverage": 0.8506121589133981,
+      "onset": 500,
+      "event": 1,
+      "max_step": 700,
+      "best_test_acc": 0.95703125
+    },
+    {
+      "cid": 58,
+      "seed": 2,
+      "conditioning": 0.06151769619054198,
+      "coverage": 0.8506121589133981,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.97265625
+    },
+    {
+      "cid": 58,
+      "seed": 3,
+      "conditioning": 0.06151769619054198,
+      "coverage": 0.8506121589133981,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.96875
+    },
+    {
+      "cid": 58,
+      "seed": 4,
+      "conditioning": 0.06151769619054198,
+      "coverage": 0.8506121589133981,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.962890625
+    },
+    {
+      "cid": 58,
+      "seed": 5,
+      "conditioning": 0.06151769619054198,
+      "coverage": 0.8506121589133981,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.958984375
+    },
+    {
+      "cid": 58,
+      "seed": 6,
+      "conditioning": 0.06151769619054198,
+      "coverage": 0.8506121589133981,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9912109375
+    },
+    {
+      "cid": 58,
+      "seed": 7,
+      "conditioning": 0.06151769619054198,
+      "coverage": 0.8506121589133981,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.96875
+    },
+    {
+      "cid": 59,
+      "seed": 0,
+      "conditioning": 0.06282579301183475,
+      "coverage": 0.8997067821134533,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.998046875
+    },
+    {
+      "cid": 59,
+      "seed": 1,
+      "conditioning": 0.06282579301183475,
+      "coverage": 0.8997067821134533,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.994140625
+    },
+    {
+      "cid": 59,
+      "seed": 2,
+      "conditioning": 0.06282579301183475,
+      "coverage": 0.8997067821134533,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 59,
+      "seed": 3,
+      "conditioning": 0.06282579301183475,
+      "coverage": 0.8997067821134533,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9912109375
+    },
+    {
+      "cid": 59,
+      "seed": 4,
+      "conditioning": 0.06282579301183475,
+      "coverage": 0.8997067821134533,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.966796875
+    },
+    {
+      "cid": 59,
+      "seed": 5,
+      "conditioning": 0.06282579301183475,
+      "coverage": 0.8997067821134533,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 59,
+      "seed": 6,
+      "conditioning": 0.06282579301183475,
+      "coverage": 0.8997067821134533,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9873046875
+    },
+    {
+      "cid": 59,
+      "seed": 7,
+      "conditioning": 0.06282579301183475,
+      "coverage": 0.8997067821134533,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 60,
+      "seed": 0,
+      "conditioning": 0.06584361318116494,
+      "coverage": 0.9268958431246481,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 60,
+      "seed": 1,
+      "conditioning": 0.06584361318116494,
+      "coverage": 0.9268958431246481,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.96875
+    },
+    {
+      "cid": 60,
+      "seed": 2,
+      "conditioning": 0.06584361318116494,
+      "coverage": 0.9268958431246481,
+      "onset": 500,
+      "event": 1,
+      "max_step": 700,
+      "best_test_acc": 0.96484375
+    },
+    {
+      "cid": 60,
+      "seed": 3,
+      "conditioning": 0.06584361318116494,
+      "coverage": 0.9268958431246481,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9814453125
+    },
+    {
+      "cid": 60,
+      "seed": 4,
+      "conditioning": 0.06584361318116494,
+      "coverage": 0.9268958431246481,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.96875
+    },
+    {
+      "cid": 60,
+      "seed": 5,
+      "conditioning": 0.06584361318116494,
+      "coverage": 0.9268958431246481,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.9619140625
+    },
+    {
+      "cid": 60,
+      "seed": 6,
+      "conditioning": 0.06584361318116494,
+      "coverage": 0.9268958431246481,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.97265625
+    },
+    {
+      "cid": 60,
+      "seed": 7,
+      "conditioning": 0.06584361318116494,
+      "coverage": 0.9268958431246481,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 61,
+      "seed": 0,
+      "conditioning": 0.06857930927567832,
+      "coverage": 0.7359488243717166,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.990234375
+    },
+    {
+      "cid": 61,
+      "seed": 1,
+      "conditioning": 0.06857930927567832,
+      "coverage": 0.7359488243717166,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9951171875
+    },
+    {
+      "cid": 61,
+      "seed": 2,
+      "conditioning": 0.06857930927567832,
+      "coverage": 0.7359488243717166,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9873046875
+    },
+    {
+      "cid": 61,
+      "seed": 3,
+      "conditioning": 0.06857930927567832,
+      "coverage": 0.7359488243717166,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 61,
+      "seed": 4,
+      "conditioning": 0.06857930927567832,
+      "coverage": 0.7359488243717166,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 61,
+      "seed": 5,
+      "conditioning": 0.06857930927567832,
+      "coverage": 0.7359488243717166,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9921875
+    },
+    {
+      "cid": 61,
+      "seed": 6,
+      "conditioning": 0.06857930927567832,
+      "coverage": 0.7359488243717166,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9873046875
+    },
+    {
+      "cid": 61,
+      "seed": 7,
+      "conditioning": 0.06857930927567832,
+      "coverage": 0.7359488243717166,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 62,
+      "seed": 0,
+      "conditioning": 0.06876875048196779,
+      "coverage": 0.9518214910098057,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9697265625
+    },
+    {
+      "cid": 62,
+      "seed": 1,
+      "conditioning": 0.06876875048196779,
+      "coverage": 0.9518214910098057,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.986328125
+    },
+    {
+      "cid": 62,
+      "seed": 2,
+      "conditioning": 0.06876875048196779,
+      "coverage": 0.9518214910098057,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9853515625
+    },
+    {
+      "cid": 62,
+      "seed": 3,
+      "conditioning": 0.06876875048196779,
+      "coverage": 0.9518214910098057,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.990234375
+    },
+    {
+      "cid": 62,
+      "seed": 4,
+      "conditioning": 0.06876875048196779,
+      "coverage": 0.9518214910098057,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.96484375
+    },
+    {
+      "cid": 62,
+      "seed": 5,
+      "conditioning": 0.06876875048196779,
+      "coverage": 0.9518214910098057,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.97265625
+    },
+    {
+      "cid": 62,
+      "seed": 6,
+      "conditioning": 0.06876875048196779,
+      "coverage": 0.9518214910098057,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9755859375
+    },
+    {
+      "cid": 62,
+      "seed": 7,
+      "conditioning": 0.06876875048196779,
+      "coverage": 0.9518214910098057,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.970703125
+    },
+    {
+      "cid": 63,
+      "seed": 0,
+      "conditioning": 0.07194012802710376,
+      "coverage": 0.8753178010483691,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.99609375
+    },
+    {
+      "cid": 63,
+      "seed": 1,
+      "conditioning": 0.07194012802710376,
+      "coverage": 0.8753178010483691,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.96484375
+    },
+    {
+      "cid": 63,
+      "seed": 2,
+      "conditioning": 0.07194012802710376,
+      "coverage": 0.8753178010483691,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.99609375
+    },
+    {
+      "cid": 63,
+      "seed": 3,
+      "conditioning": 0.07194012802710376,
+      "coverage": 0.8753178010483691,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9970703125
+    },
+    {
+      "cid": 63,
+      "seed": 4,
+      "conditioning": 0.07194012802710376,
+      "coverage": 0.8753178010483691,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9921875
+    },
+    {
+      "cid": 63,
+      "seed": 5,
+      "conditioning": 0.07194012802710376,
+      "coverage": 0.8753178010483691,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9814453125
+    },
+    {
+      "cid": 63,
+      "seed": 6,
+      "conditioning": 0.07194012802710376,
+      "coverage": 0.8753178010483691,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.9697265625
+    },
+    {
+      "cid": 63,
+      "seed": 7,
+      "conditioning": 0.07194012802710376,
+      "coverage": 0.8753178010483691,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9921875
+    },
+    {
+      "cid": 64,
+      "seed": 0,
+      "conditioning": 0.07484056021031364,
+      "coverage": 0.9223104499911841,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.962890625
+    },
+    {
+      "cid": 64,
+      "seed": 1,
+      "conditioning": 0.07484056021031364,
+      "coverage": 0.9223104499911841,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9931640625
+    },
+    {
+      "cid": 64,
+      "seed": 2,
+      "conditioning": 0.07484056021031364,
+      "coverage": 0.9223104499911841,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9951171875
+    },
+    {
+      "cid": 64,
+      "seed": 3,
+      "conditioning": 0.07484056021031364,
+      "coverage": 0.9223104499911841,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9794921875
+    },
+    {
+      "cid": 64,
+      "seed": 4,
+      "conditioning": 0.07484056021031364,
+      "coverage": 0.9223104499911841,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9970703125
+    },
+    {
+      "cid": 64,
+      "seed": 5,
+      "conditioning": 0.07484056021031364,
+      "coverage": 0.9223104499911841,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.970703125
+    },
+    {
+      "cid": 64,
+      "seed": 6,
+      "conditioning": 0.07484056021031364,
+      "coverage": 0.9223104499911841,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 64,
+      "seed": 7,
+      "conditioning": 0.07484056021031364,
+      "coverage": 0.9223104499911841,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9970703125
+    },
+    {
+      "cid": 65,
+      "seed": 0,
+      "conditioning": 0.07763268663874819,
+      "coverage": 0.8903877545878375,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.966796875
+    },
+    {
+      "cid": 65,
+      "seed": 1,
+      "conditioning": 0.07763268663874819,
+      "coverage": 0.8903877545878375,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 65,
+      "seed": 2,
+      "conditioning": 0.07763268663874819,
+      "coverage": 0.8903877545878375,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.998046875
+    },
+    {
+      "cid": 65,
+      "seed": 3,
+      "conditioning": 0.07763268663874819,
+      "coverage": 0.8903877545878375,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 65,
+      "seed": 4,
+      "conditioning": 0.07763268663874819,
+      "coverage": 0.8903877545878375,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 65,
+      "seed": 5,
+      "conditioning": 0.07763268663874819,
+      "coverage": 0.8903877545878375,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 65,
+      "seed": 6,
+      "conditioning": 0.07763268663874819,
+      "coverage": 0.8903877545878375,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 65,
+      "seed": 7,
+      "conditioning": 0.07763268663874819,
+      "coverage": 0.8903877545878375,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 66,
+      "seed": 0,
+      "conditioning": 0.08012100725036464,
+      "coverage": 0.9356790053940119,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9912109375
+    },
+    {
+      "cid": 66,
+      "seed": 1,
+      "conditioning": 0.08012100725036464,
+      "coverage": 0.9356790053940119,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 66,
+      "seed": 2,
+      "conditioning": 0.08012100725036464,
+      "coverage": 0.9356790053940119,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9951171875
+    },
+    {
+      "cid": 66,
+      "seed": 3,
+      "conditioning": 0.08012100725036464,
+      "coverage": 0.9356790053940119,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.986328125
+    },
+    {
+      "cid": 66,
+      "seed": 4,
+      "conditioning": 0.08012100725036464,
+      "coverage": 0.9356790053940119,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 66,
+      "seed": 5,
+      "conditioning": 0.08012100725036464,
+      "coverage": 0.9356790053940119,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.986328125
+    },
+    {
+      "cid": 66,
+      "seed": 6,
+      "conditioning": 0.08012100725036464,
+      "coverage": 0.9356790053940119,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.994140625
+    },
+    {
+      "cid": 66,
+      "seed": 7,
+      "conditioning": 0.08012100725036464,
+      "coverage": 0.9356790053940119,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9970703125
+    },
+    {
+      "cid": 67,
+      "seed": 0,
+      "conditioning": 0.0832521385354173,
+      "coverage": 0.9582488287656872,
+      "onset": 500,
+      "event": 1,
+      "max_step": 700,
+      "best_test_acc": 0.9609375
+    },
+    {
+      "cid": 67,
+      "seed": 1,
+      "conditioning": 0.0832521385354173,
+      "coverage": 0.9582488287656872,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9921875
+    },
+    {
+      "cid": 67,
+      "seed": 2,
+      "conditioning": 0.0832521385354173,
+      "coverage": 0.9582488287656872,
+      "onset": 700,
+      "event": 1,
+      "max_step": 900,
+      "best_test_acc": 0.9580078125
+    },
+    {
+      "cid": 67,
+      "seed": 3,
+      "conditioning": 0.0832521385354173,
+      "coverage": 0.9582488287656872,
+      "onset": 400,
+      "event": 1,
+      "max_step": 600,
+      "best_test_acc": 0.962890625
+    },
+    {
+      "cid": 67,
+      "seed": 4,
+      "conditioning": 0.0832521385354173,
+      "coverage": 0.9582488287656872,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9892578125
+    },
+    {
+      "cid": 67,
+      "seed": 5,
+      "conditioning": 0.0832521385354173,
+      "coverage": 0.9582488287656872,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9912109375
+    },
+    {
+      "cid": 67,
+      "seed": 6,
+      "conditioning": 0.0832521385354173,
+      "coverage": 0.9582488287656872,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.986328125
+    },
+    {
+      "cid": 67,
+      "seed": 7,
+      "conditioning": 0.0832521385354173,
+      "coverage": 0.9582488287656872,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.970703125
+    },
+    {
+      "cid": 68,
+      "seed": 0,
+      "conditioning": 0.08631679425719464,
+      "coverage": 0.929971991405887,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9833984375
+    },
+    {
+      "cid": 68,
+      "seed": 1,
+      "conditioning": 0.08631679425719464,
+      "coverage": 0.929971991405887,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.998046875
+    },
+    {
+      "cid": 68,
+      "seed": 2,
+      "conditioning": 0.08631679425719464,
+      "coverage": 0.929971991405887,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.98828125
+    },
+    {
+      "cid": 68,
+      "seed": 3,
+      "conditioning": 0.08631679425719464,
+      "coverage": 0.929971991405887,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9931640625
+    },
+    {
+      "cid": 68,
+      "seed": 4,
+      "conditioning": 0.08631679425719464,
+      "coverage": 0.929971991405887,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.99609375
+    },
+    {
+      "cid": 68,
+      "seed": 5,
+      "conditioning": 0.08631679425719464,
+      "coverage": 0.929971991405887,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9794921875
+    },
+    {
+      "cid": 68,
+      "seed": 6,
+      "conditioning": 0.08631679425719464,
+      "coverage": 0.929971991405887,
+      "onset": 700,
+      "event": 1,
+      "max_step": 900,
+      "best_test_acc": 0.9541015625
+    },
+    {
+      "cid": 68,
+      "seed": 7,
+      "conditioning": 0.08631679425719464,
+      "coverage": 0.929971991405887,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 69,
+      "seed": 0,
+      "conditioning": 0.08730342618110133,
+      "coverage": 0.8566698810518167,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9931640625
+    },
+    {
+      "cid": 69,
+      "seed": 1,
+      "conditioning": 0.08730342618110133,
+      "coverage": 0.8566698810518167,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9833984375
+    },
+    {
+      "cid": 69,
+      "seed": 2,
+      "conditioning": 0.08730342618110133,
+      "coverage": 0.8566698810518167,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9853515625
+    },
+    {
+      "cid": 69,
+      "seed": 3,
+      "conditioning": 0.08730342618110133,
+      "coverage": 0.8566698810518167,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9990234375
+    },
+    {
+      "cid": 69,
+      "seed": 4,
+      "conditioning": 0.08730342618110133,
+      "coverage": 0.8566698810518167,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9853515625
+    },
+    {
+      "cid": 69,
+      "seed": 5,
+      "conditioning": 0.08730342618110133,
+      "coverage": 0.8566698810518167,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9765625
+    },
+    {
+      "cid": 69,
+      "seed": 6,
+      "conditioning": 0.08730342618110133,
+      "coverage": 0.8566698810518167,
+      "onset": 500,
+      "event": 1,
+      "max_step": 700,
+      "best_test_acc": 0.9697265625
+    },
+    {
+      "cid": 69,
+      "seed": 7,
+      "conditioning": 0.08730342618110133,
+      "coverage": 0.8566698810518167,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9970703125
+    },
+    {
+      "cid": 70,
+      "seed": 0,
+      "conditioning": 0.08980259128814003,
+      "coverage": 0.9593633915010323,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.99609375
+    },
+    {
+      "cid": 70,
+      "seed": 1,
+      "conditioning": 0.08980259128814003,
+      "coverage": 0.9593633915010323,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9951171875
+    },
+    {
+      "cid": 70,
+      "seed": 2,
+      "conditioning": 0.08980259128814003,
+      "coverage": 0.9593633915010323,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 70,
+      "seed": 3,
+      "conditioning": 0.08980259128814003,
+      "coverage": 0.9593633915010323,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9921875
+    },
+    {
+      "cid": 70,
+      "seed": 4,
+      "conditioning": 0.08980259128814003,
+      "coverage": 0.9593633915010323,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9921875
+    },
+    {
+      "cid": 70,
+      "seed": 5,
+      "conditioning": 0.08980259128814003,
+      "coverage": 0.9593633915010323,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.978515625
+    },
+    {
+      "cid": 70,
+      "seed": 6,
+      "conditioning": 0.08980259128814003,
+      "coverage": 0.9593633915010323,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.98828125
+    },
+    {
+      "cid": 70,
+      "seed": 7,
+      "conditioning": 0.08980259128814003,
+      "coverage": 0.9593633915010323,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.99609375
+    },
+    {
+      "cid": 71,
+      "seed": 0,
+      "conditioning": 0.09400282606654607,
+      "coverage": 0.977249439187773,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.998046875
+    },
+    {
+      "cid": 71,
+      "seed": 1,
+      "conditioning": 0.09400282606654607,
+      "coverage": 0.977249439187773,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9931640625
+    },
+    {
+      "cid": 71,
+      "seed": 2,
+      "conditioning": 0.09400282606654607,
+      "coverage": 0.977249439187773,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9873046875
+    },
+    {
+      "cid": 71,
+      "seed": 3,
+      "conditioning": 0.09400282606654607,
+      "coverage": 0.977249439187773,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9912109375
+    },
+    {
+      "cid": 71,
+      "seed": 4,
+      "conditioning": 0.09400282606654607,
+      "coverage": 0.977249439187773,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 71,
+      "seed": 5,
+      "conditioning": 0.09400282606654607,
+      "coverage": 0.977249439187773,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9775390625
+    },
+    {
+      "cid": 71,
+      "seed": 6,
+      "conditioning": 0.09400282606654607,
+      "coverage": 0.977249439187773,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9951171875
+    },
+    {
+      "cid": 71,
+      "seed": 7,
+      "conditioning": 0.09400282606654607,
+      "coverage": 0.977249439187773,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 72,
+      "seed": 0,
+      "conditioning": 0.09919757840363135,
+      "coverage": 0.9615054451652705,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9970703125
+    },
+    {
+      "cid": 72,
+      "seed": 1,
+      "conditioning": 0.09919757840363135,
+      "coverage": 0.9615054451652705,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.994140625
+    },
+    {
+      "cid": 72,
+      "seed": 2,
+      "conditioning": 0.09919757840363135,
+      "coverage": 0.9615054451652705,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 72,
+      "seed": 3,
+      "conditioning": 0.09919757840363135,
+      "coverage": 0.9615054451652705,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 72,
+      "seed": 4,
+      "conditioning": 0.09919757840363135,
+      "coverage": 0.9615054451652705,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 72,
+      "seed": 5,
+      "conditioning": 0.09919757840363135,
+      "coverage": 0.9615054451652705,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9970703125
+    },
+    {
+      "cid": 72,
+      "seed": 6,
+      "conditioning": 0.09919757840363135,
+      "coverage": 0.9615054451652705,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.982421875
+    },
+    {
+      "cid": 72,
+      "seed": 7,
+      "conditioning": 0.09919757840363135,
+      "coverage": 0.9615054451652705,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 73,
+      "seed": 0,
+      "conditioning": 0.12053572428571438,
+      "coverage": 0.9785431266983948,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9970703125
+    },
+    {
+      "cid": 73,
+      "seed": 1,
+      "conditioning": 0.12053572428571438,
+      "coverage": 0.9785431266983948,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9921875
+    },
+    {
+      "cid": 73,
+      "seed": 2,
+      "conditioning": 0.12053572428571438,
+      "coverage": 0.9785431266983948,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.9755859375
+    },
+    {
+      "cid": 73,
+      "seed": 3,
+      "conditioning": 0.12053572428571438,
+      "coverage": 0.9785431266983948,
+      "onset": 300,
+      "event": 1,
+      "max_step": 500,
+      "best_test_acc": 0.974609375
+    },
+    {
+      "cid": 73,
+      "seed": 4,
+      "conditioning": 0.12053572428571438,
+      "coverage": 0.9785431266983948,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9873046875
+    },
+    {
+      "cid": 73,
+      "seed": 5,
+      "conditioning": 0.12053572428571438,
+      "coverage": 0.9785431266983948,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9970703125
+    },
+    {
+      "cid": 73,
+      "seed": 6,
+      "conditioning": 0.12053572428571438,
+      "coverage": 0.9785431266983948,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.990234375
+    },
+    {
+      "cid": 73,
+      "seed": 7,
+      "conditioning": 0.12053572428571438,
+      "coverage": 0.9785431266983948,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.994140625
+    },
+    {
+      "cid": 74,
+      "seed": 0,
+      "conditioning": 0.14285715285714284,
+      "coverage": 0.9999999999999998,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9892578125
+    },
+    {
+      "cid": 74,
+      "seed": 1,
+      "conditioning": 0.14285715285714284,
+      "coverage": 0.9999999999999998,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9873046875
+    },
+    {
+      "cid": 74,
+      "seed": 2,
+      "conditioning": 0.14285715285714284,
+      "coverage": 0.9999999999999998,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 1.0
+    },
+    {
+      "cid": 74,
+      "seed": 3,
+      "conditioning": 0.14285715285714284,
+      "coverage": 0.9999999999999998,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9931640625
+    },
+    {
+      "cid": 74,
+      "seed": 4,
+      "conditioning": 0.14285715285714284,
+      "coverage": 0.9999999999999998,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9970703125
+    },
+    {
+      "cid": 74,
+      "seed": 5,
+      "conditioning": 0.14285715285714284,
+      "coverage": 0.9999999999999998,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.9921875
+    },
+    {
+      "cid": 74,
+      "seed": 6,
+      "conditioning": 0.14285715285714284,
+      "coverage": 0.9999999999999998,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.994140625
+    },
+    {
+      "cid": 74,
+      "seed": 7,
+      "conditioning": 0.14285715285714284,
+      "coverage": 0.9999999999999998,
+      "onset": 200,
+      "event": 1,
+      "max_step": 400,
+      "best_test_acc": 0.98046875
+    }
+  ],
+  "compositions": [
+    {
+      "cid": 0,
+      "counts": [
+        1,
+        20,
+        3,
+        1,
+        1,
+        483,
+        2,
+        1
+      ],
+      "conditioning": 0.002232152857142585,
+      "coverage": 0.16575257012415626,
+      "full_rank": true
+    },
+    {
+      "cid": 1,
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        6,
+        499
+      ],
+      "conditioning": 0.0022321528571426314,
+      "coverage": 0.1466530262071622,
+      "full_rank": true
+    },
+    {
+      "cid": 2,
+      "counts": [
+        20,
+        284,
+        6,
+        80,
+        21,
+        47,
+        22,
+        32
+      ],
+      "conditioning": 0.020001810702437624,
+      "coverage": 0.5352757831747058,
+      "full_rank": true
+    },
+    {
+      "cid": 3,
+      "counts": [
+        3,
+        77,
+        33,
+        44,
+        141,
+        48,
+        133,
+        33
+      ],
+      "conditioning": 0.020006984078057545,
+      "coverage": 0.7612001423750726,
+      "full_rank": true
+    },
+    {
+      "cid": 4,
+      "counts": [
+        74,
+        25,
+        46,
+        169,
+        6,
+        83,
+        95,
+        14
+      ],
+      "conditioning": 0.02004704431343738,
+      "coverage": 0.7319380745793651,
+      "full_rank": true
+    },
+    {
+      "cid": 5,
+      "counts": [
+        272,
+        7,
+        20,
+        75,
+        56,
+        32,
+        37,
+        13
+      ],
+      "conditioning": 0.02037323357276842,
+      "coverage": 0.5608952636751097,
+      "full_rank": true
+    },
+    {
+      "cid": 6,
+      "counts": [
+        25,
+        75,
+        50,
+        7,
+        55,
+        20,
+        14,
+        266
+      ],
+      "conditioning": 0.020752620688923737,
+      "coverage": 0.5713064921069793,
+      "full_rank": true
+    },
+    {
+      "cid": 7,
+      "counts": [
+        11,
+        41,
+        86,
+        185,
+        47,
+        8,
+        30,
+        104
+      ],
+      "conditioning": 0.020867619882412147,
+      "coverage": 0.7025306714809627,
+      "full_rank": true
+    },
+    {
+      "cid": 8,
+      "counts": [
+        24,
+        12,
+        30,
+        8,
+        76,
+        197,
+        18,
+        147
+      ],
+      "conditioning": 0.021218343749795438,
+      "coverage": 0.6125275238438448,
+      "full_rank": true
+    },
+    {
+      "cid": 9,
+      "counts": [
+        29,
+        11,
+        134,
+        11,
+        121,
+        22,
+        9,
+        175
+      ],
+      "conditioning": 0.021478227012726035,
+      "coverage": 0.6145512564538677,
+      "full_rank": true
+    },
+    {
+      "cid": 10,
+      "counts": [
+        22,
+        71,
+        5,
+        82,
+        31,
+        183,
+        80,
+        38
+      ],
+      "conditioning": 0.021613712688179385,
+      "coverage": 0.7326405959048914,
+      "full_rank": true
+    },
+    {
+      "cid": 11,
+      "counts": [
+        11,
+        274,
+        43,
+        9,
+        24,
+        97,
+        32,
+        22
+      ],
+      "conditioning": 0.022053062489405296,
+      "coverage": 0.540029666048695,
+      "full_rank": true
+    },
+    {
+      "cid": 12,
+      "counts": [
+        195,
+        91,
+        32,
+        99,
+        11,
+        9,
+        49,
+        26
+      ],
+      "conditioning": 0.022141776912659807,
+      "coverage": 0.680933265152739,
+      "full_rank": true
+    },
+    {
+      "cid": 13,
+      "counts": [
+        81,
+        79,
+        78,
+        70,
+        2,
+        63,
+        38,
+        101
+      ],
+      "conditioning": 0.02225800199954194,
+      "coverage": 0.8624482845451928,
+      "full_rank": true
+    },
+    {
+      "cid": 14,
+      "counts": [
+        79,
+        22,
+        49,
+        32,
+        94,
+        142,
+        5,
+        89
+      ],
+      "conditioning": 0.022274467140704482,
+      "coverage": 0.7852510899211971,
+      "full_rank": true
+    },
+    {
+      "cid": 15,
+      "counts": [
+        6,
+        83,
+        27,
+        31,
+        260,
+        37,
+        31,
+        37
+      ],
+      "conditioning": 0.022449535381077072,
+      "coverage": 0.5982407628119487,
+      "full_rank": true
+    },
+    {
+      "cid": 16,
+      "counts": [
+        208,
+        100,
+        44,
+        30,
+        52,
+        6,
+        22,
+        50
+      ],
+      "conditioning": 0.02303427963657491,
+      "coverage": 0.69033460254563,
+      "full_rank": true
+    },
+    {
+      "cid": 17,
+      "counts": [
+        295,
+        10,
+        17,
+        46,
+        44,
+        22,
+        11,
+        67
+      ],
+      "conditioning": 0.023349136983079874,
+      "coverage": 0.5165525104147144,
+      "full_rank": true
+    },
+    {
+      "cid": 18,
+      "counts": [
+        19,
+        29,
+        224,
+        14,
+        119,
+        79,
+        19,
+        9
+      ],
+      "conditioning": 0.02370455568499785,
+      "coverage": 0.5982657716600225,
+      "full_rank": true
+    },
+    {
+      "cid": 19,
+      "counts": [
+        108,
+        45,
+        193,
+        45,
+        16,
+        76,
+        8,
+        21
+      ],
+      "conditioning": 0.023826361732207948,
+      "coverage": 0.6917488877302169,
+      "full_rank": true
+    },
+    {
+      "cid": 20,
+      "counts": [
+        77,
+        24,
+        6,
+        33,
+        77,
+        145,
+        111,
+        39
+      ],
+      "conditioning": 0.024295943590274767,
+      "coverage": 0.7768719265035409,
+      "full_rank": true
+    },
+    {
+      "cid": 21,
+      "counts": [
+        23,
+        70,
+        11,
+        17,
+        231,
+        36,
+        113,
+        11
+      ],
+      "conditioning": 0.024553581428571773,
+      "coverage": 0.6000720803354064,
+      "full_rank": true
+    },
+    {
+      "cid": 22,
+      "counts": [
+        41,
+        14,
+        50,
+        30,
+        128,
+        60,
+        180,
+        9
+      ],
+      "conditioning": 0.02467823722839608,
+      "coverage": 0.705349055237266,
+      "full_rank": true
+    },
+    {
+      "cid": 23,
+      "counts": [
+        17,
+        10,
+        221,
+        14,
+        44,
+        154,
+        29,
+        23
+      ],
+      "conditioning": 0.025339364078147724,
+      "coverage": 0.5745365397862453,
+      "full_rank": true
+    },
+    {
+      "cid": 24,
+      "counts": [
+        169,
+        12,
+        30,
+        18,
+        175,
+        11,
+        66,
+        31
+      ],
+      "conditioning": 0.025589450711021818,
+      "coverage": 0.632330758616453,
+      "full_rank": true
+    },
+    {
+      "cid": 25,
+      "counts": [
+        39,
+        13,
+        11,
+        90,
+        74,
+        28,
+        134,
+        123
+      ],
+      "conditioning": 0.02662443782694411,
+      "coverage": 0.7633696873847688,
+      "full_rank": true
+    },
+    {
+      "cid": 26,
+      "counts": [
+        23,
+        92,
+        12,
+        14,
+        214,
+        12,
+        12,
+        133
+      ],
+      "conditioning": 0.026785724285714397,
+      "coverage": 0.5743509325277222,
+      "full_rank": true
+    },
+    {
+      "cid": 27,
+      "counts": [
+        12,
+        171,
+        12,
+        87,
+        23,
+        72,
+        39,
+        96
+      ],
+      "conditioning": 0.02678572428571453,
+      "coverage": 0.7328444686885874,
+      "full_rank": true
+    },
+    {
+      "cid": 28,
+      "counts": [
+        13,
+        91,
+        35,
+        12,
+        48,
+        257,
+        24,
+        32
+      ],
+      "conditioning": 0.027838575820843,
+      "coverage": 0.5926568627886823,
+      "full_rank": true
+    },
+    {
+      "cid": 29,
+      "counts": [
+        86,
+        36,
+        77,
+        15,
+        86,
+        11,
+        181,
+        20
+      ],
+      "conditioning": 0.028056005713509784,
+      "coverage": 0.7201048823877586,
+      "full_rank": true
+    },
+    {
+      "cid": 30,
+      "counts": [
+        163,
+        10,
+        23,
+        45,
+        93,
+        79,
+        80,
+        19
+      ],
+      "conditioning": 0.028816742659578336,
+      "coverage": 0.7598692176671654,
+      "full_rank": true
+    },
+    {
+      "cid": 31,
+      "counts": [
+        179,
+        12,
+        20,
+        99,
+        16,
+        130,
+        17,
+        39
+      ],
+      "conditioning": 0.029466654760406184,
+      "coverage": 0.6609225393082973,
+      "full_rank": true
+    },
+    {
+      "cid": 32,
+      "counts": [
+        27,
+        30,
+        204,
+        13,
+        21,
+        14,
+        164,
+        39
+      ],
+      "conditioning": 0.030045764670311028,
+      "coverage": 0.6017459909423917,
+      "full_rank": true
+    },
+    {
+      "cid": 33,
+      "counts": [
+        78,
+        13,
+        15,
+        109,
+        177,
+        79,
+        23,
+        18
+      ],
+      "conditioning": 0.030825129140222816,
+      "coverage": 0.7017966890187581,
+      "full_rank": true
+    },
+    {
+      "cid": 34,
+      "counts": [
+        49,
+        94,
+        115,
+        103,
+        53,
+        30,
+        60,
+        8
+      ],
+      "conditioning": 0.03090131076359605,
+      "coverage": 0.8450127158388915,
+      "full_rank": true
+    },
+    {
+      "cid": 35,
+      "counts": [
+        50,
+        18,
+        114,
+        17,
+        13,
+        106,
+        153,
+        41
+      ],
+      "conditioning": 0.03201873649378613,
+      "coverage": 0.7374210256752226,
+      "full_rank": true
+    },
+    {
+      "cid": 36,
+      "counts": [
+        28,
+        31,
+        22,
+        17,
+        13,
+        96,
+        45,
+        260
+      ],
+      "conditioning": 0.032193213577846484,
+      "coverage": 0.5842371198829811,
+      "full_rank": true
+    },
+    {
+      "cid": 37,
+      "counts": [
+        171,
+        35,
+        17,
+        93,
+        73,
+        13,
+        36,
+        74
+      ],
+      "conditioning": 0.032829296887359895,
+      "coverage": 0.7636400556472924,
+      "full_rank": true
+    },
+    {
+      "cid": 38,
+      "counts": [
+        13,
+        21,
+        22,
+        197,
+        83,
+        114,
+        33,
+        29
+      ],
+      "conditioning": 0.03373388506692798,
+      "coverage": 0.6813390377977213,
+      "full_rank": true
+    },
+    {
+      "cid": 39,
+      "counts": [
+        25,
+        23,
+        57,
+        24,
+        16,
+        15,
+        65,
+        287
+      ],
+      "conditioning": 0.03448715251411269,
+      "coverage": 0.5452260268808511,
+      "full_rank": true
+    },
+    {
+      "cid": 40,
+      "counts": [
+        87,
+        141,
+        20,
+        45,
+        30,
+        97,
+        79,
+        13
+      ],
+      "conditioning": 0.03486324302345422,
+      "coverage": 0.8027553908370542,
+      "full_rank": true
+    },
+    {
+      "cid": 41,
+      "counts": [
+        15,
+        26,
+        18,
+        29,
+        81,
+        34,
+        275,
+        34
+      ],
+      "conditioning": 0.036087661342675076,
+      "coverage": 0.5719946321124649,
+      "full_rank": true
+    },
+    {
+      "cid": 42,
+      "counts": [
+        25,
+        81,
+        76,
+        19,
+        197,
+        76,
+        15,
+        23
+      ],
+      "conditioning": 0.036630697065987546,
+      "coverage": 0.7107448321235176,
+      "full_rank": true
+    },
+    {
+      "cid": 43,
+      "counts": [
+        91,
+        108,
+        46,
+        71,
+        22,
+        19,
+        140,
+        15
+      ],
+      "conditioning": 0.03683089998555028,
+      "coverage": 0.7880179912627169,
+      "full_rank": true
+    },
+    {
+      "cid": 44,
+      "counts": [
+        15,
+        23,
+        31,
+        134,
+        173,
+        46,
+        57,
+        33
+      ],
+      "conditioning": 0.039108274234733426,
+      "coverage": 0.7321463288052108,
+      "full_rank": true
+    },
+    {
+      "cid": 45,
+      "counts": [
+        77,
+        37,
+        31,
+        61,
+        127,
+        14,
+        28,
+        137
+      ],
+      "conditioning": 0.03924057785207712,
+      "coverage": 0.7981366607877183,
+      "full_rank": true
+    },
+    {
+      "cid": 46,
+      "counts": [
+        28,
+        119,
+        55,
+        15,
+        98,
+        29,
+        56,
+        112
+      ],
+      "conditioning": 0.041250136929963384,
+      "coverage": 0.8313586508505537,
+      "full_rank": true
+    },
+    {
+      "cid": 47,
+      "counts": [
+        57,
+        110,
+        26,
+        16,
+        48,
+        47,
+        89,
+        119
+      ],
+      "conditioning": 0.04349129766916357,
+      "coverage": 0.8516621447412108,
+      "full_rank": true
+    },
+    {
+      "cid": 48,
+      "counts": [
+        93,
+        55,
+        88,
+        68,
+        66,
+        49,
+        80,
+        13
+      ],
+      "conditioning": 0.04394091107503182,
+      "coverage": 0.9165016851310723,
+      "full_rank": true
+    },
+    {
+      "cid": 49,
+      "counts": [
+        52,
+        41,
+        29,
+        29,
+        126,
+        195,
+        20,
+        20
+      ],
+      "conditioning": 0.044642867142857444,
+      "coverage": 0.7020616022148247,
+      "full_rank": true
+    },
+    {
+      "cid": 50,
+      "counts": [
+        81,
+        114,
+        56,
+        34,
+        48,
+        30,
+        17,
+        132
+      ],
+      "conditioning": 0.04588563027820421,
+      "coverage": 0.834890398159384,
+      "full_rank": true
+    },
+    {
+      "cid": 51,
+      "counts": [
+        19,
+        27,
+        32,
+        46,
+        280,
+        30,
+        34,
+        44
+      ],
+      "conditioning": 0.04664561010582891,
+      "coverage": 0.5915756272171935,
+      "full_rank": true
+    },
+    {
+      "cid": 52,
+      "counts": [
+        21,
+        116,
+        82,
+        107,
+        23,
+        29,
+        24,
+        110
+      ],
+      "conditioning": 0.048467165175658196,
+      "coverage": 0.8059729085134751,
+      "full_rank": true
+    },
+    {
+      "cid": 53,
+      "counts": [
+        87,
+        59,
+        65,
+        18,
+        39,
+        143,
+        59,
+        42
+      ],
+      "conditioning": 0.05054708925027608,
+      "coverage": 0.8667050436532383,
+      "full_rank": true
+    },
+    {
+      "cid": 54,
+      "counts": [
+        90,
+        31,
+        137,
+        63,
+        42,
+        44,
+        85,
+        20
+      ],
+      "conditioning": 0.05213044725414768,
+      "coverage": 0.8584085256342858,
+      "full_rank": true
+    },
+    {
+      "cid": 55,
+      "counts": [
+        59,
+        102,
+        26,
+        37,
+        24,
+        118,
+        57,
+        89
+      ],
+      "conditioning": 0.05560154281567045,
+      "coverage": 0.8714579119401538,
+      "full_rank": true
+    },
+    {
+      "cid": 56,
+      "counts": [
+        59,
+        46,
+        57,
+        82,
+        158,
+        57,
+        31,
+        22
+      ],
+      "conditioning": 0.05583574539238483,
+      "coverage": 0.8487727726113962,
+      "full_rank": true
+    },
+    {
+      "cid": 57,
+      "counts": [
+        29,
+        25,
+        67,
+        89,
+        72,
+        63,
+        92,
+        75
+      ],
+      "conditioning": 0.05971126547508593,
+      "coverage": 0.9271421259998377,
+      "full_rank": true
+    },
+    {
+      "cid": 58,
+      "counts": [
+        150,
+        37,
+        30,
+        51,
+        96,
+        26,
+        60,
+        62
+      ],
+      "conditioning": 0.06151769619054198,
+      "coverage": 0.8506121589133981,
+      "full_rank": true
+    },
+    {
+      "cid": 59,
+      "counts": [
+        50,
+        114,
+        24,
+        62,
+        45,
+        112,
+        50,
+        55
+      ],
+      "conditioning": 0.06282579301183475,
+      "coverage": 0.8997067821134533,
+      "full_rank": true
+    },
+    {
+      "cid": 60,
+      "counts": [
+        59,
+        66,
+        37,
+        26,
+        103,
+        56,
+        95,
+        70
+      ],
+      "conditioning": 0.06584361318116494,
+      "coverage": 0.9268958431246481,
+      "full_rank": true
+    },
+    {
+      "cid": 61,
+      "counts": [
+        39,
+        48,
+        224,
+        47,
+        29,
+        36,
+        44,
+        45
+      ],
+      "conditioning": 0.06857930927567832,
+      "coverage": 0.7359488243717166,
+      "full_rank": true
+    },
+    {
+      "cid": 62,
+      "counts": [
+        85,
+        73,
+        72,
+        26,
+        58,
+        89,
+        59,
+        50
+      ],
+      "conditioning": 0.06876875048196779,
+      "coverage": 0.9518214910098057,
+      "full_rank": true
+    },
+    {
+      "cid": 63,
+      "counts": [
+        31,
+        36,
+        35,
+        69,
+        125,
+        113,
+        61,
+        42
+      ],
+      "conditioning": 0.07194012802710376,
+      "coverage": 0.8753178010483691,
+      "full_rank": true
+    },
+    {
+      "cid": 64,
+      "counts": [
+        80,
+        48,
+        88,
+        36,
+        32,
+        43,
+        103,
+        82
+      ],
+      "conditioning": 0.07484056021031364,
+      "coverage": 0.9223104499911841,
+      "full_rank": true
+    },
+    {
+      "cid": 65,
+      "counts": [
+        73,
+        36,
+        78,
+        57,
+        38,
+        55,
+        141,
+        34
+      ],
+      "conditioning": 0.07763268663874819,
+      "coverage": 0.8903877545878375,
+      "full_rank": true
+    },
+    {
+      "cid": 66,
+      "counts": [
+        87,
+        37,
+        52,
+        61,
+        79,
+        107,
+        54,
+        35
+      ],
+      "conditioning": 0.08012100725036464,
+      "coverage": 0.9356790053940119,
+      "full_rank": true
+    },
+    {
+      "cid": 67,
+      "counts": [
+        62,
+        97,
+        64,
+        39,
+        36,
+        67,
+        76,
+        71
+      ],
+      "conditioning": 0.0832521385354173,
+      "coverage": 0.9582488287656872,
+      "full_rank": true
+    },
+    {
+      "cid": 68,
+      "counts": [
+        53,
+        49,
+        37,
+        53,
+        117,
+        73,
+        42,
+        88
+      ],
+      "conditioning": 0.08631679425719464,
+      "coverage": 0.929971991405887,
+      "full_rank": true
+    },
+    {
+      "cid": 69,
+      "counts": [
+        38,
+        61,
+        42,
+        171,
+        48,
+        55,
+        54,
+        43
+      ],
+      "conditioning": 0.08730342618110133,
+      "coverage": 0.8566698810518167,
+      "full_rank": true
+    },
+    {
+      "cid": 70,
+      "counts": [
+        42,
+        52,
+        87,
+        80,
+        63,
+        39,
+        60,
+        89
+      ],
+      "conditioning": 0.08980259128814003,
+      "coverage": 0.9593633915010323,
+      "full_rank": true
+    },
+    {
+      "cid": 71,
+      "counts": [
+        65,
+        39,
+        56,
+        64,
+        65,
+        82,
+        84,
+        57
+      ],
+      "conditioning": 0.09400282606654607,
+      "coverage": 0.977249439187773,
+      "full_rank": true
+    },
+    {
+      "cid": 72,
+      "counts": [
+        94,
+        48,
+        45,
+        61,
+        91,
+        64,
+        65,
+        44
+      ],
+      "conditioning": 0.09919757840363135,
+      "coverage": 0.9615054451652705,
+      "full_rank": true
+    },
+    {
+      "cid": 73,
+      "counts": [
+        61,
+        60,
+        57,
+        70,
+        54,
+        99,
+        54,
+        57
+      ],
+      "conditioning": 0.12053572428571438,
+      "coverage": 0.9785431266983948,
+      "full_rank": true
+    },
+    {
+      "cid": 74,
+      "counts": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "conditioning": 0.14285715285714284,
+      "coverage": 0.9999999999999998,
+      "full_rank": true
+    }
+  ],
+  "support": [
+    0,
+    3,
+    7
+  ],
+  "n_bits": 16,
+  "train_size": 512,
+  "steps": 15000,
+  "seeds": 8
+}

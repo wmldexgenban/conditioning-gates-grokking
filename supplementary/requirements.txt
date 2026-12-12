@@ -1,0 +1,14 @@
+# Reproduction environment (Python >= 3.12)
+#
+# The supported reproduction path is reproduce_all.py, which regenerates figures
+# from the frozen JSON records and only needs numpy, scipy, and matplotlib.
+# PyTorch and the remaining packages are needed only for optional retraining.
+
+numpy>=1.26
+scipy>=1.16
+matplotlib>=3.8
+# --- optional retraining dependencies ---
+torch>=2.7
+pandas>=2.2
+statsmodels>=0.14
+pyyaml>=6.0

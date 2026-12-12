@@ -1,0 +1,38 @@
+{
+  "n_total": 54,
+  "n_grok": 21,
+  "leg1_rich_is_real": {
+    "ntk_drift_median": 804.2480784546894,
+    "ntk_drift_min": 479.9259026823291,
+    "ntk_drift_max": 1661.5971729616936,
+    "kta_init_median": 0.13776984064950204,
+    "kta_end_median": 0.14286545104830303,
+    "claim": "NTK drift ~800x its init magnitude; features move; dynamics are rich not lazy."
+  },
+  "leg2_movement_does_not_drive_onset": {
+    "spearman_drift_onset": 0.07928485361471459,
+    "p": 0.7326372712342817,
+    "claim": "final feature-movement magnitude is ~uncorrelated with onset; richness magnitude is not the control variable."
+  },
+  "leg3_init_kernel_conditioning_schedules_onset": {
+    "spearman_initcond_onset": 0.5426911531903739,
+    "p": 0.011023879339683247,
+    "ci95": [
+      0.10963811190091675,
+      0.7890120404620429
+    ],
+    "partial_given_drift_r": 0.5800666951812761,
+    "partial_given_drift_p": 0.005842309885869169,
+    "claim": "conditioning of the initial empirical NTK on the generalizing subspace rank-predicts onset (+0.54, CI[0.11,0.79]); survives controlling drift (+0.58,p=0.006). Signal is strongest at init and decays -> the EARLY kernel sets the clock."
+  },
+  "leg4_trainfree_proxies_engaged_kernel": {
+    "spearman_trainfree_vs_ntk_excite_step100": 0.7379805210345501,
+    "p": 1.9282110576755162e-10,
+    "ci95": [
+      0.5671383487817134,
+      0.845662616033644
+    ],
+    "spearman_trainfree_vs_ntk_excite_step0": 0.005645085647773072,
+    "claim": "training-free Walsh Excite does NOT match the random-init kernel lambda_min (rho~0), but tracks the empirical NTK conditioning once features engage (step>=25: rho +0.63->+0.78). Honest scope: it is a proxy for the early ENGAGED kernel, not the t=0 kernel."
+  }
+}

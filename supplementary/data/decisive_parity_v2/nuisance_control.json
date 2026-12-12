@@ -1,0 +1,21 @@
+{
+  "n_grokked": 250,
+  "cond_partial_naive_all5": -0.09265583606322492,
+  "cond_partial_honest_indep": -0.27399108219113316,
+  "cond_partial_ci": [
+    -0.4667432726109341,
+    0.03796118517477723
+  ],
+  "cov_partial_honest": 0.10444871138907658,
+  "collinearity_cond_minchar": 0.981486820026694,
+  "collinearity_cond_entropy": 0.8572145130088892,
+  "independent_nuisances": [
+    "coverage",
+    "label_balance",
+    "margin"
+  ],
+  "proxy_not_nuisance": [
+    "min_char_count(=cond proxy)",
+    "count_entropy(=coverage)"
+  ]
+}

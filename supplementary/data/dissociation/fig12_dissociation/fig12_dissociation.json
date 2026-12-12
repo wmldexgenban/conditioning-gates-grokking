@@ -1,0 +1,234 @@
+{
+  "budget": 12000,
+  "output_axis": {
+    "concordance": {
+      "score": 0.7549203373945641,
+      "concordance": 0.877460168697282,
+      "comparable_pairs": 2134
+    },
+    "cells": {
+      "0": {
+        "event_rate": 1.0,
+        "rmst": 3825.0,
+        "mean_excitation_output": 0.03450328796116938,
+        "mean_excitation_pair": 0.48696971715585147,
+        "observed_onsets": [
+          4300,
+          3400,
+          2600,
+          4300,
+          3900,
+          4000,
+          5400,
+          2700
+        ]
+      },
+      "0.125": {
+        "event_rate": 1.0,
+        "rmst": 3687.5,
+        "mean_excitation_output": 0.019115600369085786,
+        "mean_excitation_pair": 0.533587232523604,
+        "observed_onsets": [
+          3700,
+          3500,
+          3700,
+          3500,
+          5100,
+          3000,
+          3400,
+          3600
+        ]
+      },
+      "0.25": {
+        "event_rate": 1.0,
+        "rmst": 5575.0,
+        "mean_excitation_output": 0.010557158357116098,
+        "mean_excitation_pair": 0.5009495001954014,
+        "observed_onsets": [
+          4700,
+          3700,
+          6000,
+          4700,
+          4700,
+          8300,
+          5000,
+          7500
+        ]
+      },
+      "0.3125": {
+        "event_rate": 1.0,
+        "rmst": 5450.0,
+        "mean_excitation_output": 0.006268854783357743,
+        "mean_excitation_pair": 0.515043266362186,
+        "observed_onsets": [
+          4400,
+          5100,
+          5400,
+          4400,
+          7400,
+          6400,
+          4700,
+          5800
+        ]
+      },
+      "0.375": {
+        "event_rate": 0.75,
+        "rmst": 7700.0,
+        "mean_excitation_output": 0.005747485062597686,
+        "mean_excitation_pair": 0.46222679797381794,
+        "observed_onsets": [
+          9800,
+          5300,
+          5200,
+          4500,
+          8000,
+          4800
+        ]
+      },
+      "0.4375": {
+        "event_rate": 0.625,
+        "rmst": 8825.0,
+        "mean_excitation_output": 0.003685950344864578,
+        "mean_excitation_pair": 0.45390086787542794,
+        "observed_onsets": [
+          5700,
+          3900,
+          6200,
+          8400,
+          10400
+        ]
+      },
+      "0.5": {
+        "event_rate": 0.0,
+        "rmst": 12000.0,
+        "mean_excitation_output": 0.001990050920067795,
+        "mean_excitation_pair": 0.4242970863975468,
+        "observed_onsets": []
+      },
+      "0.625": {
+        "event_rate": 0.0,
+        "rmst": 12000.0,
+        "mean_excitation_output": 0.0016769642115925542,
+        "mean_excitation_pair": 0.40660959182081935,
+        "observed_onsets": []
+      },
+      "0.75": {
+        "event_rate": 0.0,
+        "rmst": 12000.0,
+        "mean_excitation_output": 0.0016081592623540413,
+        "mean_excitation_pair": 0.3905674459885853,
+        "observed_onsets": []
+      }
+    }
+  },
+  "token_axis": {
+    "concordance": {
+      "score": 0.31307793923381766,
+      "concordance": 0.6565389696169088,
+      "comparable_pairs": 757
+    },
+    "cells": {
+      "0": {
+        "event_rate": 1.0,
+        "rmst": 3675.0,
+        "mean_excitation_output": 0.034503287961169374,
+        "mean_excitation_pair": 0.5043578527209502,
+        "observed_onsets": [
+          3200,
+          4300,
+          4400,
+          3700,
+          4400,
+          3900,
+          2500,
+          3000
+        ]
+      },
+      "0.25": {
+        "event_rate": 1.0,
+        "rmst": 3687.5,
+        "mean_excitation_output": 0.03450328796116954,
+        "mean_excitation_pair": 0.35137265864388345,
+        "observed_onsets": [
+          3600,
+          4600,
+          3200,
+          3900,
+          4100,
+          3900,
+          3100,
+          3100
+        ]
+      },
+      "0.5": {
+        "event_rate": 1.0,
+        "rmst": 3787.5,
+        "mean_excitation_output": 0.03450328796116965,
+        "mean_excitation_pair": 0.0708277816986076,
+        "observed_onsets": [
+          4400,
+          3500,
+          4800,
+          4400,
+          4100,
+          3300,
+          3100,
+          2700
+        ]
+      },
+      "0.75": {
+        "event_rate": 0.625,
+        "rmst": 7637.5,
+        "mean_excitation_output": 0.03213846897068896,
+        "mean_excitation_pair": 0.06224972904359133,
+        "observed_onsets": [
+          4900,
+          4000,
+          3800,
+          7500,
+          4900
+        ]
+      },
+      "1": {
+        "event_rate": 1.0,
+        "rmst": 5562.5,
+        "mean_excitation_output": 0.030943272704076933,
+        "mean_excitation_pair": 0.06169537838702063,
+        "observed_onsets": [
+          10400,
+          3600,
+          5100,
+          4500,
+          9300,
+          3500,
+          3600,
+          4500
+        ]
+      }
+    }
+  },
+  "interpretation": {
+    "output_axis_concordance": 0.877460168697282,
+    "token_axis_concordance": 0.6565389696169088,
+    "claim": "grokking tracks output-Fourier conditioning and is invariant to token-marginal skew at matched certificate"
+  },
+  "signature": {
+    "modulus": 29,
+    "train_fraction": 0.5,
+    "lambda": 1.0,
+    "training": {
+      "d_model": 128,
+      "n_head": 4,
+      "n_layer": 2,
+      "d_mlp": 256,
+      "dropout": 0.0,
+      "lr": 0.001,
+      "weight_decay": 1.0,
+      "batch_size": 0,
+      "steps": 12000,
+      "eval_every": 100,
+      "seed": 0,
+      "device": "cuda"
+    }
+  }
+}

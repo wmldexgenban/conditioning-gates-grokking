@@ -1,0 +1,29 @@
+output_root: results/dissociation
+task:
+  family: cyclic
+  modulus: 29
+  train_fraction: 0.5
+  scheme: output
+training:
+  d_model: 128
+  n_head: 4
+  n_layer: 2
+  d_mlp: 256
+  dropout: 0.0
+  lr: 0.001
+  weight_decay: 1.0
+  batch_size: 0
+  steps: 12000
+  eval_every: 100
+  seed: 0
+  device: cuda
+analysis:
+  lambda: 1.0
+  onset_threshold: 0.95
+  onset_window: 3
+  subset_seeds: [0, 1]
+  init_seeds: [0, 1, 2, 3]
+  # Densified across the sharp output-axis transition found by Gate B in [0.25, 0.5].
+  output_skew_grid: [0.0, 0.125, 0.25, 0.3125, 0.375, 0.4375, 0.5, 0.625, 0.75]
+  token_skew_grid: [0.0, 0.25, 0.5, 0.75, 1.0]
+  min_free_gpu_mib: 1500

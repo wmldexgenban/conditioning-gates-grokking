@@ -1,0 +1,31 @@
+output_root: results
+task:
+  family: cyclic
+  modulus: 17
+  train_fraction: 0.4
+  scheme: output
+training:
+  d_model: 128
+  n_head: 4
+  n_layer: 2
+  d_mlp: 256
+  dropout: 0.0
+  lr: 0.001
+  weight_decay: 0.01
+  batch_size: 0
+  steps: 1200
+  eval_every: 50
+  seed: 0
+  device: auto
+analysis:
+  lambda: 0.01
+  onset_threshold: 0.95
+  onset_window: 3
+  subset_seeds: [0, 1, 2]
+  init_seeds: [0, 1, 2]
+  candidate_seeds: [0, 1, 2, 3]
+  replicate_seeds: [0, 1, 2]
+  strategies: [uniform, front_loaded, tail_loaded, alternating]
+  group_scheme: output
+  lambdas: [0.0001, 0.001, 0.01, 0.1, 0.3]
+  compositions: [uniform, front_loaded, tail_loaded, alternating]

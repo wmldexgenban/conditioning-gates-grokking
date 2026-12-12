@@ -1,0 +1,64 @@
+output_root: results/main_dev
+task:
+  family: cyclic
+  modulus: 29
+  train_fraction: 0.5
+  scheme: output
+training:
+  d_model: 128
+  n_head: 4
+  n_layer: 2
+  d_mlp: 256
+  dropout: 0.0
+  lr: 0.001
+  weight_decay: 1.0
+  batch_size: 0
+  steps: 12000
+  eval_every: 100
+  seed: 0
+  device: cuda
+analysis:
+  # p=29 is used for development calibration and analysis.
+  lambda: 1.0
+  excitation_mode: output_only
+  calibration_bundle: results/main_dev/fig00_calibration/calibration_bundle.json
+  calibration_steps: 12000
+  onset_threshold: 0.95
+  onset_window: 3
+  subset_seeds: [0, 1]
+  init_seeds: [0, 1, 2, 3]
+  candidate_seeds: [0, 1, 2, 3]
+  candidate_skews: [0.0, 0.25, 0.375, 0.4375, 0.5, 0.75]
+  candidate_axes: [output, token]
+  richness_candidate_seed_count: 48
+  replicate_seeds: [0, 1, 2, 3, 4, 5, 6, 7]
+  logo_init_seeds: [0, 1, 2, 3]
+  logo_steps: 12000
+  group_scheme: conditioning_ablation
+  # Dose-graded conditioning ablation (Tier 1). Each dose removes a fixed-size
+  # batch, interpolating from random (a=0) to targeting the highest-leverage
+  # examples on the weakest-conditioned Fourier mode (a=1). Rank (identifiability)
+  # is held fixed by repair, so only output-Fourier conditioning varies.
+  ablation_doses: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+  ablation_budget: 30
+  ablation_seed: 0
+  ablation_preserve_certificate: true
+  # Flip-point lambda axis (T3): the optimization axis. Compositions near the
+  # output transition should flip critical as weight decay grows.
+  lambdas: [0.1, 0.3, 1.0, 3.0, 10.0]
+  compositions:
+    - {axis: output, skew: 0.0}
+    - {axis: output, skew: 0.375}
+    - {axis: output, skew: 0.4375}
+    - {axis: output, skew: 0.5}
+  calibration_dev_moduli: [23, 29, 31]
+  calibration_subset_seeds: [0, 1]
+  calibration_init_seeds: [0, 1]
+  calibration_lambdas: [0.1, 0.3, 1.0, 3.0, 10.0]
+  calibration_compositions:
+    - {axis: output, skew: 0.0}
+    - {axis: output, skew: 0.25}
+    - {axis: output, skew: 0.375}
+    - {axis: output, skew: 0.5}
+    - {axis: token, skew: 0.5}
+    - {axis: token, skew: 1.0}

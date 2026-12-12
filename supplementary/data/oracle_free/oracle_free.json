@@ -1,0 +1,407 @@
+{
+  "true_support": [
+    0,
+    3,
+    7
+  ],
+  "n_bits": 16,
+  "n_compositions": 28,
+  "n_recovered": 25,
+  "est_vs_oracle_conditioning_spearman": 0.6122895910630174,
+  "per_composition": {
+    "0": {
+      "estimated_support": [
+        0,
+        3
+      ],
+      "val_acc": 0.9935064935064936,
+      "degree": 2,
+      "matches_true": false,
+      "oracle_conditioning": 0.0022321528571428513,
+      "estimated_conditioning": 0.017432151495737836,
+      "coverage": 0.17074852449536543
+    },
+    "1": {
+      "estimated_support": [
+        0
+      ],
+      "val_acc": 1.0,
+      "degree": 1,
+      "matches_true": false,
+      "oracle_conditioning": 0.002232152857142901,
+      "estimated_conditioning": 1.00000001,
+      "coverage": 0.4358870826354221
+    },
+    "2": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.0028305841039981423,
+      "estimated_conditioning": 0.0028305841039981423,
+      "coverage": 0.3098788012905645
+    },
+    "3": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.0032775848704366655,
+      "estimated_conditioning": 0.0032775848704366655,
+      "coverage": 0.41225903572358097
+    },
+    "4": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.0033239159434265493,
+      "estimated_conditioning": 0.0033239159434265493,
+      "coverage": 0.696090431905963
+    },
+    "5": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.004117439208946048,
+      "estimated_conditioning": 0.004117439208946048,
+      "coverage": 0.5458911192805345
+    },
+    "6": {
+      "estimated_support": [
+        0
+      ],
+      "val_acc": 0.9935064935064936,
+      "degree": 1,
+      "matches_true": false,
+      "oracle_conditioning": 0.004464295714285791,
+      "estimated_conditioning": 1.00000001,
+      "coverage": 0.19598399124040675
+    },
+    "7": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.004530267057613874,
+      "estimated_conditioning": 0.004530267057613874,
+      "coverage": 0.39517175617068256
+    },
+    "8": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.005195762802248731,
+      "estimated_conditioning": 0.005195762802248731,
+      "coverage": 0.38302040838566265
+    },
+    "9": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.005513948674500579,
+      "estimated_conditioning": 0.005513948674500579,
+      "coverage": 0.325586695344395
+    },
+    "10": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.007451451802637497,
+      "estimated_conditioning": 0.007451451802637497,
+      "coverage": 0.657752799431464
+    },
+    "11": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.007954356224056238,
+      "estimated_conditioning": 0.007954356224056238,
+      "coverage": 0.6135485210029351
+    },
+    "12": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.008557454206989341,
+      "estimated_conditioning": 0.008557454206989341,
+      "coverage": 0.4041638025082074
+    },
+    "13": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.009773225739445621,
+      "estimated_conditioning": 0.009773225739445621,
+      "coverage": 0.6698169183685915
+    },
+    "14": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.014414511460207583,
+      "estimated_conditioning": 0.014414511460207583,
+      "coverage": 0.481671180206629
+    },
+    "15": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.015271904510511787,
+      "estimated_conditioning": 0.015271904510511787,
+      "coverage": 0.6888194581046868
+    },
+    "16": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.01558567769394484,
+      "estimated_conditioning": 0.01558567769394484,
+      "coverage": 0.8047992421136613
+    },
+    "17": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.018042239094840484,
+      "estimated_conditioning": 0.018042239094840484,
+      "coverage": 0.6288998280159667
+    },
+    "18": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.018310174286244964,
+      "estimated_conditioning": 0.018310174286244964,
+      "coverage": 0.4591613387026691
+    },
+    "19": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.022655516791232157,
+      "estimated_conditioning": 0.022655516791232157,
+      "coverage": 0.856809102410593
+    },
+    "20": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.030456210548565135,
+      "estimated_conditioning": 0.030456210548565135,
+      "coverage": 0.6815953659802912
+    },
+    "21": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.0313787851368509,
+      "estimated_conditioning": 0.0313787851368509,
+      "coverage": 0.8072729536312112
+    },
+    "22": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.03794643857142888,
+      "estimated_conditioning": 0.03794643857142888,
+      "coverage": 0.652846809395418
+    },
+    "23": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.04378179118189436,
+      "estimated_conditioning": 0.04378179118189436,
+      "coverage": 0.7080754361266904
+    },
+    "24": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.054400960937473104,
+      "estimated_conditioning": 0.054400960937473104,
+      "coverage": 0.8817780471603837
+    },
+    "25": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.05538214476487114,
+      "estimated_conditioning": 0.05538214476487114,
+      "coverage": 0.9193866077433731
+    },
+    "26": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.06603278742570821,
+      "estimated_conditioning": 0.06603278742570821,
+      "coverage": 0.9442302441633523
+    },
+    "27": {
+      "estimated_support": [
+        0,
+        3,
+        7
+      ],
+      "val_acc": 1.0,
+      "degree": 3,
+      "matches_true": true,
+      "oracle_conditioning": 0.14285715285714284,
+      "estimated_conditioning": 0.14285715285714284,
+      "coverage": 0.9999999999999998
+    }
+  },
+  "verdict_estimated_circuit": {
+    "partial_cond_est_given_cov_onset": -0.43309514865173426,
+    "partial_cov_given_cond_est_onset": -0.5075538676461607,
+    "partial_cond_est_given_cov_event": 0.4250733057030771,
+    "partial_cov_given_cond_est_event": 0.48093853176741214,
+    "boot_cond_est_ci": [
+      -0.6120981361603256,
+      -0.23702055069186703,
+      -0.43335954981173125
+    ],
+    "boot_cov_ci": [
+      -0.7331619639443085,
+      -0.07988394187712373,
+      -0.48303673958883386
+    ]
+  },
+  "verdict_recovered_subset": {
+    "n_runs": 150,
+    "n_events": 41,
+    "n_comps": 25,
+    "partial_cond_est_given_cov_onset": -0.5267452352699231,
+    "partial_cov_given_cond_est_onset": -0.13930614813415554,
+    "partial_cond_est_given_cov_event": 0.5363392037479096,
+    "partial_cov_given_cond_est_event": 0.08805134619325387,
+    "boot_cond_est_ci": [
+      -0.6869838003579648,
+      -0.30231276158820525,
+      -0.5115385843301798
+    ],
+    "boot_cov_ci": [
+      -0.4375589266804429,
+      0.20254409443731086,
+      -0.14008447729995221
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "skews": [
+    0.0,
+    0.375,
+    0.4375,
+    0.5
+  ],
+  "lambdas": [
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0
+  ],
+  "bundle": "results/main_dev/fig00_calibration/calibration_bundle.json",
+  "per_modulus": {
+    "29": {
+      "is_dev": true,
+      "rows": [
+        {
+          "skew": 0.0,
+          "excite": 0.03452381952380823,
+          "cap": 0.004513684573780167,
+          "pred_upper": 7.648700071856122,
+          "obs_upper": 10.0,
+          "obs_lower": 1.0,
+          "critical_fraction": {
+            "0.1": 0.0,
+            "0.3": 0.0,
+            "1": 1.0,
+            "3": 1.0,
+            "10": 0.625
+          }
+        },
+        {
+          "skew": 0.375,
+          "excite": 0.007397969183673242,
+          "cap": 0.004706605906187417,
+          "pred_upper": 1.5718267752028474,
+          "obs_upper": 3.0,
+          "obs_lower": 1.0,
+          "critical_fraction": {
+            "0.1": 0.0,
+            "0.3": 0.0,
+            "1": 0.75,
+            "3": 0.875,
+            "10": 0.0
+          }
+        },
+        {
+          "skew": 0.4375,
+          "excite": 0.004931982789115469,
+          "cap": 0.004730082176119154,
+          "pred_upper": 1.042684377454509,
+          "obs_upper": 1.0,
+          "obs_lower": 1.0,
+          "critical_fraction": {
+            "0.1": 0.0,
+            "0.3": 0.125,
+            "1": 0.625,
+            "3": 0.375,
+            "10": 0.0
+          }
+        },
+        {
+          "skew": 0.5,
+          "excite": 0.0027572927827665046,
+          "cap": 0.004748915143143875,
+          "pred_upper": 0.5806152983692024,
+          "obs_upper": null,
+          "obs_lower": null,
+          "critical_fraction": {
+            "0.1": 0.0,
+            "0.3": 0.0,
+            "1": 0.0,
+            "3": 0.125,
+            "10": 0.0
+          }
+        }
+      ],
+      "upper_edge_ordinal_agreement": 1.0,
+      "upper_edge_agreeing_pairs": 3,
+      "upper_edge_total_pairs": 3,
+      "upper_edge_spearman": 1.0,
+      "lower_edge_observed": [
+        1.0,
+        1.0,
+        1.0,
+        null
+      ]
+    },
+    "41": {
+      "is_dev": false,
+      "rows": [
+        {
+          "skew": 0.0,
+          "excite": 0.024404771904761962,
+          "cap": 0.004876714519908506,
+          "pred_upper": 5.004347046589028,
+          "obs_upper": 10.0,
+          "obs_lower": 0.3,
+          "critical_fraction": {
+            "0.1": 0.0,
+            "0.3": 1.0,
+            "1": 1.0,
+            "3": 1.0,
+            "10": 0.875
+          }
+        },
+        {
+          "skew": 0.375,
+          "excite": 0.004880962380952396,
+          "cap": 0.005018378881203133,
+          "pred_upper": 0.972617352435177,
+          "obs_upper": 3.0,
+          "obs_lower": 0.3,
+          "critical_fraction": {
+            "0.1": 0.0,
+            "0.3": 1.0,
+            "1": 1.0,
+            "3": 1.0,
+            "10": 0.0
+          }
+        },
+        {
+          "skew": 0.4375,
+          "excite": 0.0036607242857142662,
+          "cap": 0.005038543445538062,
+          "pred_upper": 0.7265441541356682,
+          "obs_upper": 3.0,
+          "obs_lower": 0.3,
+          "critical_fraction": {
+            "0.1": 0.0,
+            "0.3": 0.625,
+            "1": 0.75,
+            "3": 0.75,
+            "10": 0.0
+          }
+        },
+        {
+          "skew": 0.5,
+          "excite": 0.00244048619047619,
+          "cap": 0.005052252233839437,
+          "pred_upper": 0.4830491585772536,
+          "obs_upper": 1.0,
+          "obs_lower": 0.3,
+          "critical_fraction": {
+            "0.1": 0.0,
+            "0.3": 0.75,
+            "1": 0.875,
+            "3": 0.125,
+            "10": 0.0
+          }
+        }
+      ],
+      "upper_edge_ordinal_agreement": 1.0,
+      "upper_edge_agreeing_pairs": 5,
+      "upper_edge_total_pairs": 5,
+      "upper_edge_spearman": 0.9486832980505139,
+      "lower_edge_observed": [
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "43": {
+      "is_dev": false,
+      "rows": [
+        {
+          "skew": 0.0,
+          "excite": 0.02326840826839859,
+          "cap": 0.0049185322467886735,
+          "pred_upper": 4.730762573243393,
+          "obs_upper": 10.0,
+          "obs_lower": 0.3,
+          "critical_fraction": {
+            "0.1": 0.0,
+            "0.3": 1.0,
+            "1": 1.0,
+            "3": 1.0,
+            "10": 0.5
+          }
+        },
+        {
+          "skew": 0.375,
+          "excite": 0.004432085860647515,
+          "cap": 0.005054300729396359,
+          "pred_upper": 0.8768939756334689,
+          "obs_upper": 3.0,
+          "obs_lower": 0.3,
+          "critical_fraction": {
+            "0.1": 0.0,
+            "0.3": 1.0,
+            "1": 1.0,
+            "3": 1.0,
+            "10": 0.0
+          }
+        },
+        {
+          "skew": 0.4375,
+          "excite": 0.0033240668954856354,
+          "cap": 0.005069906289099224,
+          "pred_upper": 0.6556466147377699,
+          "obs_upper": 3.0,
+          "obs_lower": 0.3,
+          "critical_fraction": {
+            "0.1": 0.0,
+            "0.3": 0.875,
+            "1": 1.0,
+            "3": 0.875,
+            "10": 0.0
+          }
+        },
+        {
+          "skew": 0.5,
+          "excite": 0.00221604793032378,
+          "cap": 0.005085531164542282,
+          "pred_upper": 0.435755451814881,
+          "obs_upper": 1.0,
+          "obs_lower": 0.3,
+          "critical_fraction": {
+            "0.1": 0.0,
+            "0.3": 0.5,
+            "1": 0.75,
+            "3": 0.25,
+            "10": 0.0
+          }
+        }
+      ],
+      "upper_edge_ordinal_agreement": 1.0,
+      "upper_edge_agreeing_pairs": 5,
+      "upper_edge_total_pairs": 5,
+      "upper_edge_spearman": 0.9486832980505139,
+      "lower_edge_observed": [
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ]
+    }
+  },
+  "pooled": {
+    "upper_edge_ordinal_agreement": 0.8974358974358975,
+    "agreeing_pairs": 35,
+    "total_pairs": 39,
+    "spearman": 0.778498944161523,
+    "n_comparable": 11
+  }
+}
